@@ -26,9 +26,22 @@
   - [x] Bước 1: cài đủ công cụ theo Setup Guide, checksum khớp. Tạo project, thêm GUT 9.7.1. Smoke test headless đạt; test cố ý sai trả mã lỗi 1.
   - [x] Kiểm tra export: bản Windows debug chạy được. APK debug arm64 (target API 36) export được khi tắt Gradle và không có SDK Platform, chữ ký hợp lệ. **Chưa cài lên điện thoại.**
   - [x] Bước 2: cảnh thử có Day và Night, nhân vật đi lại; 4/4 test đạt. Ảnh: `m0_2/windows_day.png`, `m0_2/windows_night.png`.
-  - [ ] **Điểm dừng:** ảnh bước 2 dùng nhân vật pixel cũ. Cần đổi sang nhân vật nét rõ, rồi Product Owner xem lại.
-  - [ ] Khóa ký release và kết nối Redmi K100 Pro Max: chờ Product Owner thao tác.
-  - [ ] Bước 3 đến 8: chưa bắt đầu.
+  - [x] **Điểm dừng:** Product Owner duyệt Art Direction và cho tiếp tục M0.2 (2026-12-27). Chưa duyệt Foundation, gameplay hoặc chất lượng đồ họa cuối cùng.
+  - [x] Bước 3: chuyển cảnh thử sang phong cách đã duyệt; DOF ba mức và ba cách vẽ sprite bật tắt được trên cả hai renderer; 5/5 test đạt. Ảnh: `m0_2/windows_mobile_*.png`, `m0_2/windows_compatibility_*.png`, `m0_2/sprite_methods_dof_high.png`. Kết quả trên Windows, chưa chạy trên điện thoại:
+    - Alpha Scissor dùng được trên cả hai renderer, viền hơi răng cưa.
+    - Alpha Hash dùng được trên Mobile, nhưng hiện nền đen trên Compatibility (Godot chưa hỗ trợ, issue 103094).
+    - Depth Pre-Pass cho viền mịn, nhưng trên Mobile bị DOF làm mờ nhân vật. Trên Compatibility với DOF tự làm thì nhân vật vẫn nét.
+    - Trên Mobile, DOF HIGH làm nhân vật trong vùng nét hơi mềm đi; LOW thì không thấy.
+    - Compatibility cộng đèn có bóng sáng hơn Mobile, nên đèn đó được giảm còn 33% để hai ảnh gần giống nhau.
+  - [ ] Khóa ký release: chờ Product Owner tự tạo. Redmi K100 Pro Max đã nối được qua adb (HyperOS 4.0, Android 17, 1200x2608).
+  - [x] Bước 4: công cụ ghi số đo ra CSV; 6/6 test đạt. Đã chạy bài 1 một lượt trên Windows: `m0_2/windows_test1/README.md`.
+  - [ ] Bước 5: hai APK debug đã cài và chạy trên Redmi K100 Pro Max (Vulkan và OpenGL ES 3.2, 2608x1200). Màn hình ngang, nút, Day/Night, DOF và đi lại bằng chạm hoạt động (chạm giả lập qua adb). Ảnh: `m0_2/android_*.png`. Lỗi Alpha Hash và Depth Pre-Pass giống trên Windows.
+    - Đo thử bản debug, đang cắm USB, Mobile Day LOW, 3 lượt: 111/108/107 FPS, GPU trung bình 8,6 đến 9,1 ms, pin lên 36,1 °C. **Không phải số liệu chính thức.** Compatibility cùng cấu hình, 1 lượt: 120 FPS, chạm trần 120 Hz. Máy vẫn khóa theo tần số quét dù game tắt VSync, và Compatibility không trả thời gian GPU trên máy này, nên khi chạm trần chỉ biết là đủ nhanh, không biết còn dư bao nhiêu.
+    - Product Owner chọn hình mẫu (2026-12-27): `android_mobile_day.png` cho ban ngày, `android_compatibility_night.png` cho ban đêm. Đây là lựa chọn hình ảnh, chưa phải lựa chọn renderer.
+    - Còn lại: Product Owner tự cầm máy thử và nhận xét.
+  - [x] Điều chỉnh camera theo yêu cầu Product Owner (2026-12-27): chọn **phương án B, 1.8x**, góc 22°, nhân vật khoảng 15% chiều cao màn hình (thay mục tiêu ban đầu 8 đến 12%). Mức cũ là 1.0x, 17°, 30%. Ảnh so sánh: `m0_2/camera/`. Test 6/6 đạt.
+  - [ ] Bước 6: đang đo với camera B, xong 2/12 cấu hình (Mobile và Compatibility, Day, DOF OFF); tạm dừng từ 22:39 ngày 2026-12-27 vì điện thoại được dùng rồi rút cáp. Chạy tiếp: `run_android.ps1 -Output docs/reports/m0_2/android_test1 -From "mobile day low"`. Số liệu camera cũ ở `m0_2/android_test1_old_camera/`, không dùng để kết luận.
+  - [ ] Bước 7 và 8: chưa bắt đầu.
 
 ## Current blockers / unknowns
 - Renderer và phiên bản Godot cho Foundation chờ kết quả prototype.
@@ -39,4 +52,4 @@
 - Project/world/creature names are provisional.
 
 ## Next action
-Product Owner xem ảnh Day và Night. Sau đó làm bước 3 (DOF ba mức, ba cách vẽ sprite trong suốt).
+Bước 6: cắm lại điện thoại, mở khóa, bật Stay awake, rồi đo tiếp 10 cấu hình còn lại của bài 1 (khoảng 2 giờ).

@@ -12,7 +12,7 @@ MONSTERBOUND là một game nhập vai phiêu lưu thu thập sinh vật nguyên
 ## Product boundaries
 - Game đơn, offline trong giai đoạn đầu.
 - Windows, Android và iOS là ba nền tảng phát hành chính thức, dùng chung một codebase.
-- HD-2D là định hướng hình ảnh: nhân vật và sinh vật 2D nét rõ, màu đậm trong môi trường 3D (ADR-0009), cần prototype sớm để kiểm chứng hiệu năng và khả năng đọc hình.
+- HD-2D là định hướng hình ảnh: nhân vật và sinh vật 3D cel shading, outline rõ, màu đậm trong môi trường 3D (ADR-0009, ADR-0010), cần prototype sớm để kiểm chứng hiệu năng và khả năng đọc hình.
 - Massive là tầm nhìn dài hạn; nội dung được phát triển theo vùng và milestone.
 - Không dùng tài sản, tên gọi, nhân vật, cốt truyện, bản đồ, âm nhạc hoặc dữ liệu Pokémon.
 

@@ -114,12 +114,14 @@ AI phải gọi cùng API luật chiến đấu với người chơi.
 - Không dùng index mảng làm ID nhiệm vụ hoặc hội thoại.
 
 ## 10. Visual and audio direction
-Nhân vật và sinh vật vẽ 2D nét rõ, màu đậm, đặt trong môi trường 3D có ánh sáng và depth of field nổi bật (ADR-0009). Chỉ tham khảo phong cách của game khác, không dùng lại tài sản. "HD-2D" là cách gọi nội bộ, không dùng khi quảng bá.
-- Người, NPC và sinh vật: sprite 2D cùng một phong cách, viền rõ, bóng đổ thành mảng.
+Nhân vật và sinh vật là model 3D cel shading, outline rõ, màu đậm, trong môi trường 3D có ánh sáng và depth of field nổi bật (ADR-0009, ADR-0010). Luật tạo hình chung: [STYLE_BIBLE](STYLE_BIBLE.md). Chỉ tham khảo phong cách của game khác, không dùng lại tài sản. "HD-2D" là cách gọi nội bộ, không dùng khi quảng bá.
+- Người, NPC và sinh vật: model 3D cùng một phong cách, viền rõ, bóng đổ thành mảng.
 - Màu nhân vật không bị nhợt nhạt dưới ánh sáng và sương của cảnh.
 - Môi trường: 3D Stylized với cel shading, outline rõ và nhiều lớp chiều sâu.
 - Ánh sáng và bóng đổ mang phong cách hoạt hình; nhân vật và sinh vật theo hướng Cartoon Fantasy.
 - Lighting, shadow, particles, weather và depth effects có kiểm soát.
+- Khi đi, đầu, thân và mắt của nhân vật cùng hướng theo hướng di chuyển; khi dừng, giữ hướng cuối cùng và không tự nhìn về camera.
+- Camera của prototype: góc nhìn rộng, nhân vật khoảng 15% chiều cao màn hình.
 - Battle presentation có thể dùng bố cục riêng.
 - Prototype dùng placeholder có license phù hợp; chưa sản xuất art chính thức.
 - Cần prototype độ rõ của nét và màu, camera, sprite sorting, shadows, post-processing và hiệu năng Android trước khi cam kết pipeline. Hiệu năng iOS được kiểm chứng riêng khi có bản build.
@@ -154,7 +156,8 @@ Dời ra sau Vertical Slice: Inventory, XP và Leveling, Evolution, Shop, Econom
 
 ## 14. Open design questions
 - Tên thương mại của game (nghiên cứu trước khi công bố), thế giới và sinh vật.
-- Camera perspective và độ phân giải chuẩn của sprite nét rõ trong môi trường 3D.
+- Camera cho bản chính thức (prototype đang dùng phương án B, G13).
+- Quy mô bộ sưu tập sinh vật, sau khi đo được công dựng model 3D cho mỗi con.
 - Combat rules, type chart và capture formula.
 - Target Android và iOS device tier.
 - Controller support.

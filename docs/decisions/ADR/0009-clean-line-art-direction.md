@@ -1,9 +1,11 @@
 # ADR-0009: Phong cách vẽ 2D nét rõ trong môi trường 3D
 
-- Status: Accepted (2026-12-27). Art Direction mục tiêu: Approved (2026-12-27). Cách vẽ sprite và chi phí trên máy thật: Prototype Required
+- Status: Accepted (2026-12-27), **thay một phần bởi [ADR-0010](0010-3d-cel-shaded-characters.md)**: nhân vật và sinh vật là model 3D, không còn là sprite 2D. Art Direction mục tiêu: Approved (2026-12-27). Cách vẽ sprite và chi phí trên máy thật: Prototype Required
 - Date: 2026-12-27
 - Decision owners: Product Owner
 - Thay thế: phần pixel art trong quyết định G1 cũ
+
+> Từ 2026-12-28, mọi chỗ bên dưới nói nhân vật hoặc sinh vật là sprite 2D chỉ để tra cứu. Outline, màu, cel shading, phạm vi phê duyệt và các quy định đi kèm vẫn có hiệu lực.
 
 ## Context
 G1 cũ chọn sprite pixel art. Sau khi xem các ảnh tham khảo, Product Owner muốn đường nét rõ, màu đậm và không nhợt nhạt. Môi trường 3D, ánh sáng và DOF vẫn giữ nguyên.

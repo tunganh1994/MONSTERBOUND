@@ -129,11 +129,29 @@ Use deterministic/random-seed injection where practical so battle logic can be t
 ## 7. World
 - 3D world root.
 - CharacterBody3D for collision/movement if appropriate.
-- 2D clean-line sprite presentation for player, NPCs and creatures (ADR-0009).
-- Sprite resolution, texture filtering, edge anti-aliasing and lit/unlit shading are chosen from prototype results. Character colors must not wash out under scene light, fog or tonemapping.
+- 3D cel-shaded models with skeletons for player, NPCs and creatures (ADR-0010).
+- Outline method, anti-aliasing, polygon and bone budgets are chosen from prototype measurements. Character colors must not wash out under scene light, fog or tonemapping.
 - Camera and sprite sorting need an early technical prototype.
 - Use area/scene streaming only when profiling justifies it.
 - Keep map/interaction IDs stable.
+
+### 7.1 Character movement and animation
+Yêu cầu của Product Owner (G14, 2026-12-27), áp dụng cho prototype M0.2.
+
+- **Hướng:** toàn bộ cơ thể quay theo hướng di chuyển; đầu, thân và mắt thống nhất. Không nhìn về camera, đầu không xoay độc lập. Tối thiểu 4 hướng, ánh xạ nhất quán theo camera hoặc thế giới.
+- **Đi bộ:** chân luân phiên, tay ngược nhịp chân, trọng tâm chuyển động nhẹ, đầu tương đối ổn định, không trượt chân, không lơ lửng hoặc nảy quá mức. Khăn, túi và phụ kiện chuyển động phụ nhẹ.
+- **Đứng nghỉ:** giữ hướng cuối cùng, có thể thở nhẹ, không tự xoay đầu.
+- **Đổi hướng:** đầu và thân cùng xoay, nhanh, không giật và không xoay 360 độ ngoài ý muốn.
+- **Kỹ thuật Product Owner đề xuất:** AnimationTree, state machine, hướng theo di chuyển, nội suy góc xoay và animation blending. Thay đổi lớn phải được đề xuất trước.
+
+Video nghiệm thu phải có đủ 7 tình huống:
+1. Đứng yên 3 giây.
+2. Đi thẳng liên tục 5 giây.
+3. Đi trái rồi đổi sang phải.
+4. Đi tiến rồi đổi sang lùi.
+5. Đi đường chéo, nếu hệ thống hỗ trợ.
+6. Đi một đoạn rồi dừng đột ngột.
+7. Đi một đoạn rồi đổi hướng liên tục.
 
 ## 8. Save system
 - Store in Godot `user://` as JSON (ADR-0005). Do not use Godot Resources as the main save format.

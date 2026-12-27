@@ -24,11 +24,13 @@ Sổ ghi các quyết định **đã được Product Owner duyệt**, kèm lý 
 
 | ID | Quyết định | Vì sao | Xem lại khi | Ngày duyệt | ADR |
 |---|---|---|---|---|---|
-| G1 | Người, NPC và sinh vật vẽ 2D nét rõ, màu đậm, không nhợt nhạt, đặt trong môi trường 3D có ánh sáng và DOF nổi bật | Product Owner chọn đường nét và màu sắc rõ. Người và sinh vật cùng một phong cách nên đồng bộ. Chỉ tham khảo phong cách, không dùng lại tài sản của bên khác | Prototype cho thấy không khả thi | 2026-12-27 | 0009 |
+| G1 | Người, NPC và sinh vật là model 3D cel shading, giữ outline rõ và màu đậm, không nhợt nhạt, trong môi trường 3D có ánh sáng và DOF nổi bật. Giáo sư và sinh vật dựng lại sau. Ngoại hình cuối của nhân vật chính chưa duyệt | Cơ thể phải xoay mượt theo hướng đi và phối hợp được animation. Chỉ tham khảo phong cách, không dùng lại tài sản của bên khác | Prototype cho thấy không khả thi | 2026-12-28 | 0010 |
 | G9 | Duyệt Art Direction mục tiêu theo hai hình prototype ngày 2026-12-27: 3D Stylized và Cel Shading, Cartoon Fantasy cho nhân vật và sinh vật, outline rõ ràng, môi trường 3D nhiều lớp chiều sâu, ánh sáng và bóng đổ kiểu hoạt hình. **Chỉ duyệt Art Direction và việc tiếp tục M0.2.** Chưa duyệt Foundation, gameplay hoặc chất lượng đồ họa cuối cùng | Product Owner đã xem hai hình và chấp nhận phong cách | Product Owner yêu cầu. Có thể tinh chỉnh cây cỏ và môi trường, không tự đổi Art Direction | 2026-12-27 | 0009 |
 | G10 | Không tự ý hạ tiêu chuẩn mỹ thuật. Nếu Android không đạt được phong cách này, phải báo phương án và đánh đổi để Product Owner quyết định | Product Owner giữ quyền quyết định về mỹ thuật | Không dự kiến | 2026-12-27 | 0009 |
 | G11 | Prototype phải là cảnh 3D thật chạy trong Godot, không dùng ảnh minh họa tĩnh thay cho môi trường. Báo cáo bằng screenshot, số đo benchmark và các vấn đề kỹ thuật | Ảnh tĩnh không chứng minh được pipeline và hiệu năng | Không dự kiến | 2026-12-27 | 0009 |
 | G12 | Hai ảnh Product Owner gửi (nhân vật Aris và cảnh hồ) là chuẩn phong cách cho mọi đồ hoạ. Luật chung nằm ở [STYLE_BIBLE](../design/STYLE_BIBLE.md); mọi AI phải đọc trước khi tạo hình | Product Owner thấy hình nhân vật trước đó chưa đẹp, và yêu cầu mọi đồ hoạ nhất quán một kiểu dù do nhiều AI làm | Product Owner yêu cầu | 2026-12-28 | 0009 |
+| G13 | Camera của prototype: phương án B, khoảng cách 1.8x, góc nhìn xuống 22°, nhân vật khoảng 15% chiều cao màn hình, DOF LOW | Thấy rộng hơn mà vẫn nhận ra nhân vật. Thay mục tiêu 8–12% nêu trước đó | Product Owner yêu cầu | 2026-12-27 | |
+| G14 | Yêu cầu chuyển động nhân vật và 7 tình huống nghiệm thu ở mục 7.1 của TDD. Phải đề xuất kỹ thuật trước khi thay đổi lớn về AnimationTree, Skeleton hoặc điều khiển. Chỉ trong prototype M0.2, không mở rộng sang gameplay | Mẫu đi bộ đầu tiên chưa đạt. Người chơi phải thấy mình đang điều khiển một nhân vật RPG thật sự. Chỉ tham khảo nguyên tắc chuyển động của Pokémon Black 2, không sao chép sprite hoặc tài nguyên | Product Owner yêu cầu | 2026-12-27 | 0010 |
 | G2 | Thử Mobile trước, bắt buộc so với Compatibility trên Android thật | Mobile có sẵn DOF, nhưng hiệu ứng đồ họa không đủ để quyết định; phải xét cả hiệu năng và nhiệt độ | Có kết quả M0.2 | 2026-12-26 | 0002 |
 | G4 | Dùng bài đo và ngưỡng ở mục 4 của báo cáo M0.1 | So sánh công bằng, quyết định bằng số đo | Có thêm thiết bị thử | 2026-12-27 | 0002 |
 | G8 | M0.2 đo thêm Average FPS, 1% Low, P95, RAM, nhiệt độ và pin nếu đo được; ba mức DOF (OFF, LOW, HIGH); hai cấu hình ánh sáng (Day, Night) | FPS trung bình che mất hiện tượng giật và nóng máy. DOF và đèn là phần tốn nhất của phong cách này | Có kết quả M0.2 | 2026-12-27 | 0002 |
@@ -38,7 +40,8 @@ Sổ ghi các quyết định **đã được Product Owner duyệt**, kèm lý 
 
 | ID | Quyết định cũ | Vì sao lúc đó | Được thay bởi | Ngày duyệt | ADR |
 |---|---|---|---|---|---|
-| G1 cũ | Phong cách theo hướng Octopath Traveler: pixel art, môi trường 3D, ánh sáng và DOF nổi bật | Định hướng hình ảnh ban đầu của Product Owner | G1. Chỉ phần pixel art thay đổi | 2026-12-26 | 0002 |
+| G1 cũ | Phong cách theo hướng Octopath Traveler: pixel art, môi trường 3D, ánh sáng và DOF nổi bật | Định hướng hình ảnh ban đầu của Product Owner | Bản nét rõ 2D bên dưới. Chỉ phần pixel art thay đổi | 2026-12-26 | 0002 |
+| G1 cũ (2D nét rõ) | Người, NPC và sinh vật vẽ 2D nét rõ, màu đậm, trong môi trường 3D | Người và sinh vật cùng một phong cách nên đồng bộ | G1. Outline và màu giữ nguyên, hình vẽ 2D đổi thành model 3D | 2026-12-27 | 0009 |
 
 ## Nền tảng
 

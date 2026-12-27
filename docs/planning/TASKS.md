@@ -5,7 +5,7 @@
 ### Backlog
 - [x] M0-01 Review GDD/TDD and list contradictions or missing decisions. *(xem báo cáo và Decision Matrix M0.1)*
 - [x] M0-02 Inspect available Godot stable versions and recommend exact pin. *(ADR-0001: 4.7.2 cho M0.2)*
-- [ ] M0-03 Prototype 3D environment + 2D sprite + camera + lighting. *(đã dựng trên Windows, chờ Product Owner xem)*
+- [ ] M0-03 Prototype 3D environment + 2D sprite + camera + lighting. *(đã dựng trên Windows theo phong cách đã duyệt; chưa chạy trên điện thoại)*
 - [x] M0-04 Verify Windows run/export. *(bản debug, 2026-12-27)*
 - [ ] M0-05 Verify Android export/install/run on a physical device. *(export APK debug đạt; chưa cài lên máy)*
 - [ ] M0-06 Benchmark renderer and document minimum target device.

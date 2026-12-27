@@ -5,7 +5,7 @@
 - Decision owners: Product Owner
 
 ## Context
-HD-2D cần depth of field, ánh sáng và bóng, nhưng phải chạy được trên Android. Chưa có số đo nào. Phong cách sprite: nét rõ, theo [ADR-0009](0009-clean-line-art-direction.md).
+HD-2D cần depth of field, ánh sáng và bóng, nhưng phải chạy được trên Android. Chưa có số đo nào. Phong cách: [ADR-0009](0009-clean-line-art-direction.md); nhân vật là model 3D theo [ADR-0010](0010-3d-cel-shaded-characters.md).
 
 ## Options considered
 1. Mobile: có depth of field, không có SSAO
