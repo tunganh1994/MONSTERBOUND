@@ -15,13 +15,13 @@
 - [x] Tạo `docs/decisions/DECISION_REGISTER.md`.
 - [x] Hoàn thiện ADR-0004, 0005, 0006; đồng bộ Decision Matrix, GDD và TDD.
 - [x] Bổ sung chỉ số đo cho M0.2 và viết hướng dẫn cài đặt.
+- [x] **M0.1 đã đóng.** Final Review và kế hoạch M0.2 được duyệt (2026-12-27).
 
 ## In progress
-- [ ] Kết nối GitHub repository (đã được tạo, chưa có địa chỉ).
+- [ ] Đưa tài liệu lên GitHub repository `tunganh1994/MONSTERBOUND` (Private).
 - [ ] Review and approve GDD/TDD.
 - [ ] M0 technical validation.
-- [ ] M0.1: chờ Product Owner duyệt `docs/planning/M0.1_FINAL_REVIEW.md`.
-- [ ] M0.2: chưa bắt đầu; kế hoạch và danh sách công cụ chờ duyệt.
+- [ ] M0.2: kế hoạch đã duyệt, chưa bắt đầu; chờ xác nhận bản cuối của Setup Guide.
 
 ## Current blockers / unknowns
 - Renderer và phiên bản Godot cho Foundation chờ kết quả prototype.
@@ -31,4 +31,4 @@
 - Project/world/creature names are provisional.
 
 ## Next action
-Product Owner duyệt M0.1 Final Review, kế hoạch M0.2 và hướng dẫn cài đặt. Chưa cài công cụ hoặc viết code trước khi được duyệt.
+Product Owner xác nhận `docs/planning/M0.2_SETUP_GUIDE.md`. Chưa tải, cài công cụ hoặc viết code trước khi được duyệt.

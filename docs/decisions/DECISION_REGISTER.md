@@ -78,7 +78,10 @@ P1-I thu hẹp yêu cầu trước đó trong cùng ngày ("code chạy được
 | N1 | MONSTERBOUND là codename nội bộ, giữ tên repository | Đã có một game bắt quái vật tên "Monsterbound" trên itch.io, nên cần nghiên cứu tên khác | Trước khi công bố game | 2026-12-26 | |
 | N3 | Không dùng cụm "HD-2D" khi quảng bá | Square Enix đã nộp đơn đăng ký nhãn hiệu cụm này | Có tư vấn pháp lý | 2026-12-27 | |
 | R1 | Trước mỗi milestone phải trình bày kế hoạch, file thay đổi, rủi ro và acceptance criteria | Product Owner kiểm soát phạm vi trước khi có code | Product Owner yêu cầu | 2026-12-26 | |
-| R4 | Công cụ và cache đặt ở ổ D. Không đổi biến môi trường, không cài plugin ngoài danh sách được duyệt | Ổ C còn ít dung lượng, và máy của Product Owner không bị thay đổi ngoài ý muốn | Product Owner yêu cầu | 2026-12-27 | |
+| R4 | Công cụ và cache đặt ở ổ D. Không thay đổi vĩnh viễn biến môi trường, không cài plugin ngoài danh sách được duyệt | Ổ C còn ít dung lượng, và máy của Product Owner không bị thay đổi ngoài ý muốn | Product Owner yêu cầu | 2026-12-27 | |
+| R3 | Đọc Decision Register và Decision Matrix trước khi làm việc, ghi trong `CLAUDE.md` | Tránh quên lý do của các quyết định cũ sau nhiều tháng | Không dự kiến | 2026-12-27 | |
+| M0 | Đóng M0.1 theo Final Review | Các điều kiện kết thúc M0.1 đã đạt | Không dự kiến | 2026-12-27 | |
+| M1 | Kế hoạch M0.2: phạm vi prototype, 12 cấu hình đo, bài đo nhiệt 20 phút, điểm dừng gửi ảnh | Kiểm chứng rủi ro đồ họa trước khi làm Foundation | Có kết quả M0.2 | 2026-12-27 | 0001, 0002 |
 | R2 | Không mở rộng gameplay trước khi chứng minh được pipeline đồ họa | Đồ họa trên Android là rủi ro kỹ thuật lớn nhất | M0.2 hoàn thành | 2026-12-26 | |
 
 Cột "Vì sao" ghi lý do Product Owner nêu, hoặc lý do trong đề xuất đã được duyệt.

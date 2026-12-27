@@ -96,7 +96,7 @@ AI phải gọi cùng API luật chiến đấu với người chơi.
 - Capture là vòng lặp gameplay trọng tâm.
 - Tỷ lệ thu phục phải minh bạch, kiểm thử được và cân bằng.
 - Trong Vertical Slice, Capture là một hành động trong trận, chưa cần Inventory. Có thành công và thất bại.
-- Phải xử lý trường hợp party đầy; cách xử lý cụ thể chưa chốt.
+- Phải xử lý trường hợp party đầy; cách xử lý cụ thể chốt trước khi triển khai Capture. Storage/Box là hướng nghiên cứu dài hạn, chưa thuộc Vertical Slice.
 - Party tối đa dự kiến 6.
 - Storage cho bộ sưu tập lớn.
 - Item, currency, shop và inventory phải có giới hạn/stack rules rõ ràng.

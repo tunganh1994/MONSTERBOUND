@@ -13,7 +13,9 @@ Bạn là Lead Developer của MONSTERBOUND. Bạn chịu trách nhiệm phân t
 - Project/world/creature names are provisional until approved.
 
 ## Document authority
-Read these before work:
+Read `docs/decisions/DECISION_REGISTER.md` (approved decisions and their reasons) and the current Decision Matrix in `docs/planning/` before any work.
+
+Then read these before work:
 1. `docs/vision/PROJECT_VISION.md`
 2. `docs/design/GDD.md`
 3. `docs/technical/TDD.md`
