@@ -6,7 +6,8 @@
 - Engine: Godot 4.7.2 Standard cho prototype M0.2 (ADR-0001). Đánh giá lại 4.8.x trước Foundation.
 - Language: GDScript.
 - Rendering: thử Mobile trước, so với Compatibility trên Android thật; chưa khóa (ADR-0002).
-- Platforms: Windows và Android, màn hình ngang (ADR-0003). iOS để giai đoạn sau.
+- Platforms: Windows, Android và iOS là ba nền tảng phát hành chính thức, một codebase (ADR-0008). Build và kiểm thử iOS chờ môi trường macOS/Xcode.
+- Android chỉ dùng màn hình ngang trong initial scope. Hướng màn hình trên iPhone và iPad chờ duyệt (P12).
 - Data: Godot Resources chỉ cho nội dung đóng gói cùng game; JSON là định dạng save chính (ADR-0005) và dùng cho import/export.
 - Version control: Git + GitHub.
 - Automated tests: GUT 9.7.1, dùng với Godot 4.7.x (ADR-0007).
@@ -139,22 +140,69 @@ Use deterministic/random-seed injection where practical so battle logic can be t
 - Write to temporary file, validate, then replace active save.
 - Keep backup/recovery path.
 - Implement migrations explicitly.
-- Never save transient node references or absolute machine paths.
+- Never save transient node references or absolute machine paths. Never hard-code Windows or other OS paths; use `user://` with `/`.
 - Validate structure, types, ranges and IDs before data enters the domain; JSON numbers load as floats, so restore integers explicitly.
 - Test interrupted writes, corrupted saves and migration.
 
-## 9. Input and platform
-- Use Godot InputMap actions, not hard-coded key checks throughout gameplay.
-- Abstract input intent from device-specific controls.
-- Android UI must account for safe areas and touch target sizes.
-- Shared code must not call platform-specific APIs directly; keep them behind adapters.
-- Verify export templates, permissions, signing and device install early.
-- Test on physical Android hardware; emulator-only testing is insufficient.
+## 9. Cross-platform requirements
+Áp dụng từ M0.3 cho Windows, Android và iOS (ADR-0008). M0.2 giữ nguyên phạm vi đã duyệt.
+
+### 9.1 Gameplay logic
+- Domain và luật chơi không kiểm tra hệ điều hành, không đọc file, input hoặc kích thước màn hình.
+- Cùng dữ liệu đầu vào và random seed phải cho cùng kết quả trên mọi nền tảng.
+
+### 9.2 Input
+- Dùng Godot InputMap, không kiểm tra phím trực tiếp trong gameplay.
+- Bàn phím, chuột và cảm ứng được đổi thành cùng một intent (di chuyển, tương tác, xác nhận, hủy) trước khi tới Application.
+- Mọi chức năng phải dùng được chỉ bằng cảm ứng. Không có chức năng chỉ dựa vào hover, chuột phải hoặc phím tắt.
+- Nút Back chỉ có trên Android, nên mọi màn hình cần nút quay lại nhìn thấy được.
+
+### 9.3 UI và màn hình
+- Dùng anchor và container, không đặt vị trí cứng theo một độ phân giải.
+- Kiểm tra ở các tỷ lệ 4:3, 16:10, 16:9 và 19,5:9.
+- Đọc safe area từ `DisplayServer`; nút và chữ quan trọng nằm trong safe area, còn nền có thể tràn ra ngoài.
+- Bố cục cập nhật khi kích thước cửa sổ đổi lúc đang chạy. Windows và iPad đều có trường hợp này.
+- Khung hình camera 3D phải được kiểm tra ở 4:3, để không lộ mép bản đồ hoặc che nhân vật.
+- Nút cảm ứng đủ lớn trên điện thoại.
+
+### 9.4 Save và đường dẫn
+- Chỉ dùng `user://` cho dữ liệu ghi và `res://` cho nội dung đóng gói, với dấu `/`.
+- Không có ổ đĩa, thư mục người dùng hoặc dấu `\` trong code và dữ liệu.
+
+### 9.5 Tên file
+- File trong project Godot dùng `snake_case` chữ thường. Ngoại lệ: tài liệu và file của addon.
+- Đường dẫn tham chiếu phải khớp chính xác chữ hoa và chữ thường. Windows bỏ qua sai khác này, nhưng gói game đã export thì không.
+- Không có hai file chỉ khác nhau ở chữ hoa và chữ thường.
+- Foundation có kiểm tra tự động cho ba quy tắc trên.
+
+### 9.6 API riêng của nền tảng
+- Code dùng chung không gọi trực tiếp API riêng của một nền tảng; phần đó nằm sau adapter ở Infrastructure.
+- Chỉ tạo adapter khi có tính năng cần. Không bọc lại những API mà Godot đã hỗ trợ trên cả ba nền tảng.
+- Plugin native phải hỗ trợ cả Android và iOS, hoặc có cách thay thế, trước khi được đề xuất.
+
+### 9.7 Vòng đời ứng dụng
+
+| Sự kiện | Thông báo của Godot | Nền tảng | Cách xử lý |
+|---|---|---|---|
+| Tạm dừng | `NOTIFICATION_APPLICATION_PAUSED` | Android, iOS | Dừng game và âm thanh, hoàn tất ghi save đang dở |
+| Tiếp tục | `NOTIFICATION_APPLICATION_RESUMED` | Android, iOS | Mở lại ở trạng thái tạm dừng, không tính thời gian đã trôi qua |
+| Mất focus | `NOTIFICATION_APPLICATION_FOCUS_OUT` | Cả ba | Nhả mọi phím và điểm chạm đang giữ. Không coi là thoát game |
+| Có lại focus | `NOTIFICATION_APPLICATION_FOCUS_IN` | Cả ba | Nhận input trở lại |
+
+- iOS chỉ cho khoảng 5 giây sau khi tạm dừng, nên save phải ngắn và không được dựa vào thời điểm này làm điểm lưu duy nhất.
+- Game phải chịu được việc bị hệ điều hành tắt khi đang chạy nền.
+
+### 9.8 Kiểm chứng theo nền tảng
+- Render và hiệu năng được đo riêng trên từng nền tảng. Không suy ra kết quả iOS từ Android.
+- Cấu hình đồ họa có thể khác nhau theo nền tảng; luật chơi và save thì không.
+- Kiểm tra export template, quyền, ký app và cài đặt sớm.
+- Thử trên máy Android thật, và trên iPhone, iPad thật khi có bản build. Chỉ dùng emulator hoặc simulator là không đủ.
 
 ## 10. Performance
 Initial targets are provisional:
 - Windows: 60 FPS target.
 - Android: 30 FPS baseline, 60 FPS on capable devices.
+- iOS: mục tiêu chưa chốt; đặt sau lần đo đầu tiên trên iPhone và iPad thật.
 Report average FPS, 1% low FPS, P95 frame time and RAM.
 Measure frame time, memory, loading time, draw calls and battery/thermal behavior.
 Do not promise performance until tested on a defined device matrix.
@@ -164,14 +212,15 @@ Do not promise performance until tested on a defined device matrix.
 - Integration: repositories, save/load, content validation.
 - Scene smoke tests: boot, scene transitions, input.
 - Gameplay tests: battle, capture, progression.
-- Platform checks: Windows export and Android install/run.
+- Platform checks: Windows export and Android install/run at each milestone; iOS build, install and run when macOS/Xcode is available, and always at the iOS Release Gate.
+- Cross-platform checks without a Mac: file-name check, UI at the ratios in 9.3, pause/resume and kill-while-saving on Android.
 - Regression tests for every bug fixed.
 
 ## 12. Security and robustness
 - Never execute arbitrary code from content files.
 - Validate IDs, references, numeric ranges and enum values.
 - Handle missing assets/content gracefully in development builds.
-- Do not commit secrets or Android signing credentials.
+- Do not commit secrets, Android signing credentials, or Apple certificates and provisioning profiles.
 - Keep third-party licenses recorded.
 
 ## 13. Milestone 0 decisions to validate
@@ -179,6 +228,6 @@ Do not promise performance until tested on a defined device matrix.
 2. Renderer choice after Windows/Android prototype.
 3. GDScript-only baseline vs any C# requirement.
 4. Android minimum OS/device tier.
-5. Landscape vs portrait: đã chốt màn hình ngang (ADR-0003).
+5. Landscape vs portrait: đã chốt màn hình ngang cho Android (ADR-0008).
 6. CI feasibility.
 7. HD-2D camera/sprite pipeline proof of concept.

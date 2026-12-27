@@ -16,7 +16,7 @@ Một game nhập vai phiêu lưu thu thập sinh vật trong thế giới AETHE
 ## 3. Target platforms and mode
 - Windows: keyboard/mouse, hỗ trợ controller là mục tiêu cần đánh giá.
 - Android: touch-first, chỉ dùng màn hình ngang trong initial scope.
-- iOS: chưa nằm trong cam kết nghiệm thu; để giai đoạn sau.
+- iOS (iPhone và iPad): nền tảng phát hành chính thức, touch-first. Việc build và kiểm thử chờ môi trường macOS/Xcode. Hướng màn hình chờ duyệt (P12).
 - Single-player, offline-first.
 - Không có online PvP, trading, multiplayer, account service hoặc microtransactions trong initial scope.
 
@@ -120,12 +120,12 @@ HD-2D hybrid, tham khảo phong cách Octopath Traveler: pixel art, môi trườ
 - Lighting, shadow, particles, weather và depth effects có kiểm soát.
 - Battle presentation có thể dùng bố cục riêng.
 - Prototype dùng placeholder có license phù hợp; chưa sản xuất art chính thức.
-- Cần prototype pixel-art readability, camera, sprite sorting, shadows, post-processing và hiệu năng Android trước khi cam kết pipeline.
+- Cần prototype pixel-art readability, camera, sprite sorting, shadows, post-processing và hiệu năng Android trước khi cam kết pipeline. Hiệu năng iOS được kiểm chứng riêng khi có bản build.
 
 Âm nhạc, hiệu ứng âm thanh và hình ảnh phải nguyên bản hoặc có license phù hợp.
 
 ## 11. UX and accessibility
-- UI thích ứng với độ phân giải và safe area Android.
+- UI thích ứng với nhiều tỷ lệ màn hình (từ iPad 4:3 tới điện thoại màn hình dài) và safe area trên Android và iOS.
 - Có thể điều khiển bằng touch và keyboard/mouse.
 - Cỡ chữ, tương phản, tốc độ text và tùy chọn giảm hiệu ứng cần được đánh giá.
 - Hỗ trợ save slots và cảnh báo khi ghi đè.
@@ -154,6 +154,6 @@ Dời ra sau Vertical Slice: Inventory, XP và Leveling, Evolution, Shop, Econom
 - Tên thương mại của game (nghiên cứu trước khi công bố), thế giới và sinh vật.
 - Camera perspective và cách xử lý pixel-perfect trong môi trường 3D.
 - Combat rules, type chart và capture formula.
-- Target Android device tier.
+- Target Android và iOS device tier.
 - Controller support.
 - Mức độ tuyến tính/tự do của thế giới.

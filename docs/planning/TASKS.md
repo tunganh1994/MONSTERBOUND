@@ -9,11 +9,24 @@
 - [ ] M0-04 Verify Windows run/export.
 - [ ] M0-05 Verify Android export/install/run on a physical device.
 - [ ] M0-06 Benchmark renderer and document minimum target device.
-- [ ] M0-07 Decide orientation and input baseline. *(màn hình ngang: ADR-0003, đã duyệt; input chưa làm)*
+- [ ] M0-07 Decide orientation and input baseline. *(màn hình ngang trên Android: ADR-0008, đã duyệt; input chưa làm)*
 - [ ] M0-08 Establish project folders, naming conventions and Git ignore.
 - [ ] M0-09 Add boot scene and minimal smoke test.
 - [ ] M0-10 Update TDD, ADRs and PROGRESS.
 - [ ] M0-11 Re-run the prototype on the latest Godot 4.8.x and choose the Foundation version.
+
+### iOS — waiting for macOS/Xcode (official release target)
+- [ ] IOS-01 Get access to macOS and Xcode (own Mac or a cloud build service).
+- [ ] IOS-02 Record iPhone and iPad models and OS versions.
+- [ ] IOS-03 First export and run on a real iPhone and iPad. *(thời điểm chờ duyệt: P13)*
+- [ ] IOS-04 Measure both renderers on iOS and update ADR-0002.
+- [ ] IOS-05 Pass the iOS Release Gate in `ROADMAP.md`.
+
+### Cross-platform — from M0.3
+- [ ] XP-01 Automated file-name check (TDD 9.5).
+- [ ] XP-02 UI base checked at 4:3, 16:10, 16:9 and 19.5:9 with safe areas (TDD 9.3).
+- [ ] XP-03 Keyboard, mouse and touch mapped to shared intents (TDD 9.2).
+- [ ] XP-04 Pause, resume, focus loss and kill-while-saving tested on Android (TDD 9.7).
 
 ## Definition of Done
 - Acceptance criteria are met.

@@ -5,7 +5,7 @@ Bộ khởi tạo dự án cho một game Monster Collecting RPG quy mô lớn, 
 ## Định hướng đã chốt
 - Engine: Godot 4.x (minor version sẽ được pin tại Milestone 0)
 - Ngôn ngữ: GDScript
-- Nền tảng mục tiêu: Windows + Android
+- Nền tảng phát hành chính thức: Windows, Android và iOS (build và kiểm thử iOS chờ môi trường macOS/Xcode)
 - Đồ họa: hybrid HD-2D — nhân vật/sinh vật 2D, môi trường 3D
 - Chế độ: single-player, offline trước
 - Repository: GitHub repository mới

@@ -21,6 +21,8 @@ Chọn JSON làm định dạng save chính.
 - **Validation:** kiểm tra cấu trúc, kiểu, khoảng giá trị và ID trước khi đưa dữ liệu vào Domain.
 - **Atomic write:** ghi file tạm, đọc lại và kiểm tra, chuyển save hiện tại thành bản sao lưu, rồi đổi tên file tạm thành save chính.
 - **Khôi phục:** nếu save chính hỏng hoặc thiếu, thử bản sao lưu và báo cho người chơi. Không âm thầm tạo save mới.
+- **Đường dẫn:** chỉ dùng `user://` và dấu `/`. Không ghi cứng đường dẫn của Windows hoặc nền tảng khác.
+- **Khi app bị tạm dừng:** ghi save phải ngắn. iOS chỉ cho khoảng 5 giây sau khi app bị tạm dừng, quá thời gian đó app bị tắt. Không dùng thời điểm này làm điểm lưu duy nhất.
 - **Phiên bản mới hơn:** từ chối tải và không ghi đè.
 
 ## Rationale
@@ -38,4 +40,4 @@ Test bắt buộc:
 - Ghi bị ngắt ở từng bước: luôn còn một save đọc được.
 - Migration từ từng phiên bản cũ, dùng file mẫu lưu trong repo.
 
-Test thêm: save từ phiên bản mới hơn, số nguyên giữ đúng kiểu, và tải lại đúng sau khi khởi động lại game.
+Test thêm (thời gian ghi khi app bị tạm dừng đo trên máy Android thật, rồi trên iOS khi có bản build): save từ phiên bản mới hơn, số nguyên giữ đúng kiểu, và tải lại đúng sau khi khởi động lại game.

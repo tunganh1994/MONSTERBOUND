@@ -11,7 +11,7 @@ MONSTERBOUND là một game nhập vai phiêu lưu thu thập sinh vật nguyên
 
 ## Product boundaries
 - Game đơn, offline trong giai đoạn đầu.
-- Windows và Android là nền tảng mục tiêu.
+- Windows, Android và iOS là ba nền tảng phát hành chính thức, dùng chung một codebase.
 - HD-2D là định hướng hình ảnh, cần prototype sớm để kiểm chứng hiệu năng và khả năng đọc hình.
 - Massive là tầm nhìn dài hạn; nội dung được phát triển theo vùng và milestone.
 - Không dùng tài sản, tên gọi, nhân vật, cốt truyện, bản đồ, âm nhạc hoặc dữ liệu Pokémon.
@@ -26,4 +26,4 @@ Người chơi có thể:
 - thu phục sinh vật,
 - lưu và tải lại tiến trình.
 
-Vertical slice phải chạy được trên Windows và có bản kiểm thử Android trước khi mở rộng sản xuất nội dung.
+Vertical slice phải chạy được trên Windows và có bản kiểm thử Android trước khi mở rộng sản xuất nội dung. Bản iOS được build và kiểm thử khi có môi trường macOS/Xcode, và bắt buộc phải đạt iOS Release Gate trước khi phát hành.

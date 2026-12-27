@@ -15,6 +15,8 @@ HD-2D cần depth of field, ánh sáng và bóng, nhưng phải chạy được 
 ## Decision
 Chưa chốt renderer. Thử Mobile trước, Compatibility là dự phòng, dùng cùng một cảnh trên Windows và Android. Không mặc định Mobile là lựa chọn cuối cùng. Với Compatibility, thử thêm DOF tự làm bằng shader.
 
+**Phạm vi của kết quả (bổ sung 2026-12-27, theo ADR-0008):** M0.2 chỉ đo trên Windows và Android, nên chỉ chọn được renderer cho hai nền tảng này. Renderer trên iOS phải được xác nhận trên iPhone và iPad thật, và có thể khác nếu số đo yêu cầu. Trên iOS, Mobile chạy bằng Metal, còn Compatibility dùng OpenGL ES mà Apple đã đánh dấu là lỗi thời (deprecated).
+
 ## Rationale
 Mobile là renderer duy nhất có depth of field mà tài liệu Godot khuyên dùng trên điện thoại.
 

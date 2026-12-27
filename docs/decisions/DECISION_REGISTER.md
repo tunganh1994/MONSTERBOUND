@@ -16,6 +16,7 @@ Sổ ghi các quyết định **đã được Product Owner duyệt**, kèm lý 
 |---|---|---|---|---|---|
 | E1 | GDScript, chưa cần C# | Product Owner ưu tiên GDScript. Export C# lên Android và iOS còn ở mức thử nghiệm theo tài liệu Godot 4.7 | Có nhu cầu mà GDScript không đáp ứng được, kèm số đo | 2026-12-26 | 0001 |
 | E2 | Godot 4.7.2 cho prototype M0.2, không dùng 4.8 ngay | 4.8 mới phát hành 10/12/2026, còn lỗi mở về đồ họa ở đúng phần cần đo, và GUT chưa ghi hỗ trợ 4.8 | Cuối M0.2, chạy lại prototype trên 4.8.x | 2026-12-27 | 0001 |
+| E6 | Tiếp tục dùng Godot 4.x, không chuyển sang Flutter hoặc React Native | Game cần môi trường 3D, ánh sáng, bóng, DOF, sprite, animation và gameplay. Hai framework này không thay thế được game engine | Không dự kiến | 2026-12-27 | 0008 |
 | E4 | GUT 9.7.1 | Có bản riêng cho Godot 4.7.x, license MIT, chạy được bằng dòng lệnh | Đổi phiên bản Godot | 2026-12-27 | 0007 |
 | E5 | Commit `export_presets.cfg` | Cần cho build tự động. Mật khẩu ký app nằm ở file khác, không được commit | Không dự kiến | 2026-12-27 | |
 
@@ -33,14 +34,24 @@ Sổ ghi các quyết định **đã được Product Owner duyệt**, kèm lý 
 
 | ID | Quyết định | Vì sao | Xem lại khi | Ngày duyệt | ADR |
 |---|---|---|---|---|---|
-| P1-W | Windows là nền tảng được kiểm thử và nghiệm thu | Product Owner có máy Windows | Không dự kiến | 2026-12-27 | 0003 |
-| P1-A | Android là nền tảng được kiểm thử và nghiệm thu | Product Owner có điện thoại Android thật | Không dự kiến | 2026-12-27 | 0003 |
-| P2 | Màn hình ngang là hướng duy nhất trên Android trong initial scope | Product Owner chọn. Dùng chung bố cục với Windows, chỉ cần thiết kế một giao diện | Sau initial scope | 2026-12-27 | 0003 |
-| P3 | Thử trên Redmi K100 Pro Max | Là máy Android duy nhất hiện có. Đây là máy cao cấp, không đại diện cho máy phổ thông | Có máy tầm trung hoặc yếu | 2026-12-27 | 0003 |
-| P1-I | iOS: Deferred for validation. Không nằm trong cam kết nghiệm thu, không tạo build, không ghi là đã hỗ trợ | Chưa có Mac hoặc iPhone. Godot bắt buộc export iOS trên macOS có Xcode, và không thể nghiệm thu khi không có máy thật | Có Mac và iPhone, hoặc dịch vụ build macOS và iPhone | 2026-12-27 | 0003 |
-| P8 | Giữ code dùng chung không phụ thuộc nền tảng | Để mở rộng sang iOS sau này mà không phải viết lại | Không dự kiến | 2026-12-27 | 0003, 0004 |
+| P1-W | Windows là nền tảng phát hành chính thức | Product Owner quyết định. Có máy để build và kiểm thử ngay | Không dự kiến | 2026-12-27 | 0008 |
+| P1-A | Android là nền tảng phát hành chính thức | Product Owner quyết định. Có điện thoại thật để kiểm thử ngay | Không dự kiến | 2026-12-27 | 0008 |
+| P2 | Màn hình ngang là hướng duy nhất trên Android trong initial scope | Product Owner chọn. Dùng chung bố cục với Windows, chỉ cần thiết kế một giao diện | Sau initial scope | 2026-12-27 | 0008 |
+| P3 | Thử trên Redmi K100 Pro Max | Là máy Android duy nhất hiện có. Đây là máy cao cấp, không đại diện cho máy phổ thông | Có máy tầm trung hoặc yếu | 2026-12-27 | 0008 |
+| P1-I | iOS là nền tảng phát hành chính thức | Product Owner quyết định. iOS không bị loại khỏi phạm vi sản phẩm | Không dự kiến | 2026-12-27 | 0008 |
+| P1-B | Hoãn việc build và kiểm thử iOS | Có iPhone và iPad nhưng chưa có Mac. Godot chỉ export iOS trên macOS có Xcode | Có môi trường macOS và Xcode | 2026-12-27 | 0008 |
+| P8 | Một codebase dùng chung cho ba nền tảng, thiết kế đa nền tảng ngay từ đầu | Tránh phải viết lại UI, save và input khi làm iOS | Không dự kiến | 2026-12-27 | 0004, 0008 |
+| P10 | Áp dụng các yêu cầu đa nền tảng ở mục 9 của TDD từ M0.3 trở đi. M0.2 giữ nguyên phạm vi Windows và Android | Product Owner yêu cầu. Không over-engineer hoặc tạo abstraction không cần thiết | Không dự kiến | 2026-12-27 | 0008 |
+| P11 | iOS Release Gate: phải build trên macOS/Xcode, cài và kiểm thử trên iPhone và iPad thật trước khi phát hành iOS | Kết quả trên Windows và Android không chứng minh được iOS | Không dự kiến | 2026-12-27 | 0008 |
 
-P1-I thu hẹp yêu cầu trước đó trong cùng ngày ("code chạy được cả trên iOS").
+### Đã được thay (chỉ để tra cứu)
+
+| ID | Quyết định cũ | Vì sao lúc đó | Được thay bởi | Ngày duyệt | ADR |
+|---|---|---|---|---|---|
+| P1-W cũ | Windows là nền tảng được kiểm thử và nghiệm thu | Product Owner có máy Windows | P1-W | 2026-12-27 | 0003 |
+| P1-A cũ | Android là nền tảng được kiểm thử và nghiệm thu | Product Owner có điện thoại Android thật | P1-A | 2026-12-27 | 0003 |
+| P1-I cũ | iOS: Deferred for validation, không nằm trong cam kết nghiệm thu | Khi đó chưa xác nhận có Mac hoặc iPhone | P1-I và P1-B | 2026-12-27 | 0003 |
+| P8 cũ | Giữ code dùng chung không phụ thuộc nền tảng, để mở rộng sang iOS sau này | iOS khi đó chưa phải nền tảng chính thức | P8 | 2026-12-27 | 0003, 0004 |
 
 ## Kiến trúc
 

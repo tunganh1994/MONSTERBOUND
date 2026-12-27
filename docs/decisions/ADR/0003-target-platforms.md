@@ -1,8 +1,10 @@
 # ADR-0003: Windows và Android, màn hình ngang
 
-- Status: Accepted (2026-12-27). iOS: Deferred for validation
+- Status: Superseded by [ADR-0008](0008-cross-platform-strategy.md) (2026-12-27)
 - Date: 2026-12-26
 - Decision owners: Product Owner
+
+> Nội dung dưới đây được giữ để tra cứu. Phần nói iOS nằm ngoài cam kết **không còn hiệu lực**: iOS là nền tảng phát hành chính thức theo ADR-0008.
 
 ## Context
 Product Owner xác nhận hiện chỉ có máy Windows và một điện thoại Android thật (Redmi K100 Pro Max). Chưa có Mac hoặc iPhone. Trước đó trong ngày 2026-12-27 có yêu cầu code chạy được trên iOS; quyết định này thu hẹp yêu cầu đó.

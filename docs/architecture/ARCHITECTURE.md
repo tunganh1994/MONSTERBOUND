@@ -4,7 +4,8 @@
 - Domain rules remain testable without rendering or scene tree.
 - Content is data-driven but validated.
 - Systems communicate through explicit interfaces and events.
-- Platform-specific details stay behind adapters.
+- One shared codebase for Windows, Android and iOS (ADR-0008).
+- Platform-specific details stay behind adapters, created only when a feature needs one.
 - Architecture scales by feature, not by one giant manager.
 
 ## Dependency sketch
@@ -32,6 +33,21 @@ Infrastructure may implement interfaces required by Application/Domain; domain c
 - Quest: objectives, conditions and rewards.
 - Dialogue: nodes, conditions, choices and localization.
 - Save: serialization, validation, migration and recovery.
+
+## Cross-platform boundaries
+Details and test requirements are in TDD section 9.
+
+| Concern | Where it lives | Rule |
+|---|---|---|
+| Game rules | Domain | No OS checks, file access, input or screen size |
+| Input | Presentation | Keyboard, mouse and touch become the same intents before reaching Application |
+| Screen shape and safe area | Presentation | Layout reacts to size changes at runtime |
+| Pause, resume, focus loss | Presentation receives the engine notification, Application decides | Domain never knows the app was paused |
+| Save location | Infrastructure | `user://` only |
+| Graphics settings | Project settings and presentation | May differ per platform; game rules may not |
+| Native APIs (store, haptics, ...) | Infrastructure adapter | Only when a real feature needs it |
+
+Godot already hides most platform differences. Do not wrap engine APIs that already work on all three platforms.
 
 ## Rules
 - Stable IDs for all persistent entities.

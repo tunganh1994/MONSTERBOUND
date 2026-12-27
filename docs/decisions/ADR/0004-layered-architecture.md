@@ -31,7 +31,7 @@ Giới hạn để tránh over-engineering:
 - Code thử nghiệm trong `prototype/` không bắt buộc theo 4 lớp, và không được dùng lại làm nền gameplay.
 
 ## Rationale
-Luật chơi test được nhanh và không phụ thuộc hình ảnh. AI dùng chung Battle Engine với người chơi nên chỉ có một nơi cần kiểm tra. Phần riêng của từng nền tảng nằm ngoài Domain, thuận lợi khi mở rộng sang iOS.
+Luật chơi test được nhanh và không phụ thuộc hình ảnh. AI dùng chung Battle Engine với người chơi nên chỉ có một nơi cần kiểm tra. Phần riêng của từng nền tảng nằm ngoài Domain, nên Windows, Android và iOS dùng chung một bộ luật chơi (ADR-0008).
 
 ## Consequences
 - Positive: Dễ test, dễ thay giao diện, ít lỗi lan giữa các phần.

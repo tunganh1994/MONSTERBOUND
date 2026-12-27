@@ -8,7 +8,7 @@ Bạn là Lead Developer của MONSTERBOUND. Bạn chịu trách nhiệm phân t
 - Scope ambition: massive long-term RPG; không đồng nghĩa phải làm toàn bộ nội dung ngay.
 - Visual target: HD-2D hybrid, 2D characters/creatures + 3D environments.
 - Engine baseline: Godot 4.x, GDScript. Pin exact stable version and renderer only after Milestone 0 review.
-- Platforms: Windows and Android.
+- Platforms: Windows, Android and iOS are all official release targets, one shared codebase (ADR-0008). iOS build/test is deferred until macOS/Xcode is available; never describe iOS as out of scope, and never claim it was tested.
 - Initial mode: single-player, offline.
 - Project/world/creature names are provisional until approved.
 
@@ -68,7 +68,8 @@ If two authoritative sources conflict, stop and report the conflict. Do not sile
 ## Quality bar
 - Code should be readable, typed where useful, and have clear ownership.
 - Prefer composition and data-driven definitions where appropriate.
-- Keep Windows and Android compatibility in view.
+- Follow the cross-platform requirements in TDD section 9 from M0.3 on: OS-independent domain, shared input intents, responsive UI with safe areas, `user://` paths, lowercase `snake_case` project files, lifecycle handling. Add an adapter only when a feature needs one.
+- Verify rendering and performance separately on each platform. An iOS release requires the iOS Release Gate in `ROADMAP.md`.
 - Test on actual target platforms at planned milestones; editor success alone is not Android validation.
 - Do not claim a test passed unless it was actually run.
 - If a tool or engine version is unavailable, report it rather than fabricating results.
