@@ -17,15 +17,15 @@ One record per character. Visual rules are in [MONSTERBOUND_VISUAL_STYLE_GUIDE.m
 | :--- | :--- | :--- | :--- |
 | 1–4 | ID, name, role, region | draft | See overview. The region comes from the Product Owner's folder example |
 | 5 | Identity reference | supplied by Product Owner | [`MASTER_CHARACTER_REFERENCE.png`](references/MASTER_CHARACTER_REFERENCE.png) |
-| 6 | Full-body front view | in_review | [`CHAR-001_ARIS_front_v01.png`](../../assets/art/characters/region_01/CHAR-001_ARIS/review/CHAR-001_ARIS_front_v01.png) (`832×1248` PNG; awaiting PO approval before Phase 2 views) |
-| 7 | Three-quarter view | missing | The reference is close to this angle, but posed and only 180×392 px |
-| 8 | Side view | missing | |
-| 9 | Back view | missing | |
-| 10 | Expression sheet | missing | |
-| 11 | Outfit and accessory sheet | missing | |
+| 6 | Full-body front view | approved | [`CHAR-001_ARIS_front_v01.png`](../../assets/art/characters/region_01/CHAR-001_ARIS/approved/CHAR-001_ARIS_front_v01.png) (`832×1248` PNG; approved by Product Owner 2026-12-28) |
+| 7 | Three-quarter view | in_review | [`CHAR-001_ARIS_three_quarter_v01.png`](../../assets/art/characters/region_01/CHAR-001_ARIS/review/CHAR-001_ARIS_three_quarter_v01.png) (`832×1248` PNG; awaiting PO approval) |
+| 8 | Side view | in_review | [`CHAR-001_ARIS_side_v01.png`](../../assets/art/characters/region_01/CHAR-001_ARIS/review/CHAR-001_ARIS_side_v01.png) (`832×1248` PNG; exact right-facing profile, awaiting PO approval) |
+| 9 | Back view | in_review | [`CHAR-001_ARIS_back_v01.png`](../../assets/art/characters/region_01/CHAR-001_ARIS/review/CHAR-001_ARIS_back_v01.png) (`832×1248` PNG; exact 180° back view, awaiting PO approval) |
+| 10 | Expression sheet | in_review | [`CHAR-001_ARIS_expressions_v01.png`](../../assets/art/characters/region_01/CHAR-001_ARIS/review/CHAR-001_ARIS_expressions_v01.png) (`1248×832` PNG; 6 expressions, awaiting PO approval) |
+| 11 | Outfit and accessory sheet | in_review | [`CHAR-001_ARIS_outfit_v01.png`](../../assets/art/characters/region_01/CHAR-001_ARIS/review/CHAR-001_ARIS_outfit_v01.png) (`1248×832` PNG; 6 isolated pieces, satchel closed, awaiting PO approval) |
 | 12 | Color palette | draft | Below |
 | 13 | Asset metadata | in_review | [`metadata.json`](../../assets/art/characters/region_01/CHAR-001_ARIS/metadata.json) |
-| 14 | Approval status | in_review | Front view v01 submitted for PO review; no asset approved yet (ADR-0010) |
+| 14 | Approval status | in_review | Front view approved by PO; 5 remaining sheets in `review/` awaiting PO approval (ADR-0010) |
 
 ### Identity traits (Aris only)
 

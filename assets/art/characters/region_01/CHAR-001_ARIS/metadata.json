@@ -6,14 +6,21 @@
   "region": "region_01",
   "description": "Main character, a young adventurer. Provisional name. Identity traits and palette: docs/art/CHARACTER_ASSET_REGISTRY.md.",
   "reference_paths": [
-    "docs/art/references/MASTER_CHARACTER_REFERENCE.png"
+    "docs/art/references/MASTER_CHARACTER_REFERENCE.png",
+    "assets/art/characters/region_01/CHAR-001_ARIS/approved/CHAR-001_ARIS_front_v01.png"
   ],
   "output_paths": {
     "concept": [],
     "review": [
-      "assets/art/characters/region_01/CHAR-001_ARIS/review/CHAR-001_ARIS_front_v01.png"
+      "assets/art/characters/region_01/CHAR-001_ARIS/review/CHAR-001_ARIS_three_quarter_v01.png",
+      "assets/art/characters/region_01/CHAR-001_ARIS/review/CHAR-001_ARIS_side_v01.png",
+      "assets/art/characters/region_01/CHAR-001_ARIS/review/CHAR-001_ARIS_back_v01.png",
+      "assets/art/characters/region_01/CHAR-001_ARIS/review/CHAR-001_ARIS_expressions_v01.png",
+      "assets/art/characters/region_01/CHAR-001_ARIS/review/CHAR-001_ARIS_outfit_v01.png"
     ],
-    "approved": [],
+    "approved": [
+      "assets/art/characters/region_01/CHAR-001_ARIS/approved/CHAR-001_ARIS_front_v01.png"
+    ],
     "rejected": []
   },
   "approval_status": "in_review",
@@ -33,6 +40,28 @@
         "assets/art/characters/region_01/CHAR-001_ARIS/review/CHAR-001_ARIS_front_v01.png"
       ],
       "note": "Phase 1 full-body front view (832x1248 PNG, 586x1115 figure, 898,187 B, SHA-256 0fbefc9df4220975b7c87fe237f300644d2f911fe4b2c323b845fa2bfa381bc4) generated from MASTER_CHARACTER_REFERENCE.png after PO Step 1 approval. Passed Section 7 and STYLE-12 internal checks; satchel closed per STYLE-11. Awaiting explicit PO approval before moving to approved/ or generating remaining views."
+    },
+    {
+      "date": "2026-12-28",
+      "event": "approved",
+      "by": "Product Owner",
+      "files": [
+        "assets/art/characters/region_01/CHAR-001_ARIS/approved/CHAR-001_ARIS_front_v01.png"
+      ],
+      "note": "Explicit PO approval: 'ok approve. nice'. Moved unmodified (same SHA-256) from review/ to approved/."
+    },
+    {
+      "date": "2026-12-28",
+      "event": "submitted",
+      "by": "Antigravity (generate_image)",
+      "files": [
+        "assets/art/characters/region_01/CHAR-001_ARIS/review/CHAR-001_ARIS_three_quarter_v01.png",
+        "assets/art/characters/region_01/CHAR-001_ARIS/review/CHAR-001_ARIS_side_v01.png",
+        "assets/art/characters/region_01/CHAR-001_ARIS/review/CHAR-001_ARIS_back_v01.png",
+        "assets/art/characters/region_01/CHAR-001_ARIS/review/CHAR-001_ARIS_expressions_v01.png",
+        "assets/art/characters/region_01/CHAR-001_ARIS/review/CHAR-001_ARIS_outfit_v01.png"
+      ],
+      "note": "Phase 2 character sheets generated using approved CHAR-001_ARIS_front_v01.png + MASTER_CHARACTER_REFERENCE.png. All 4 turnaround views aligned in height/scale and foot baseline (832x1248 PNG); expressions (6 busts) and outfit callout sheets (1248x832 PNG); satchel closed per STYLE-11. Awaiting explicit PO approval."
     }
   ]
 }
