@@ -34,6 +34,6 @@ Theo đề xuất đã được chọn, chỉ khối 3D đáp ứng được yê
 - Follow-up work: Đo lại trên Redmi K100 Pro Max với nhân vật 3D. Đặt giới hạn số đa giác, xương và vật liệu từ kết quả đo.
 
 ## Validation
-- Video đủ 7 tình huống ở mục 7.1 của TDD, do Product Owner đánh giá.
+- Video đủ 7 tình huống ở mục 7.1 của TDD, do Product Owner đánh giá. **Đã duyệt 2026-12-28 (G19), chỉ phần chuyển động.**
 - Product Owner duyệt ngoại hình nhân vật chính so với ảnh chuẩn.
 - Đo FPS, thời gian khung hình và RAM trên máy thật.
