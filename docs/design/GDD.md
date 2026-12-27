@@ -114,7 +114,7 @@ AI phải gọi cùng API luật chiến đấu với người chơi.
 - Không dùng index mảng làm ID nhiệm vụ hoặc hội thoại.
 
 ## 10. Visual and audio direction
-Nhân vật và sinh vật là model 3D cel shading, outline rõ, màu đậm, trong môi trường 3D có ánh sáng và depth of field nổi bật (ADR-0009, ADR-0010). Luật tạo hình chung: [STYLE_BIBLE](STYLE_BIBLE.md). Chỉ tham khảo phong cách của game khác, không dùng lại tài sản. "HD-2D" là cách gọi nội bộ, không dùng khi quảng bá.
+Nhân vật và sinh vật là model 3D cel shading, outline rõ, màu đậm, trong môi trường 3D có ánh sáng nổi bật và depth of field nhẹ (ADR-0009, ADR-0010). Luật hình ảnh chính thức: [Visual Style Guide](../art/MONSTERBOUND_VISUAL_STYLE_GUIDE.md). Chỉ tham khảo phong cách của game khác, không dùng lại tài sản. "HD-2D" là cách gọi nội bộ, không dùng khi quảng bá.
 - Người, NPC và sinh vật: model 3D cùng một phong cách, viền rõ, bóng đổ thành mảng.
 - Màu nhân vật không bị nhợt nhạt dưới ánh sáng và sương của cảnh.
 - Môi trường: 3D Stylized với cel shading, outline rõ và nhiều lớp chiều sâu.

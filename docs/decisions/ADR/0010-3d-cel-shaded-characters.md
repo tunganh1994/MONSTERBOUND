@@ -16,7 +16,7 @@ Product Owner không chấp nhận mẫu đi bộ 2D đầu tiên. Yêu cầu m�
 Chọn phương án 1.
 
 - Nhân vật chính, NPC và sinh vật là model 3D cel shading, giữ outline rõ và màu đậm. Nhân vật chính làm trước, giáo sư và sinh vật dựng lại sau.
-- Phong cách theo [STYLE_BIBLE](../../design/STYLE_BIBLE.md) và hai ảnh chuẩn trong đó.
+- Phong cách theo [Visual Style Guide](../../art/MONSTERBOUND_VISUAL_STYLE_GUIDE.md) và hai ảnh chuẩn trong đó.
 - Hình vẽ trước, bên và sau có thể dùng làm mẫu để dựng model, không phải hình dùng trực tiếp trong game.
 - **Ngoại hình cuối cùng của nhân vật chính chưa được duyệt.** Model đưa vào prototype sau khi Product Owner duyệt mẫu.
 - Yêu cầu chuyển động nằm ở mục 7.1 của [TDD](../../technical/TDD.md).

@@ -2,7 +2,7 @@
 
 This directory stores original, PO-approved visual reference assets used for art direction and asset generation.
 
-> **Authority:** Explicit PO update (2026-12-27) + [ADR-0009](../../decisions/ADR/0009-clean-line-art-direction.md) + [STYLE_BIBLE.md](../STYLE_BIBLE.md).
+> **Authority:** Explicit PO update (2026-12-27) + [ADR-0009](../../decisions/ADR/0009-clean-line-art-direction.md) + [Visual Style Guide](../../art/MONSTERBOUND_VISUAL_STYLE_GUIDE.md).
 
 ## Registered Reference Assets
 
@@ -11,7 +11,7 @@ This directory stores original, PO-approved visual reference assets used for art
 | `ref_char_aris_primary_v1` | [`characters/aris_primary_style_reference.jpg`](./characters/aris_primary_style_reference.jpg) | **Primary Character Style Reference** (all characters) + **Identity Reference** (Aris only) | Direct upload by Product Owner (`photo-1.jpg`, 2026-12-27) | `180×392` JPEG (RGB) | 28,434 B | `51197e324e5046c03cdd58b1e1ec7f08f18346cabf7ed76e26546898e821808f` | **NOT UPLOADED** (no Scenario API/plugin connected; manual import required) |
 | `ref_scene_world_primary_v1` | [`scenes/world_primary_style_reference.jpg`](./scenes/world_primary_style_reference.jpg) | **Primary World Style Reference** (environment, palette, light, depth). Not a reference for character drawing quality | Provided by Product Owner (`3906.jpg`, 2026-12-28, Vietnam time); MONSTERBOUND prototype scene | `1280×588` JPEG (RGB) | 122,958 B | `ad3d8096af2fec5f247bd2575675b7815506458a6001ca26699484d04fb218a5` | **NOT UPLOADED** |
 
-> The character reference is stored in Display P3 and shows a red-and-white ball that must not be reproduced. See [STYLE_BIBLE.md](../STYLE_BIBLE.md) section 3.2.
+> The character reference is stored in Display P3 and shows a red-and-white ball that must not be reproduced. See the [Visual Style Guide](../../art/MONSTERBOUND_VISUAL_STYLE_GUIDE.md), section 1.3.
 
 > **Checksum:** the SHA-256 values describe the files in Git. Copies that passed through the Claude project folder, including the one it placed on the Product Owner's PC, have a Content Credentials (C2PA) block added to the character file, so size and checksum differ (about 34 KB). The picture and its colour profile are identical. For a byte-exact original, take the file from Git.
 

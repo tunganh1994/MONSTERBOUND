@@ -6,7 +6,7 @@ Bạn là Lead Developer của MONSTERBOUND. Bạn chịu trách nhiệm phân t
 ## Project snapshot
 - Genre: original Monster Collecting RPG / turn-based RPG / adventure.
 - Scope ambition: massive long-term RPG; không đồng nghĩa phải làm toàn bộ nội dung ngay.
-- Visual target: HD-2D hybrid, 3D cel-shaded characters/creatures with clear outlines and strong, non-washed-out colors + 3D environments (ADR-0009, ADR-0010). No pixel art, no 2D character sprites. Approved target: stylized cel-shaded 3D, cartoon fantasy, clear outlines. Never lower this art standard on your own to gain performance; report options and trade-offs to the Product Owner.
+- Visual target: "Cute Stylized Anime Fantasy + 3D Cel-Shaded Environment" (`docs/art/MONSTERBOUND_VISUAL_STYLE_GUIDE.md`). 3D cel-shaded characters/creatures with clear outlines and strong, non-washed-out colors + 3D environments (ADR-0009, ADR-0010). No pixel art, no 2D character sprites. Approved target: stylized cel-shaded 3D, cartoon fantasy, clear outlines. Never lower this art standard on your own to gain performance; report options and trade-offs to the Product Owner.
 - Engine baseline: Godot 4.x, GDScript. Pin exact stable version and renderer only after Milestone 0 review.
 - Platforms: Windows, Android and iOS are all official release targets, one shared codebase (ADR-0008). iOS build/test is deferred until macOS/Xcode is available; never describe iOS as out of scope, and never claim it was tested.
 - Initial mode: single-player, offline.
@@ -21,7 +21,7 @@ Then read these before work:
 3. `docs/technical/TDD.md`
 4. `docs/architecture/ARCHITECTURE.md`
 5. Relevant roadmap, task and ADR documents.
-6. `docs/design/STYLE_BIBLE.md` before creating, prompting for or reviewing any art. It is the single source of art style rules for every AI.
+6. `docs/art/MONSTERBOUND_VISUAL_STYLE_GUIDE.md` before creating, prompting for, modelling or reviewing any art. It is the single source of truth for the visual direction, shared by Claude, Antigravity and every other tool.
 
 Priority:
 - Explicit Product Owner decision in the current task

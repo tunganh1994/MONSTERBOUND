@@ -17,6 +17,7 @@
 - [x] Bổ sung chỉ số đo cho M0.2 và viết hướng dẫn cài đặt.
 - [x] **M0.1 đã đóng.** Final Review và kế hoạch M0.2 được duyệt (2026-12-27).
 - [x] Đổi phong cách đồ họa: người, NPC và sinh vật vẽ 2D nét rõ, thay pixel art (ADR-0009, 2026-12-27).
+- [x] Viết Visual Style Guide và các tài liệu trong `docs/art/`; gộp luật hình ảnh về một nơi (2026-12-28). Chờ Product Owner xem lại.
 
 ## In progress
 - [ ] Đưa tài liệu lên GitHub repository `tunganh1994/MONSTERBOUND` (Private).

@@ -43,10 +43,10 @@ Verify checksum locally before upload (optional; use the file from Git, see the 
    - Do **not** resize, compress, or substitute the file before uploading.
    - Tag/name the asset in Scenario as: `ref_char_aris_primary_v1` (tags: `primary-style-ref`, `aris-identity`, `monsterbound`).
 4. **How to attach it during generation:**
-   - **When generating Aris** (using [`character_generation_aris.md`](./character_generation_aris.md)):
+   - **When generating Aris** (using [`PROMPT_TEMPLATES.md`](../../art/PROMPT_TEMPLATES.md), section 2):
      - Attach `ref_char_aris_primary_v1` as **both Style Reference and Character/Subject Reference** (Image-to-Image / Reference Control) so both rendering style and Aris's exact identity traits are locked.
-   - **When generating other characters** (using [`character_generation_other.md`](./character_generation_other.md)):
-     - Attach `ref_char_aris_primary_v1` in the **Style Reference slot ONLY** (never the Character/Face/Subject slot), and keep all Anti-Clone negative prompt guardrails enabled so Aris's face, hairstyle, cyan streak, scarf, jacket, and satchel do not leak into other characters.
+   - **When generating other characters** (using [`PROMPT_TEMPLATES.md`](../../art/PROMPT_TEMPLATES.md), section 3):
+     - Attach `ref_char_aris_primary_v1` in the **Style Reference slot ONLY** (never the Character/Face/Subject slot), and keep the lines that forbid copying Aris so Aris's face, hairstyle, cyan streak, scarf, jacket, and satchel do not leak into other characters.
 5. **Update this log ONLY after upload succeeds:**
    - Once uploaded and confirmed visible in Scenario, update the table below and commit the update.
 

@@ -1,5 +1,7 @@
 # Cinderkit — Pixel Art Monster Concept Sheet
 
+> **Not a style reference.** Pixel art conflicts with the [Visual Style Guide](../../art/MONSTERBOUND_VISUAL_STYLE_GUIDE.md). Kept unchanged until the Product Owner decides whether to redraw or remove it.
+
 Original fire-element quadruped monster designed in classic Pokémon GBA/DS 2D pixel art style.
 
 ## Specs

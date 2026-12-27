@@ -5,7 +5,7 @@
 - Decision owners: Product Owner
 - Thay thế: phần pixel art trong quyết định G1 cũ
 
-> Từ 2026-12-28, mọi chỗ bên dưới nói nhân vật hoặc sinh vật là sprite 2D chỉ để tra cứu. Outline, màu, cel shading, phạm vi phê duyệt và các quy định đi kèm vẫn có hiệu lực.
+> Từ 2026-12-28, mọi chỗ bên dưới nói nhân vật hoặc sinh vật là sprite 2D chỉ để tra cứu. Outline, màu, cel shading, phạm vi phê duyệt và các quy định đi kèm vẫn có hiệu lực. Riêng cụm "DOF nổi bật" được thay bằng DOF nhẹ (G16, [Visual Style Guide](../../art/MONSTERBOUND_VISUAL_STYLE_GUIDE.md)).
 
 ## Context
 G1 cũ chọn sprite pixel art. Sau khi xem các ảnh tham khảo, Product Owner muốn đường nét rõ, màu đậm và không nhợt nhạt. Môi trường 3D, ánh sáng và DOF vẫn giữ nguyên.
