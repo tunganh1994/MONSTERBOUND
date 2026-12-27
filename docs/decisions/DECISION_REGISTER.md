@@ -1,0 +1,84 @@
+# DECISION REGISTER
+
+Sổ ghi các quyết định **đã được Product Owner duyệt**, kèm lý do. Đọc file này trước khi đề xuất thay đổi kiến trúc, nền tảng, phạm vi hoặc công cụ.
+
+**Cập nhật:** 2026-12-27. Các mục đang chờ, dời lại hoặc cần thử nghiệm nằm trong [Decision Matrix](../planning/M0.1_DECISION_MATRIX.md).
+
+## Quy tắc
+1. Chỉ thêm quyết định khi Product Owner đã duyệt rõ ràng.
+2. Không xóa hoặc sửa ý nghĩa của một dòng cũ. Khi đổi quyết định, thêm dòng mới và ghi dòng cũ là "Được thay bởi ...".
+3. Quyết định kiến trúc quan trọng phải có ADR. File này tóm tắt, ADR giữ chi tiết.
+4. "Xem lại khi" là điều kiện để mở lại thảo luận, không phải quyền tự thay đổi.
+
+## Engine và công cụ
+
+| ID | Quyết định | Vì sao | Xem lại khi | Ngày duyệt | ADR |
+|---|---|---|---|---|---|
+| E1 | GDScript, chưa cần C# | Product Owner ưu tiên GDScript. Export C# lên Android và iOS còn ở mức thử nghiệm theo tài liệu Godot 4.7 | Có nhu cầu mà GDScript không đáp ứng được, kèm số đo | 2026-12-26 | 0001 |
+| E2 | Godot 4.7.2 cho prototype M0.2, không dùng 4.8 ngay | 4.8 mới phát hành 10/12/2026, còn lỗi mở về đồ họa ở đúng phần cần đo, và GUT chưa ghi hỗ trợ 4.8 | Cuối M0.2, chạy lại prototype trên 4.8.x | 2026-12-27 | 0001 |
+| E4 | GUT 9.7.1 | Có bản riêng cho Godot 4.7.x, license MIT, chạy được bằng dòng lệnh | Đổi phiên bản Godot | 2026-12-27 | 0007 |
+| E5 | Commit `export_presets.cfg` | Cần cho build tự động. Mật khẩu ký app nằm ở file khác, không được commit | Không dự kiến | 2026-12-27 | |
+
+## Đồ họa
+
+| ID | Quyết định | Vì sao | Xem lại khi | Ngày duyệt | ADR |
+|---|---|---|---|---|---|
+| G1 | Phong cách theo hướng Octopath Traveler: pixel art, môi trường 3D, ánh sáng và DOF nổi bật | Định hướng hình ảnh của Product Owner. Chỉ tham khảo phong cách, không dùng lại tài sản | Prototype cho thấy không khả thi | 2026-12-26 | 0002 |
+| G2 | Thử Mobile trước, bắt buộc so với Compatibility trên Android thật | Mobile có sẵn DOF, nhưng hiệu ứng đồ họa không đủ để quyết định; phải xét cả hiệu năng và nhiệt độ | Có kết quả M0.2 | 2026-12-26 | 0002 |
+| G4 | Dùng bài đo và ngưỡng ở mục 4 của báo cáo M0.1 | So sánh công bằng, quyết định bằng số đo | Có thêm thiết bị thử | 2026-12-27 | 0002 |
+| G8 | M0.2 đo thêm Average FPS, 1% Low, P95, RAM, nhiệt độ và pin nếu đo được; ba mức DOF (OFF, LOW, HIGH); hai cấu hình ánh sáng (Day, Night) | FPS trung bình che mất hiện tượng giật và nóng máy. DOF và đèn là phần tốn nhất của phong cách này | Có kết quả M0.2 | 2026-12-27 | 0002 |
+| G6 | Dùng placeholder có license phù hợp | Chưa có artist | Có artist | 2026-12-26 | |
+
+## Nền tảng
+
+| ID | Quyết định | Vì sao | Xem lại khi | Ngày duyệt | ADR |
+|---|---|---|---|---|---|
+| P1-W | Windows là nền tảng được kiểm thử và nghiệm thu | Product Owner có máy Windows | Không dự kiến | 2026-12-27 | 0003 |
+| P1-A | Android là nền tảng được kiểm thử và nghiệm thu | Product Owner có điện thoại Android thật | Không dự kiến | 2026-12-27 | 0003 |
+| P2 | Màn hình ngang là hướng duy nhất trên Android trong initial scope | Product Owner chọn. Dùng chung bố cục với Windows, chỉ cần thiết kế một giao diện | Sau initial scope | 2026-12-27 | 0003 |
+| P3 | Thử trên Redmi K100 Pro Max | Là máy Android duy nhất hiện có. Đây là máy cao cấp, không đại diện cho máy phổ thông | Có máy tầm trung hoặc yếu | 2026-12-27 | 0003 |
+| P1-I | iOS: Deferred for validation. Không nằm trong cam kết nghiệm thu, không tạo build, không ghi là đã hỗ trợ | Chưa có Mac hoặc iPhone. Godot bắt buộc export iOS trên macOS có Xcode, và không thể nghiệm thu khi không có máy thật | Có Mac và iPhone, hoặc dịch vụ build macOS và iPhone | 2026-12-27 | 0003 |
+| P8 | Giữ code dùng chung không phụ thuộc nền tảng | Để mở rộng sang iOS sau này mà không phải viết lại | Không dự kiến | 2026-12-27 | 0003, 0004 |
+
+P1-I thu hẹp yêu cầu trước đó trong cùng ngày ("code chạy được cả trên iOS").
+
+## Kiến trúc
+
+| ID | Quyết định | Vì sao | Xem lại khi | Ngày duyệt | ADR |
+|---|---|---|---|---|---|
+| A1 | 4 lớp: Presentation, Application, Domain, Infrastructure. Domain độc lập với UI và Scene Tree | Luật chơi kiểm thử được mà không cần mở scene. Đổi giao diện không làm hỏng luật chơi. AI và người chơi dùng chung luật | Kiến trúc cản trở việc làm tính năng, có ví dụ cụ thể | 2026-12-27 | 0004 |
+| A7 | Không over-engineering, không tạo abstraction chưa cần | Giữ dự án một người có thể bảo trì | Không dự kiến | 2026-12-27 | 0004 |
+| A5 | Sinh vật theo Definition/Instance, data-driven | Thêm loài bằng dữ liệu. Cân bằng một loài áp dụng cho mọi cá thể. Save gọn hơn | Không dự kiến | 2026-12-26 | 0006 |
+
+## Save
+
+| ID | Quyết định | Vì sao | Xem lại khi | Ngày duyệt | ADR |
+|---|---|---|---|---|---|
+| A3 | JSON là định dạng save chính, không lưu trực tiếp Godot Resource | JSON dễ đọc, dễ kiểm tra và migration. Resource có thể kèm script nên không an toàn với file người dùng sửa được | Đo được JSON quá chậm hoặc quá lớn | 2026-12-27 | 0005 |
+| A2 | Bắt buộc có `save_version`, stable ID, validation, backup, atomic write và migration | Người chơi không mất tiến trình khi game cập nhật hoặc bị tắt giữa lúc lưu | Không dự kiến | 2026-12-27 | 0005 |
+| A8 | Không lưu Node reference, array index hoặc absolute path | Các giá trị này thay đổi khi scene, dữ liệu hoặc máy thay đổi, làm hỏng save | Không dự kiến | 2026-12-27 | 0005 |
+| A9 | Có test cho save hỏng, ghi bị ngắt và migration | Đây là những lỗi gây mất dữ liệu | Không dự kiến | 2026-12-27 | 0005 |
+
+## Vertical Slice
+
+| ID | Quyết định | Vì sao | Xem lại khi | Ngày duyệt | ADR |
+|---|---|---|---|---|---|
+| V1 | Có đủ Movement, NPC Interaction, Quest cơ bản, Wild Encounter, Turn-based Battle, Wild Battle AI cơ bản, Capture, Party Management, Save/Load | Phải chứng minh vòng chơi hoàn chỉnh, không chỉ một khu vực đi lại được | Không dự kiến | 2026-12-27 | |
+| V2 | Hoãn Inventory, XP và Leveling, Evolution, Shop, Trainer AI nâng cao | Giữ phạm vi nhỏ. Các hệ thống này không cần để chứng minh vòng chơi | Vertical Slice hoàn thành | 2026-12-27 | |
+| V5 | Capture là hành động trong trận, chưa cần Inventory; XP và Leveling để sau | Chứng minh được Capture mà không phải làm hệ thống túi đồ | Khi làm Inventory | 2026-12-27 | |
+| V4 | Wild Battle AI cơ bản, dùng chung Battle Engine với người chơi | Tránh hai bộ luật khác nhau, và chỉ phải test một nơi | Không dự kiến | 2026-12-27 | 0004 |
+| V8 | Capture có xác suất thành công và thất bại, có xử lý khi party đầy | Capture là vòng lặp trọng tâm, và mọi kết quả phải có đường xử lý | Khi viết đặc tả Capture | 2026-12-27 | |
+| V9 | Sinh vật dùng dữ liệu chiến đấu cố định | Chưa có XP và Leveling, đủ cho prototype | Khi làm XP và Leveling | 2026-12-27 | |
+| V10 | Save/load phải đúng sau khi khởi động lại game | Tải lại trong cùng phiên chạy có thể che lỗi | Không dự kiến | 2026-12-27 | 0005 |
+
+## Tên và quy trình
+
+| ID | Quyết định | Vì sao | Xem lại khi | Ngày duyệt | ADR |
+|---|---|---|---|---|---|
+| N1 | MONSTERBOUND là codename nội bộ, giữ tên repository | Đã có một game bắt quái vật tên "Monsterbound" trên itch.io, nên cần nghiên cứu tên khác | Trước khi công bố game | 2026-12-26 | |
+| N3 | Không dùng cụm "HD-2D" khi quảng bá | Square Enix đã nộp đơn đăng ký nhãn hiệu cụm này | Có tư vấn pháp lý | 2026-12-27 | |
+| R1 | Trước mỗi milestone phải trình bày kế hoạch, file thay đổi, rủi ro và acceptance criteria | Product Owner kiểm soát phạm vi trước khi có code | Product Owner yêu cầu | 2026-12-26 | |
+| R4 | Công cụ và cache đặt ở ổ D. Không đổi biến môi trường, không cài plugin ngoài danh sách được duyệt | Ổ C còn ít dung lượng, và máy của Product Owner không bị thay đổi ngoài ý muốn | Product Owner yêu cầu | 2026-12-27 | |
+| R2 | Không mở rộng gameplay trước khi chứng minh được pipeline đồ họa | Đồ họa trên Android là rủi ro kỹ thuật lớn nhất | M0.2 hoàn thành | 2026-12-26 | |
+
+Cột "Vì sao" ghi lý do Product Owner nêu, hoặc lý do trong đề xuất đã được duyệt.

@@ -1,0 +1,28 @@
+# ADR-0002: Chọn renderer bằng prototype trên máy thật
+
+- Status: Proposed (cách so sánh đã duyệt 2026-12-27; renderer cuối cùng chờ prototype)
+- Date: 2026-12-26
+- Decision owners: Product Owner
+
+## Context
+HD-2D cần depth of field, ánh sáng và bóng, nhưng phải chạy được trên Android. Chưa có số đo nào.
+
+## Options considered
+1. Mobile: có depth of field, không có SSAO
+2. Compatibility: chạy trên nhiều máy nhất, không có depth of field
+3. Forward+: đủ tính năng, tối ưu kém trên Android
+
+## Decision
+Chưa chốt renderer. Thử Mobile trước, Compatibility là dự phòng, dùng cùng một cảnh trên Windows và Android. Không mặc định Mobile là lựa chọn cuối cùng. Với Compatibility, thử thêm DOF tự làm bằng shader.
+
+## Rationale
+Mobile là renderer duy nhất có depth of field mà tài liệu Godot khuyên dùng trên điện thoại.
+
+## Consequences
+- Positive: Quyết định dựa trên số đo.
+- Negative: Phải dựng và đo hai cấu hình.
+- Risks: Máy thử quá mạnh sẽ cho kết quả lạc quan.
+- Follow-up work: Cập nhật ADR này bằng kết quả đo rồi mới chuyển sang Accepted.
+
+## Validation
+Dùng bài đo trong `docs/planning/M0.2_IMPLEMENTATION_PLAN.md`: hai renderer, ba mức DOF, hai cấu hình ánh sáng. Kết quả trên Redmi K100 Pro Max chưa đại diện cho máy tầm trung.

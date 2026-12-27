@@ -1,0 +1,21 @@
+# Architecture Decision Records
+
+Create one ADR for each significant technical or architectural decision.
+
+Suggested filename: `0001-pin-godot-version.md`
+
+Use `ADR_TEMPLATE.md`. Accepted ADRs are authoritative unless superseded by a later accepted ADR.
+
+## Danh sách ADR
+
+| ADR | Nội dung | Trạng thái |
+|---|---|---|
+| [0001](0001-pin-godot-4-7-2-gdscript.md) | Godot 4.7.2 và GDScript | Accepted cho M0.2. Phiên bản cho Foundation: Prototype Required |
+| [0002](0002-renderer-selection.md) | Cách chọn renderer | Cách so sánh đã duyệt. Renderer cuối cùng: Prototype Required |
+| [0003](0003-target-platforms.md) | Windows và Android, màn hình ngang | Accepted. Mức Android tối thiểu: Prototype Required. iOS: Deferred for validation |
+| [0004](0004-layered-architecture.md) | Four-layer Architecture | Accepted |
+| [0005](0005-save-system-principles.md) | JSON Save System | Accepted. Schema đầy đủ: Deferred |
+| [0006](0006-creature-definition-instance.md) | Creature Definition/Instance | Accepted. Danh sách thuộc tính đầy đủ: Deferred |
+| [0007](0007-testing-and-build.md) | GUT và build tự động | Accepted |
+
+Tóm tắt và lý do của mọi quyết định đã duyệt: [DECISION_REGISTER.md](../DECISION_REGISTER.md).

@@ -1,0 +1,35 @@
+# Godot generated
+.godot/
+.import/
+.export/
+export.cfg
+
+# Build output
+build/
+dist/
+bin/
+obj/
+
+# IDE / editor
+.vscode/
+.idea/
+*.sublime-workspace
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+
+# Secrets / signing
+*.keystore
+*.jks
+*.p12
+*.p8
+*.mobileprovision
+.env
+.env.*
