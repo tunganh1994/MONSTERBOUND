@@ -1,0 +1,24 @@
+# MONSTERBOUND Visual Reference Library
+
+This directory stores original, PO-approved visual reference assets used for art direction and asset generation.
+
+> **Authority:** Explicit PO update (2026-12-27) + [ADR-0009](../../decisions/ADR/0009-clean-line-art-direction.md) + [STYLE_BIBLE.md](../STYLE_BIBLE.md).
+
+## Registered Reference Assets
+
+| Asset ID | File | Scope | Source | Resolution / Format | Size | SHA-256 | Scenario Upload Status |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| `ref_char_aris_primary_v1` | [`characters/aris_primary_style_reference.jpg`](./characters/aris_primary_style_reference.jpg) | **Primary Character Style Reference** (all characters) + **Identity Reference** (Aris only) | Direct upload by Product Owner (`photo-1.jpg`, 2026-12-27) | `180×392` JPEG (RGB) | 28,434 B | `51197e324e5046c03cdd58b1e1ec7f08f18346cabf7ed76e26546898e821808f` | **NOT UPLOADED** (no Scenario API/plugin connected; manual import required) |
+
+## Non-Negotiable Reference Image Rules
+
+1. **Preserve the original asset:** Do not re-encode, overwrite, replace, or search for an alternative image to substitute for `characters/aris_primary_style_reference.jpg`.
+2. **Never substitute text for the image:** Generic text descriptions must not replace passing the actual uploaded image file as the visual reference.
+3. **Scope separation:**
+   - **For Aris:** Use `characters/aris_primary_style_reference.jpg` as **both Style Reference and Identity Reference**.
+   - **For all other characters (NPCs, rivals, mentors, trainers):** Use `characters/aris_primary_style_reference.jpg` as a **STYLE REFERENCE ONLY**. Never copy Aris's face, hairstyle, cyan hair streak, or outfit.
+4. **Scenario upload honesty:** Never claim `aris_primary_style_reference.jpg` has been uploaded to Scenario unless an actual upload operation has been executed and verified. Follow [`../templates/scenario_import_checklist.md`](../templates/scenario_import_checklist.md) for manual import.
+
+## Primary Reference Preview
+
+![Aris Primary Character Style Reference](./characters/aris_primary_style_reference.jpg)
