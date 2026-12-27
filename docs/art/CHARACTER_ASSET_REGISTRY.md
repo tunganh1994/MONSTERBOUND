@@ -2,29 +2,30 @@
 
 One record per character. Visual rules are in [MONSTERBOUND_VISUAL_STYLE_GUIDE.md](MONSTERBOUND_VISUAL_STYLE_GUIDE.md); filenames follow [ASSET_NAMING_CONVENTION.md](ASSET_NAMING_CONVENTION.md).
 
-**Status values:** `Missing` · `Draft` · `In review` · `Approved` · `Retired`. Only the Product Owner sets `Approved`.
+**Status values** match `metadata.json`: `draft` · `in_review` · `approved` · `rejected` · `retired`. Only the Product Owner's explicit decision sets `approved`. Single items not made yet are `missing`.
 
 ## Overview
 
-| ID | Name | Role | Region | Overall status |
-| :--- | :--- | :--- | :--- | :--- |
-| CHAR-001 | Aris (provisional name) | Main character | Not assigned | Draft: identity reference supplied, no production asset approved |
+| ID | Name | Category | Region | Description | Status | Folder |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| CHAR-001 | ARIS (provisional name) | character | region_01 | Main character, a young adventurer | draft | [`assets/art/characters/region_01/CHAR-001_ARIS/`](../../assets/art/characters/region_01/CHAR-001_ARIS/metadata.json) |
+| CHAR-002 | PROFESSOR_VANCE | character | — | Named as an example by the Product Owner; no design supplied | reserved ID, not started | — |
 
-## CHAR-001 — Aris
+## CHAR-001 — ARIS
 
 | # | Item | Status | File or note |
 | :--- | :--- | :--- | :--- |
-| 1–4 | ID, name, role, region | Draft | See overview |
-| 5 | Identity reference | Supplied by Product Owner | [`aris_primary_style_reference.jpg`](../design/visual_references/characters/aris_primary_style_reference.jpg) |
-| 6 | Full-body front view | Missing | |
-| 7 | Three-quarter view | Missing | The reference is close to this angle, but posed and only 180×392 px |
-| 8 | Side view | Missing | |
-| 9 | Back view | Missing | |
-| 10 | Expression sheet | Missing | |
-| 11 | Outfit and accessory sheet | Missing | |
-| 12 | Color palette | Draft | Below |
-| 13 | Asset metadata | Draft | [`visual_references/README.md`](../design/visual_references/README.md) |
-| 14 | Approval status | Draft | Final look not approved (ADR-0010) |
+| 1–4 | ID, name, role, region | draft | See overview. The region comes from the Product Owner's folder example |
+| 5 | Identity reference | supplied by Product Owner | [`MASTER_CHARACTER_REFERENCE.png`](references/MASTER_CHARACTER_REFERENCE.png) |
+| 6 | Full-body front view | missing | |
+| 7 | Three-quarter view | missing | The reference is close to this angle, but posed and only 180×392 px |
+| 8 | Side view | missing | |
+| 9 | Back view | missing | |
+| 10 | Expression sheet | missing | |
+| 11 | Outfit and accessory sheet | missing | |
+| 12 | Color palette | draft | Below |
+| 13 | Asset metadata | draft | [`metadata.json`](../../assets/art/characters/region_01/CHAR-001_ARIS/metadata.json) |
+| 14 | Approval status | draft | Final look not approved (ADR-0010) |
 
 ### Identity traits (Aris only)
 
@@ -54,21 +55,10 @@ sRGB, sampled from the reference. The reference file is stored in Display P3; co
 
 ## Not registered
 
-- The professor and the creatures visible in Reference A are early prototype figures without approved designs. They receive IDs when the Product Owner decides to develop them.
-- `docs/design/cinderkit/` holds a creature in pixel art. That format conflicts with the guide, so it is not a style reference and not a production asset. The Product Owner has not decided whether to redraw or remove it.
+The professor visible in the environment reference is an early prototype figure without an approved design. Do not use it as the design of CHAR-002.
 
-## Template for a new character
+## Adding a character
 
-```text
-ID: CHAR-___
-English name:
-Role:
-Region:
-Identity reference:
-Views (front / three-quarter / side / back):
-Expression sheet:
-Outfit and accessory sheet:
-Color palette (base / shadow, sRGB):
-Metadata (tool, date, author, source images, licence, file size):
-Approval status:
-```
+1. Take the next free ID and create the folder with its four subfolders and `metadata.json` ([format](ASSET_NAMING_CONVENTION.md#metadatajson)).
+2. Add a row to the overview and a section with the 14 required items ([guide, section 4.1](MONSTERBOUND_VISUAL_STYLE_GUIDE.md#41-required-for-every-character)).
+3. Update both whenever the asset is created, revised, submitted, approved or rejected.

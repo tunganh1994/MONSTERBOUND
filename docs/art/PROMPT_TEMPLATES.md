@@ -4,12 +4,14 @@ For image tools, including those that cannot read this repository. The prompts c
 
 ## Before every run
 
-1. Attach the actual reference images. Never use text alone, and never substitute another image.
-   - **Image A, environment:** `docs/design/visual_references/scenes/world_primary_style_reference.jpg`
-   - **Image B, character:** `docs/design/visual_references/characters/aris_primary_style_reference.jpg`
-2. For Aris, use Image B for style **and** identity. For anyone else, use it as a **style reference only**, never in a face or character slot.
-3. For Scenario, first follow the [import checklist](../design/templates/scenario_import_checklist.md). Do not claim an upload that did not happen.
-4. Review results with [guide section 7](MONSTERBOUND_VISUAL_STYLE_GUIDE.md#7-review-checklist-for-every-asset).
+1. Complete the [pre-flight checklist](MONSTERBOUND_VISUAL_STYLE_GUIDE.md#8-visual-generation-pre-flight-checklist-mandatory) and write the summary. A tool that cannot read this repository relies on the person or AI preparing the prompt to do this.
+2. Attach the actual reference images. Never use text alone, and never substitute another image.
+   - **Image A, environment:** `docs/art/references/MASTER_ENVIRONMENT_REFERENCE.png`
+   - **Image B, character:** `docs/art/references/MASTER_CHARACTER_REFERENCE.png`
+3. For Aris, use Image B for style **and** identity. For anyone else, use it as a **style reference only**, never in a face or character slot.
+4. For Scenario, first follow the [import checklist](../design/templates/scenario_import_checklist.md). Do not claim an upload that did not happen.
+5. Save results in the asset's `concept/` or `review/` folder and update `metadata.json` and the registry.
+6. Review results with [guide section 7](MONSTERBOUND_VISUAL_STYLE_GUIDE.md#7-review-checklist-for-every-asset).
 
 ## 1. Shared style block (start every prompt with this)
 

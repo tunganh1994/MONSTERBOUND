@@ -31,6 +31,7 @@ MONSTERBOUND/
 ├── project.godot                 # created at Milestone 0
 ├── addons/
 ├── assets/
+│   ├── art/                      # concept, review, approved art by asset ID (G18)
 │   ├── audio/
 │   ├── fonts/
 │   ├── materials/
@@ -189,7 +190,7 @@ Video nghiệm thu phải có đủ 7 tình huống:
 - Không có ổ đĩa, thư mục người dùng hoặc dấu `\` trong code và dữ liệu.
 
 ### 9.5 Tên file
-- File trong project Godot dùng `snake_case` chữ thường. Ngoại lệ: tài liệu và file của addon.
+- File trong project Godot dùng `snake_case` chữ thường. Ngoại lệ: tài liệu, file của addon, và kho hình tham khảo `assets/art/` dùng ID như `CHAR-001_ARIS` theo [Asset Naming Convention](../art/ASSET_NAMING_CONVENTION.md) (G18). File mà game nạp trực tiếp vẫn theo `snake_case`.
 - Đường dẫn tham chiếu phải khớp chính xác chữ hoa và chữ thường. Windows bỏ qua sai khác này, nhưng gói game đã export thì không.
 - Không có hai file chỉ khác nhau ở chữ hoa và chữ thường.
 - Foundation có kiểm tra tự động cho ba quy tắc trên.

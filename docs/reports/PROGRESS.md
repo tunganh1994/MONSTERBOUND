@@ -16,7 +16,7 @@
 - [x] Hoàn thiện ADR-0004, 0005, 0006; đồng bộ Decision Matrix, GDD và TDD.
 - [x] Bổ sung chỉ số đo cho M0.2 và viết hướng dẫn cài đặt.
 - [x] **M0.1 đã đóng.** Final Review và kế hoạch M0.2 được duyệt (2026-12-27).
-- [x] Viết Visual Style Guide và các tài liệu trong `docs/art/`; gộp luật hình ảnh về một nơi (2026-12-28). Chờ Product Owner xem lại.
+- [x] Viết Visual Style Guide và các tài liệu trong `docs/art/`; gộp luật hình ảnh về một nơi; thêm ảnh mẫu gốc, sổ đăng ký, `assets/art/` và quy trình kiểm tra trước khi tạo hình (G17, G18, 2026-12-28). Chờ Product Owner xem lại.
 - [x] Đổi phong cách đồ họa: người, NPC và sinh vật vẽ 2D nét rõ, thay pixel art (ADR-0009, 2026-12-27). *(phần hình vẽ 2D đã được thay bằng model 3D cel shading ngày 2026-12-28, ADR-0010; outline và màu giữ nguyên)*
 
 ## In progress

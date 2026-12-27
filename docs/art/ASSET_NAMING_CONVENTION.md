@@ -1,37 +1,65 @@
 # Asset Naming Convention
 
-Covers IDs and filenames only. Visual rules are in [MONSTERBOUND_VISUAL_STYLE_GUIDE.md](MONSTERBOUND_VISUAL_STYLE_GUIDE.md).
+Covers IDs, folders, filenames and metadata only. Visual rules and the approval process are in [MONSTERBOUND_VISUAL_STYLE_GUIDE.md](MONSTERBOUND_VISUAL_STYLE_GUIDE.md).
 
-## IDs
+## IDs and names
 
-| Type | Format | Status |
-| :--- | :--- | :--- |
-| Character | `CHAR-001` | Required by the Product Owner |
-| Environment asset | `ENV-001` | Proposed by Claude |
-| Creature | `CREA-001` | Proposed by Claude |
-| Region | `REG-001` | Proposed by Claude |
+| Category | Format | Example | Source |
+| :--- | :--- | :--- | :--- |
+| Character | `CHAR-###_NAME` | `CHAR-001_ARIS` | Product Owner |
+| Creature | `CREATURE-###_NAME` | `CREATURE-001_[ENGLISH_NAME]` | Product Owner |
+| Environment | `ENV-###_NAME` | `ENV-001_PEACEFUL_VILLAGE` | Product Owner |
+| Prop | `PROP-###_NAME` | `PROP-001_[ENGLISH_NAME]` | Product Owner |
+| Effect | `FX-###_NAME` | `FX-001_[ENGLISH_NAME]` | Proposed by Claude |
+| UI | `UI-###_NAME` | `UI-001_[ENGLISH_NAME]` | Proposed by Claude |
 
-- IDs are stable, never reused and never renumbered, even when an asset is dropped.
+- The ID is the part before the first underscore: `CHAR-001`. It is stable, never reused and never renumbered. If a name changes, the ID stays.
+- Names are English, in capitals, with underscores between words.
 - These are art-production IDs. In-game content IDs follow ADR-0006 and the TDD.
-- A filename never replaces an ID.
+
+## Folders
+
+`assets/art/<category>/<region>/<ID>_<NAME>/`, with `concept/`, `review/`, `approved/`, `rejected/` and `metadata.json`.
+
+- Categories: `characters`, `creatures`, `environments`, `props`, `effects`, `ui`.
+- Regions: `region_01`, `region_02`, … or `shared` for assets used everywhere (`shared` is proposed by Claude).
 
 ## Filenames (proposed by Claude)
 
-English, lowercase `snake_case`, as the TDD requires for Godot project files:
-
 ```text
-<type>_<number>_<name>_<content>_v<version>.<ext>
+<ID>_<NAME>_<content>_v<two digits>.<ext>
 ```
 
 | Content | Example |
 | :--- | :--- |
-| Front view | `char_001_aris_front_v01.png` |
-| Three-quarter, side, back view | `char_001_aris_three_quarter_v01.png`, `char_001_aris_side_v01.png`, `char_001_aris_back_v01.png` |
-| Expression sheet | `char_001_aris_expressions_v01.png` |
-| Outfit and accessory sheet | `char_001_aris_outfit_v01.png` |
-| 3D model | `char_001_aris_model_v01.glb` |
-| Environment | `env_001_round_tree_concept_v01.png` |
+| Views | `CHAR-001_ARIS_front_v01.png`, `..._three_quarter_v01.png`, `..._side_v01.png`, `..._back_v01.png` |
+| Sheets | `CHAR-001_ARIS_expressions_v01.png`, `CHAR-001_ARIS_outfit_v01.png` |
+| Environment | `ENV-001_PEACEFUL_VILLAGE_overview_v01.png` |
 
-- Use a new version number for each change; do not overwrite an approved file.
-- Do not put words such as `final` or `new`, spaces, accents or dates in filenames.
-- The two official references keep their existing names, because their paths and checksums are already recorded.
+- Every change gets a new version number. Never overwrite a file in `approved/`.
+- No `final` or `new`, spaces, accents or dates in filenames.
+- Files that the game itself loads (models, textures) are stored outside `assets/art/` and use lowercase `snake_case`, as TDD section 9.5 requires.
+
+## metadata.json
+
+```json
+{
+  "schema_version": 1,
+  "id": "CHAR-001",
+  "name": "ARIS",
+  "category": "character",
+  "region": "region_01",
+  "description": "...",
+  "reference_paths": ["docs/art/references/MASTER_CHARACTER_REFERENCE.png"],
+  "output_paths": {"concept": [], "review": [], "approved": [], "rejected": []},
+  "approval_status": "draft",
+  "history": [
+    {"date": "YYYY-MM-DD", "event": "created", "by": "...", "files": [], "note": "..."}
+  ]
+}
+```
+
+- `category`: `character`, `creature`, `environment`, `prop`, `effect` or `ui`.
+- `approval_status`: `draft`, `in_review`, `approved`, `rejected` or `retired`. Only an explicit Product Owner decision sets `approved`; the history entry quotes or links it.
+- `history` events: `created`, `revised`, `submitted`, `approved`, `rejected`. Name the tool used in `by`.
+- Paths are relative to the project root and use `/`.

@@ -1,9 +1,9 @@
 # MONSTERBOUND — Visual Style Guide
 
-- **Status:** Authoritative. Written from the Product Owner's task of 2026-12-28; awaiting Product Owner review.
+- **Status:** Authoritative. Written from the Product Owner's tasks of 2026-12-28; awaiting Product Owner review.
 - **Owner:** Product Owner. Only the Product Owner may change the visual direction.
 - **Applies to:** Claude, Antigravity, every other AI tool, and every human contributor.
-- **Related decisions:** [ADR-0009](../decisions/ADR/0009-clean-line-art-direction.md), [ADR-0010](../decisions/ADR/0010-3d-cel-shaded-characters.md), Decision Register G1, G9–G15, G17.
+- **Related decisions:** [ADR-0009](../decisions/ADR/0009-clean-line-art-direction.md), [ADR-0010](../decisions/ADR/0010-3d-cel-shaded-characters.md), Decision Register G1, G9–G15, G17, G18.
 
 > **This document is the SINGLE SOURCE OF TRUTH for the visual direction of MONSTERBOUND.**
 > Read it before creating, prompting for, modelling or reviewing any art. Other documents link here and must not redefine the style. If another document disagrees with this one, follow this one and report the conflict to the Product Owner.
@@ -16,17 +16,16 @@ In this guide, **Required** comes from the Product Owner. **Observed** was read 
 
 | | Reference A — Environment | Reference B — Character |
 | :--- | :--- | :--- |
-| **Asset ID** | `ref_scene_world_primary_v1` | `ref_char_aris_primary_v1` |
-| **File** | [`world_primary_style_reference.jpg`](../design/visual_references/scenes/world_primary_style_reference.jpg) | [`aris_primary_style_reference.jpg`](../design/visual_references/characters/aris_primary_style_reference.jpg) |
+| **Master file** | [`MASTER_ENVIRONMENT_REFERENCE.png`](references/MASTER_ENVIRONMENT_REFERENCE.png) | [`MASTER_CHARACTER_REFERENCE.png`](references/MASTER_CHARACTER_REFERENCE.png) |
 | **Size** | 1280×588 px | 180×392 px (low resolution) |
 | **Defines** | The environment, palette, light, depth and camera composition | The characters: proportions, face, linework, shading and finish |
 | **Does not define** | Character quality or proportions | Environment geometry |
 
-Both files stay in `docs/design/visual_references/` because the Product Owner asked for the character reference to be kept there untouched. Checksums are in its [README](../design/visual_references/README.md).
+**The master files are immutable.** Do not replace, modify, crop destructively or overwrite them. Work on a copy. Their origin and checksums are in [references/README.md](references/README.md). If a master file is missing, stop, report it and ask the Product Owner for the original.
 
 ### 1.1 Reference A — what it shows
 
-![Reference A](../design/visual_references/scenes/world_primary_style_reference.jpg)
+![Reference A](references/MASTER_ENVIRONMENT_REFERENCE.png)
 
 - **Subject:** a green valley with a lake, a waterfall on a brown cliff, trees, rocks, grass, flowers and lamps, seen from a wide, slightly high camera.
 - **Geometry:** rounded and exaggerated. Tree crowns are clusters of large spheres on short, thick trunks. Rocks are smooth lumps with a few flat planes and moss on top.
@@ -38,7 +37,7 @@ Both files stay in `docs/design/visual_references/` because the Product Owner as
 
 ### 1.2 Reference B — what it shows
 
-![Reference B](../design/visual_references/characters/aris_primary_style_reference.jpg)
+![Reference B](references/MASTER_CHARACTER_REFERENCE.png)
 
 - **Subject:** full-body young adventurer in a confident, friendly pose.
 - **Proportions:** about 4 heads tall without the hair tuft; large head, compact torso, slightly short and rounded limbs, large hands and boots.
@@ -170,6 +169,8 @@ Character palettes are kept per character in the [registry](CHARACTER_ASSET_REGI
 13. Asset metadata
 14. Approval status
 
+The registry entry also needs a description, reference paths and output paths (section 9.4).
+
 IDs are stable and never reused. Use English names and filenames. Never identify a character only by an image filename. Records are kept in [CHARACTER_ASSET_REGISTRY.md](CHARACTER_ASSET_REGISTRY.md); filenames follow [ASSET_NAMING_CONVENTION.md](ASSET_NAMING_CONVENTION.md).
 
 ### 4.2 View sheets (working target)
@@ -214,6 +215,7 @@ The goal: a screenshot of the model, at the same angle, could be mistaken for th
 - Material style
 - Lighting conditions
 - Approval status
+- Description, reference paths and output paths (section 9.4)
 
 ### 5.2 Consistency by category
 
@@ -260,15 +262,95 @@ These are considerations, not decisions. The visual requirements in sections 1�
 - [ ] Approved identity is unchanged (STYLE-09); other characters do not borrow Aris's face, hair or outfit.
 - [ ] Recognizable at gameplay camera distance.
 - [ ] Original. No Poké Ball-like item or other franchise design.
-- [ ] Has an ID, a registry entry and a correct filename.
+- [ ] The pre-flight checklist (section 8) was completed before generation.
+- [ ] Has an ID, a registry entry, `metadata.json` and a correct filename, in the correct folder.
 - [ ] Approved by the Product Owner. Passing this list is not approval.
 
-## 8. Document map
+## 8. Visual Generation Pre-Flight Checklist (mandatory)
+
+> Before generating or modifying any MONSTERBOUND visual asset, read docs/art/MONSTERBOUND_VISUAL_STYLE_GUIDE.md, inspect the applicable master references and read the relevant asset registry. Follow the mandatory Visual Generation Pre-Flight Checklist. Stop if required references are unavailable.
+
+This applies **every time** an image is generated or a visual asset is modified, including revisions, variations, expression sheets, turnarounds, environment illustrations and creature concepts. It applies to every tool and every contributor.
+
+**Before generating:**
+
+- [ ] 1. Read this guide.
+- [ ] 2. Inspect the relevant master reference images. Open the actual files; do not rely on memory or a description.
+- [ ] 3. Read the relevant asset registry.
+- [ ] 4. Identify the asset ID and English name.
+- [ ] 5. Identify the existing identity details that must be preserved.
+- [ ] 6. Review the required visual characteristics.
+- [ ] 7. Confirm the intended output folder.
+
+**Then write this summary to the person who asked, before the first image:**
+
+```text
+PRE-FLIGHT SUMMARY
+Art style:            Cute Stylized Anime Fantasy + 3D Cel-Shaded Environment
+Reference image:      [MASTER_CHARACTER_REFERENCE.png and/or MASTER_ENVIRONMENT_REFERENCE.png, plus approved asset files]
+Asset ID and name:    [CHAR-001 ARIS]
+Preserve:             [face, hair, eye colour, clothing, accessories, proportions, signature colours]
+Output format:        [views, size, background, file type]
+Target folder:        [assets/art/.../concept/ or review/]
+```
+
+Generation may begin only when every item passes.
+
+**If a required file or reference is unavailable:** STOP. Report exactly what is missing. Ask the Product Owner. Never guess and never silently substitute another reference.
+
+An asset without an ID gets its ID, registry entry and folder first.
+
+---
+
+## 9. Asset management
+
+### 9.1 Folders
+
+```text
+docs/art/
+├── references/            # the two immutable masters
+└── *.md                   # this guide, naming, prompts, registries
+assets/art/
+├── characters/  creatures/  environments/  props/  effects/  ui/
+└── <category>/<region>/<ASSET-ID>_<NAME>/
+    ├── concept/           # first ideas and drafts
+    ├── review/            # submitted to the Product Owner
+    ├── approved/          # only after explicit Product Owner approval
+    ├── rejected/          # kept apart, never reused as a reference
+    └── metadata.json
+```
+
+Example: `assets/art/characters/region_01/CHAR-001_ARIS/`. Every character and major asset has its own folder. Assets used in every region go in `shared/` instead of a region folder.
+
+### 9.2 Approval
+
+1. Every generated image starts in `concept/` or `review/`.
+2. Move or copy it to `approved/` only after explicit Product Owner approval of that image. Silence, a request for changes, or another AI's opinion is not approval.
+3. Never overwrite an approved asset. A change is a new version that starts again in `concept/` or `review/`.
+4. Rejected images go to `rejected/`.
+5. A generated concept image is never a production-ready 3D model.
+
+### 9.3 Finding an asset
+
+Look up the stable ID in the registry, then read the `metadata.json` in the folder it names. Do not rely on visual guessing or filename guessing.
+
+### 9.4 Metadata and registries
+
+Every major asset has a `metadata.json` with its unique ID, English name, category, region, description, reference paths, output paths and approval status. The format is in [ASSET_NAMING_CONVENTION.md](ASSET_NAMING_CONVENTION.md#metadatajson).
+
+Update **both** the metadata and the registry whenever an asset is created, revised, submitted for review, approved or rejected.
+
+---
+
+## 10. Document map
 
 | Document | Purpose |
 | :--- | :--- |
-| **This guide** | All visual rules |
-| [STYLE_BIBLE.md](STYLE_BIBLE.md) | Short entry page that links here |
-| [ASSET_NAMING_CONVENTION.md](ASSET_NAMING_CONVENTION.md) | IDs and filenames |
+| **This guide** | All visual rules, the pre-flight checklist and asset management |
+| [references/](references/README.md) | The two immutable master images |
+| [ASSET_NAMING_CONVENTION.md](ASSET_NAMING_CONVENTION.md) | IDs, folders, filenames, metadata format |
+| [CHARACTER_ASSET_REGISTRY.md](CHARACTER_ASSET_REGISTRY.md) | Character records, palettes and status |
+| [CREATURE_ASSET_REGISTRY.md](CREATURE_ASSET_REGISTRY.md) | Creature records and status |
+| [ENVIRONMENT_ASSET_REGISTRY.md](ENVIRONMENT_ASSET_REGISTRY.md) | Environment, prop, effect and UI records and status |
 | [PROMPT_TEMPLATES.md](PROMPT_TEMPLATES.md) | Ready-to-paste prompts for image tools |
-| [CHARACTER_ASSET_REGISTRY.md](CHARACTER_ASSET_REGISTRY.md) | Character records, palettes and approval status |
+| [STYLE_BIBLE.md](STYLE_BIBLE.md) | Short entry page that links here |

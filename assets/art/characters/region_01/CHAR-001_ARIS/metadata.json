@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "id": "CHAR-001",
+  "name": "ARIS",
+  "category": "character",
+  "region": "region_01",
+  "description": "Main character, a young adventurer. Provisional name. Identity traits and palette: docs/art/CHARACTER_ASSET_REGISTRY.md.",
+  "reference_paths": [
+    "docs/art/references/MASTER_CHARACTER_REFERENCE.png"
+  ],
+  "output_paths": {
+    "concept": [],
+    "review": [],
+    "approved": [],
+    "rejected": []
+  },
+  "approval_status": "draft",
+  "history": [
+    {
+      "date": "2026-12-28",
+      "event": "created",
+      "by": "Claude",
+      "files": [],
+      "note": "Record created. No images generated and no design approved."
+    }
+  ]
+}

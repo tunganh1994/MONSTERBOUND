@@ -4,6 +4,8 @@ This directory stores original, PO-approved visual reference assets used for art
 
 > **Authority:** Explicit PO update (2026-12-27) + [ADR-0009](../../decisions/ADR/0009-clean-line-art-direction.md) + [Visual Style Guide](../../art/MONSTERBOUND_VISUAL_STYLE_GUIDE.md).
 
+> **Use the masters:** since 2026-12-28 the official references are the PNG files in [`docs/art/references/`](../../art/references/README.md). The JPEG files here are their untouched sources, kept for traceability.
+
 ## Registered Reference Assets
 
 | Asset ID | File | Scope | Source | Resolution / Format | Size | SHA-256 | Scenario Upload Status |

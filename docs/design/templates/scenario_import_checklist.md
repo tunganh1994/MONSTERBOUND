@@ -1,59 +1,17 @@
-# Scenario Manual Import Guide & Status — Primary Character Style Reference
+# Scenario Import Checklist — Character Reference
 
-## Current Upload Status
+**Uploaded to Scenario: NO, pending manual import.** No Scenario integration is connected to this project, so the file must be uploaded by hand. Never mark it as uploaded until it is visible in Scenario.
 
-- **Uploaded to Scenario?** **NO — PENDING MANUAL IMPORT**
-- **Reason:** No Scenario API integration, CLI, or authenticated plugin is currently connected to the MONSTERBOUND workspace. Per PO Reference Image Rules #4 and #5, this file must be imported manually and must **not** be marked as uploaded until verified in Scenario.
+Complete the [pre-flight checklist](../../art/MONSTERBOUND_VISUAL_STYLE_GUIDE.md#8-visual-generation-pre-flight-checklist-mandatory) before generating.
 
----
+1. Take `docs/art/references/MASTER_CHARACTER_REFERENCE.png` from the latest version of the repository. Checksums are in its [README](../../art/references/README.md). Do not resize, compress or substitute it.
+2. Open Scenario (https://app.scenario.com/), select the MONSTERBOUND workspace and upload the file to the asset or image library.
+3. Name it `MASTER_CHARACTER_REFERENCE`.
+4. When generating:
+   - **Aris** ([prompt, section 2](../../art/PROMPT_TEMPLATES.md)): attach it as both style reference and character reference.
+   - **Anyone else** ([prompt, section 3](../../art/PROMPT_TEMPLATES.md)): attach it in the **style slot only**, never the character or face slot. Keep the lines that forbid copying Aris.
+5. After the upload is confirmed, update the log below.
 
-## Exact File to Import
-
-| Field | Value |
-| :--- | :--- |
-| **Repository Path** | `docs/design/visual_references/characters/aris_primary_style_reference.jpg` |
-| **Asset ID** | `ref_char_aris_primary_v1` |
-| **Original Filename** | `photo-1.jpg` (preserved byte-for-byte intact) |
-| **Dimensions / Format** | `180×392` px, JPEG (RGB), `28,434` bytes |
-| **SHA-256 Checksum** | `51197e324e5046c03cdd58b1e1ec7f08f18346cabf7ed76e26546898e821808f` |
-
-Verify checksum locally before upload (optional; use the file from Git, see the checksum note in [`../visual_references/README.md`](../visual_references/README.md)):
-- **PowerShell (Windows):**
-  ```powershell
-  Get-FileHash docs\design\visual_references\characters\aris_primary_style_reference.jpg -Algorithm SHA256
-  ```
-- **Bash (macOS/Linux):**
-  ```bash
-  sha256sum docs/design/visual_references/characters/aris_primary_style_reference.jpg
-  ```
-
----
-
-## Step-by-Step Manual Import into Scenario
-
-1. **Pull latest branch** containing the preserved asset:
-   ```bash
-   git pull origin claude/project-thread-7knvia
-   ```
-2. **Open Scenario** (https://app.scenario.com/) and select the **MONSTERBOUND** project/workspace.
-3. **Upload to the Scenario Asset / Reference Library:**
-   - Navigate to **Assets** (or **Library → Images**) and click **Upload**.
-   - Select the exact local file:
-     `docs/design/visual_references/characters/aris_primary_style_reference.jpg`
-   - Do **not** resize, compress, or substitute the file before uploading.
-   - Tag/name the asset in Scenario as: `ref_char_aris_primary_v1` (tags: `primary-style-ref`, `aris-identity`, `monsterbound`).
-4. **How to attach it during generation:**
-   - **When generating Aris** (using [`PROMPT_TEMPLATES.md`](../../art/PROMPT_TEMPLATES.md), section 2):
-     - Attach `ref_char_aris_primary_v1` as **both Style Reference and Character/Subject Reference** (Image-to-Image / Reference Control) so both rendering style and Aris's exact identity traits are locked.
-   - **When generating other characters** (using [`PROMPT_TEMPLATES.md`](../../art/PROMPT_TEMPLATES.md), section 3):
-     - Attach `ref_char_aris_primary_v1` in the **Style Reference slot ONLY** (never the Character/Face/Subject slot), and keep the lines that forbid copying Aris so Aris's face, hairstyle, cyan streak, scarf, jacket, and satchel do not leak into other characters.
-5. **Update this log ONLY after upload succeeds:**
-   - Once uploaded and confirmed visible in Scenario, update the table below and commit the update.
-
----
-
-## Upload Verification Log
-
-| Date | Operator | Scenario Workspace / Project | Scenario Asset ID / Name | Verified? |
+| Date | Operator | Scenario workspace | Asset | Verified? |
 | :--- | :--- | :--- | :--- | :--- |
-| `PENDING` | — | MONSTERBOUND | `ref_char_aris_primary_v1` | **No (not yet uploaded)** |
+| `PENDING` | — | MONSTERBOUND | `MASTER_CHARACTER_REFERENCE` | **No** |
