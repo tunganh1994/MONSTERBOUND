@@ -16,8 +16,8 @@
 - [x] Hoàn thiện ADR-0004, 0005, 0006; đồng bộ Decision Matrix, GDD và TDD.
 - [x] Bổ sung chỉ số đo cho M0.2 và viết hướng dẫn cài đặt.
 - [x] **M0.1 đã đóng.** Final Review và kế hoạch M0.2 được duyệt (2026-12-27).
-- [x] Đổi phong cách đồ họa: người, NPC và sinh vật vẽ 2D nét rõ, thay pixel art (ADR-0009, 2026-12-27).
 - [x] Viết Visual Style Guide và các tài liệu trong `docs/art/`; gộp luật hình ảnh về một nơi (2026-12-28). Chờ Product Owner xem lại.
+- [x] Đổi phong cách đồ họa: người, NPC và sinh vật vẽ 2D nét rõ, thay pixel art (ADR-0009, 2026-12-27). *(phần hình vẽ 2D đã được thay bằng model 3D cel shading ngày 2026-12-28, ADR-0010; outline và màu giữ nguyên)*
 
 ## In progress
 - [ ] Đưa tài liệu lên GitHub repository `tunganh1994/MONSTERBOUND` (Private).
@@ -41,7 +41,7 @@
     - Product Owner chọn hình mẫu (2026-12-27): `android_mobile_day.png` cho ban ngày, `android_compatibility_night.png` cho ban đêm. Đây là lựa chọn hình ảnh, chưa phải lựa chọn renderer.
     - Còn lại: Product Owner tự cầm máy thử và nhận xét.
   - [x] Điều chỉnh camera theo yêu cầu Product Owner (2026-12-27): chọn **phương án B, 1.8x**, góc 22°, nhân vật khoảng 15% chiều cao màn hình (thay mục tiêu ban đầu 8 đến 12%). Mức cũ là 1.0x, 17°, 30%. Ảnh so sánh: `m0_2/camera/`. Test 6/6 đạt.
-  - [ ] Bước 6: đang đo với camera B, xong 2/12 cấu hình (Mobile và Compatibility, Day, DOF OFF); tạm dừng từ 22:39 ngày 2026-12-27 vì điện thoại được dùng rồi rút cáp. Chạy tiếp: `run_android.ps1 -Output docs/reports/m0_2/android_test1 -From "mobile day low"`. Số liệu camera cũ ở `m0_2/android_test1_old_camera/`, không dùng để kết luận.
+  - [ ] Bước 6: **hoãn đến khi nhân vật 3D đã duyệt có trong prototype** (G16, 2026-12-28). Khi đó đo lại đủ 12 cấu hình từ đầu và cần bản release mới. Số liệu với nhân vật 2D (2/12 cấu hình, `m0_2/android_test1/`) và với camera cũ (`m0_2/android_test1_old_camera/`) chỉ để tham khảo.
   - [ ] Bước 7 và 8: chưa bắt đầu.
 
 ## Current blockers / unknowns
@@ -53,4 +53,4 @@
 - Project/world/creature names are provisional.
 
 ## Next action
-Bước 6: cắm lại điện thoại, mở khóa, bật Stay awake, rồi đo tiếp 10 cấu hình còn lại của bài 1 (khoảng 2 giờ).
+Đưa nhân vật chính 3D vào prototype sau khi Product Owner duyệt ngoại hình (ADR-0010). Sau đó mới đo bài 1 và bài 2 trên Redmi K100 Pro Max (quyết định G16).

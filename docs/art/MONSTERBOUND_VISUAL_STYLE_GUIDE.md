@@ -3,7 +3,7 @@
 - **Status:** Authoritative. Written from the Product Owner's task of 2026-12-28; awaiting Product Owner review.
 - **Owner:** Product Owner. Only the Product Owner may change the visual direction.
 - **Applies to:** Claude, Antigravity, every other AI tool, and every human contributor.
-- **Related decisions:** [ADR-0009](../decisions/ADR/0009-clean-line-art-direction.md), [ADR-0010](../decisions/ADR/0010-3d-cel-shaded-characters.md), Decision Register G1, G9–G16.
+- **Related decisions:** [ADR-0009](../decisions/ADR/0009-clean-line-art-direction.md), [ADR-0010](../decisions/ADR/0010-3d-cel-shaded-characters.md), Decision Register G1, G9–G15, G17.
 
 > **This document is the SINGLE SOURCE OF TRUTH for the visual direction of MONSTERBOUND.**
 > Read it before creating, prompting for, modelling or reviewing any art. Other documents link here and must not redefine the style. If another document disagrees with this one, follow this one and report the conflict to the Product Owner.
