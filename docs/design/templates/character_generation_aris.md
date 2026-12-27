@@ -22,7 +22,7 @@
 ### Positive Prompt
 ```text
 2D cartoon fantasy game character asset of Aris, matching the exact art style and character identity of the attached primary reference image (aris_primary_style_reference.jpg).
-[ASSET_TYPE: e.g., full-body turnaround sheet / front-facing standing sprite / dialogue bust portrait / 4-direction overworld sprite]
+[ASSET_TYPE: e.g., full-body turnaround sheet / front-facing standing view / dialogue bust portrait]
 [POSE_AND_EXPRESSION: e.g., confident friendly battle-ready stance, warm smile / curious expression]
 
 Style & Proportions (locked to reference):

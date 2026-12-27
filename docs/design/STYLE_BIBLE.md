@@ -19,7 +19,7 @@
 ## 1. Core Art Direction Overview
 
 Per [ADR-0009](../decisions/ADR/0009-clean-line-art-direction.md), MONSTERBOUND uses an HD-2D hybrid visual presentation:
-- **Characters, NPCs, and Creatures:** Clean-line 2D sprites with strong, readable outlines, vibrant non-washed-out colors, and crisp anime cel-shading. **No pixel art.**
+- **Characters, NPCs, and Creatures:** In the game they are **3D cel-shaded models that look like clean-line drawings**: strong, readable outlines, vibrant non-washed-out colors, crisp anime cel-shading. **No pixel art.** (Product Owner decision, 2026-12-28; replaces 2D sprites.) Concept art, turnaround sheets and portraits are still 2D drawings in the same style.
 - **Environments:** 3D stylized cel-shaded environments with layered depth, cartoon-fantasy lighting/shadows, and controlled Depth of Field (DOF).
 - **Color Integrity:** Character colors must remain rich and readable under 3D scene lighting, fog, and tonemapping (both Day and Night).
 
@@ -70,7 +70,7 @@ Every visual element learned from `aris_primary_style_reference.jpg` is strictly
 - **Overall Vibe:** Youthful and innocent character appearance with warm, approachable adventure energy (adjusted appropriately for character age/role while preserving the same friendly cartoon-fantasy language).
 - **Eyes:** Large, expressive anime-inspired eyes with bright specular catchlights and clear emotional readability even at overworld camera distance.
 - **Facial Structure:** Rounded, soft facial structure with gentle cheeks, clean minimal nose/mouth lines, and warm approachable expressions.
-- **Body Proportions:** Cute **4–5 head** body proportions — slightly stylized head-to-body ratio, sturdy limbs, clear hand/boot silhouettes that read cleanly as 2D sprites in a 3D world.
+- **Body Proportions:** Cute **4–5 head** body proportions — slightly stylized head-to-body ratio, sturdy limbs, clear hand/boot silhouettes that read cleanly at overworld camera distance.
 - **Shading:** Clean **anime cel-shading** with crisp 2-step light/shadow blocks (no muddy airbrushing, no painterly soft gradients, no desaturated/washed-out midtones).
 - **Linework:** **Strong but friendly outline treatment** — confident, clean, dark-toned outer contours and lighter interior detail lines that hold silhouette clarity against 3D cel-shaded environments without looking harsh, sketchy, or overly thin.
 
@@ -164,13 +164,13 @@ All character asset generation must use the templates in [`docs/design/templates
 
 | Use Case | Required Reference Role | Template |
 | :--- | :--- | :--- |
-| Generating **Aris** (turnarounds, expressions, portraits, sprite poses) | **Style Reference + Identity Reference** | [`templates/character_generation_aris.md`](./templates/character_generation_aris.md) |
+| Generating **Aris** (turnarounds, expressions, portraits) | **Style Reference + Identity Reference** | [`templates/character_generation_aris.md`](./templates/character_generation_aris.md) |
 | Generating **any other character** (NPCs, rivals, mentors, townsfolk) | **Style Reference ONLY** (distinct face, hair, outfit) | [`templates/character_generation_other.md`](./templates/character_generation_other.md) |
 | Importing the primary reference into **Scenario** | Manual asset upload & verification | [`templates/scenario_import_checklist.md`](./templates/scenario_import_checklist.md) |
 
 ### 4.1 Turnaround sheet (needed before a character can walk in the game)
 
-> Status: technical requirement proposed by Claude, not yet confirmed by the Product Owner. It holds whether characters end up as 2D drawings per direction or as 3D cel-shaded models; that choice is still open.
+The sheet is the 2D reference from which the 3D model is built (section 4.2). The Product Owner chose 3D models on 2026-12-28; the sheet specification itself is a technical requirement proposed by Claude.
 
 - Three separate full-body views of the same character: **front, exact side, exact back**.
 - Same height and scale in all views, feet on one line, nothing cropped or overlapping.
@@ -179,6 +179,21 @@ All character asset generation must use the templates in [`docs/design/templates
 - Same clothes, colours and bag side in every view.
 - Plain flat background (or transparent PNG), no ground shadow. Figure at least 2000 px tall where the tool allows.
 - Generate the front view first and get it approved. Then attach it when making the other views.
+
+### 4.2 From drawing to 3D model
+
+The model succeeds when a screenshot of it, at the same angle, could be mistaken for the drawing.
+
+- **Outline:** dark contour around the whole silhouette in every direction, same colour and relative weight as section 3.1. At game distance it must stay visible without flickering or swallowing the face.
+- **Shading:** flat base plus one hard-edged shadow, using the palette's shadow colours. No smooth gradients, no shiny or plastic material, no realistic skin or cloth texture.
+- **Interior lines:** folds, seams and fingers that matter are kept as drawn lines or modelled shapes, not left as blank surfaces.
+- **Face:** eyes, brows and mouth are flat, crisp drawn shapes, not modelled bulges. They must read from the front and from three-quarter view, and never slide onto the side of the head.
+- **Hair and cloth:** large chunky shapes with clear points, like the reference. No strands.
+- **Shape:** matches the front, side and back drawings in proportions and silhouette.
+- **Light:** colours stay strong by day and by night. Check both in the real game scene.
+- **Facing:** head, body and eyes follow the direction of movement and never turn back to the camera.
+
+People and creatures use the same outline and shading treatment, so nobody looks like they came from another game. Sample 2D sprites made before this decision are not a target.
 
 ---
 
@@ -194,7 +209,8 @@ Before any generated character asset is accepted into MONSTERBOUND:
 7. Check anatomy at full size: hands, eyes, joints, feet.
 8. Confirm there is no Poké Ball-like item or other third-party design.
 9. For creatures, check section 3.4 in place of items 2–4. For environments, check section 3.5 against the world reference.
-10. The Product Owner gives final approval. Passing this list does not make an asset official.
+10. For 3D models, compare front, side and back renders with the turnaround sheet at the same height, then check section 4.2 by day and night at game camera distance.
+11. The Product Owner gives final approval. Passing this list does not make an asset official.
 
 ---
 
@@ -209,7 +225,7 @@ IMAGE A (boy with orange scarf) = the style standard for characters and creature
 IMAGE B (lakeside meadow) = the style standard for the world: shapes, palette, light, depth. Do not copy the small figures in it.
 
 STYLE
-- Clean 2D anime cartoon-fantasy. Not pixel art, not painterly, not realistic, not glossy 3D.
+- Clean 2D anime cartoon-fantasy drawing (it will be the reference for a cel-shaded 3D model). Not pixel art, not painterly, not realistic, not glossy 3D.
 - Smooth, closed, warm near-black outlines (#1A0E10), about 0.7% of the figure's height. Interior lines half as thick and few.
 - Flat cel shading: one base colour plus one crisp shadow shape, light from the upper front. Shadows shift in hue (orange to rust, teal to blue-teal), never just greyer.
 - Strong, clear, saturated colours. Never pale or washed out.

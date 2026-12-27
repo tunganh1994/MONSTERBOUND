@@ -38,7 +38,7 @@ Fill in completely original traits that are visually distinct from Aris:
 ### Positive Prompt
 ```text
 2D cartoon fantasy game character asset of [CHARACTER_NAME], an original character strictly matching ONLY the visual art style of the attached style reference image (aris_primary_style_reference.jpg), with a completely distinct face, hairstyle, and outfit.
-[ASSET_TYPE: e.g., full-body character concept / front-facing standing sprite / dialogue portrait]
+[ASSET_TYPE: e.g., full-body character concept / front-facing standing view / dialogue portrait]
 [POSE_AND_EXPRESSION: e.g., friendly waving pose / determined rival stance]
 
 Style Rules (matched from primary style reference):
