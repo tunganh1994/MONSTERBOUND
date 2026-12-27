@@ -8,24 +8,24 @@ One record per character. Visual rules are in [MONSTERBOUND_VISUAL_STYLE_GUIDE.m
 
 | ID | Name | Category | Region | Description | Status | Folder |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| CHAR-001 | ARIS (provisional name) | character | region_01 | Main character, a young adventurer | in_review | [`assets/art/characters/region_01/CHAR-001_ARIS/`](../../assets/art/characters/region_01/CHAR-001_ARIS/metadata.json) |
+| CHAR-001 | ARIS (provisional name) | character | region_01 | Main character, a young adventurer | approved | [`assets/art/characters/region_01/CHAR-001_ARIS/`](../../assets/art/characters/region_01/CHAR-001_ARIS/metadata.json) |
 | CHAR-002 | PROFESSOR_VANCE | character | — | Named as an example by the Product Owner; no design supplied | reserved ID, not started | — |
 
 ## CHAR-001 — ARIS
 
 | # | Item | Status | File or note |
 | :--- | :--- | :--- | :--- |
-| 1–4 | ID, name, role, region | draft | See overview. The region comes from the Product Owner's folder example |
+| 1–4 | ID, name, role, region | approved | See overview. The region comes from the Product Owner's folder example |
 | 5 | Identity reference | supplied by Product Owner | [`MASTER_CHARACTER_REFERENCE.png`](references/MASTER_CHARACTER_REFERENCE.png) |
 | 6 | Full-body front view | approved | [`CHAR-001_ARIS_front_v01.png`](../../assets/art/characters/region_01/CHAR-001_ARIS/approved/CHAR-001_ARIS_front_v01.png) (`832×1248` PNG; approved by Product Owner 2026-12-28) |
-| 7 | Three-quarter view | in_review | [`CHAR-001_ARIS_three_quarter_v01.png`](../../assets/art/characters/region_01/CHAR-001_ARIS/review/CHAR-001_ARIS_three_quarter_v01.png) (`832×1248` PNG; awaiting PO approval) |
-| 8 | Side view | in_review | [`CHAR-001_ARIS_side_v01.png`](../../assets/art/characters/region_01/CHAR-001_ARIS/review/CHAR-001_ARIS_side_v01.png) (`832×1248` PNG; exact right-facing profile, awaiting PO approval) |
-| 9 | Back view | in_review | [`CHAR-001_ARIS_back_v01.png`](../../assets/art/characters/region_01/CHAR-001_ARIS/review/CHAR-001_ARIS_back_v01.png) (`832×1248` PNG; exact 180° back view, awaiting PO approval) |
-| 10 | Expression sheet | in_review | [`CHAR-001_ARIS_expressions_v01.png`](../../assets/art/characters/region_01/CHAR-001_ARIS/review/CHAR-001_ARIS_expressions_v01.png) (`1248×832` PNG; 6 expressions, awaiting PO approval) |
-| 11 | Outfit and accessory sheet | in_review | [`CHAR-001_ARIS_outfit_v01.png`](../../assets/art/characters/region_01/CHAR-001_ARIS/review/CHAR-001_ARIS_outfit_v01.png) (`1248×832` PNG; 6 isolated pieces, satchel closed, awaiting PO approval) |
-| 12 | Color palette | draft | Below |
-| 13 | Asset metadata | in_review | [`metadata.json`](../../assets/art/characters/region_01/CHAR-001_ARIS/metadata.json) |
-| 14 | Approval status | in_review | Front view approved by PO; 5 remaining sheets in `review/` awaiting PO approval (ADR-0010) |
+| 7 | Three-quarter view | approved | [`CHAR-001_ARIS_three_quarter_v01.png`](../../assets/art/characters/region_01/CHAR-001_ARIS/approved/CHAR-001_ARIS_three_quarter_v01.png) (`832×1248` PNG; approved by Product Owner 2026-12-28) |
+| 8 | Side view | approved | [`CHAR-001_ARIS_side_v01.png`](../../assets/art/characters/region_01/CHAR-001_ARIS/approved/CHAR-001_ARIS_side_v01.png) (`832×1248` PNG; exact right-facing profile, approved by Product Owner 2026-12-28) |
+| 9 | Back view | approved | [`CHAR-001_ARIS_back_v01.png`](../../assets/art/characters/region_01/CHAR-001_ARIS/approved/CHAR-001_ARIS_back_v01.png) (`832×1248` PNG; exact 180° back view, approved by Product Owner 2026-12-28) |
+| 10 | Expression sheet | approved | [`CHAR-001_ARIS_expressions_v01.png`](../../assets/art/characters/region_01/CHAR-001_ARIS/approved/CHAR-001_ARIS_expressions_v01.png) (`1248×832` PNG; 6 expressions, approved by Product Owner 2026-12-28) |
+| 11 | Outfit and accessory sheet | approved | [`CHAR-001_ARIS_outfit_v01.png`](../../assets/art/characters/region_01/CHAR-001_ARIS/approved/CHAR-001_ARIS_outfit_v01.png) (`1248×832` PNG; 6 isolated pieces, satchel closed, approved by Product Owner 2026-12-28) |
+| 12 | Color palette | approved | Below |
+| 13 | Asset metadata | approved | [`metadata.json`](../../assets/art/characters/region_01/CHAR-001_ARIS/metadata.json) |
+| 14 | Approval status | approved | Complete 2D character reference package (6 sheets) approved by Product Owner 2026-12-28; ready for 3D cel-shaded model production (ADR-0010) |
 
 ### Identity traits (Aris only)
 
