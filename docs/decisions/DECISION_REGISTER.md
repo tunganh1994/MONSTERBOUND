@@ -103,6 +103,7 @@ Sổ ghi các quyết định **đã được Product Owner duyệt**, kèm lý 
 | M0 | Đóng M0.1 theo Final Review | Các điều kiện kết thúc M0.1 đã đạt | Không dự kiến | 2026-12-27 | |
 | M1 | Kế hoạch M0.2: phạm vi prototype, 12 cấu hình đo, bài đo nhiệt 20 phút, điểm dừng gửi ảnh | Kiểm chứng rủi ro đồ họa trước khi làm Foundation | Có kết quả M0.2 | 2026-12-27 | 0001, 0002 |
 | M2 | Tải và cài công cụ theo Setup Guide phiên bản 2: Godot 4.7.2 và export templates, Temurin JDK 17, Android command-line tools, platform-tools, build-tools 36.1.0, GUT 9.7.1. Kiểm tra checksum trước khi dùng. Không cài SDK Platform, NDK, CMake, Gradle hoặc công cụ khác; nếu báo thiếu thì dừng và gửi nguyên văn thông báo. Không commit keystore hoặc mật khẩu | Chỉ cài phần thật sự cần cho M0.2 | Có lỗi hoặc thiếu thành phần | 2026-12-27 | |
+| R6 | Bám theo [STORY_DESIGN_GUIDE](../design/STORY_DESIGN_GUIDE.md) khi làm cốt truyện, thiết kế game và các bước làm. Chỗ nào khác với quyết định đã duyệt thì theo quyết định đã duyệt | Product Owner cung cấp và đồng ý với tài liệu này | Product Owner đổi quyết định liên quan | 2026-12-27 | |
 | R2 | Không mở rộng gameplay trước khi chứng minh được pipeline đồ họa | Đồ họa trên Android là rủi ro kỹ thuật lớn nhất | M0.2 hoàn thành | 2026-12-26 | |
 
 Cột "Vì sao" ghi lý do Product Owner nêu, hoặc lý do trong đề xuất đã được duyệt.
