@@ -322,6 +322,8 @@ assets/art/
 
 Example: `assets/art/characters/region_01/CHAR-001_ARIS/`. Every character and major asset has its own folder. Assets used in every region go in `shared/` instead of a region folder.
 
+`assets/art/.gdignore` makes Godot skip this whole folder, so drafts never enter the game build (Product Owner decision, 2026-12-28). Do not remove it. When the game needs an approved asset, copy it to the matching game folder such as `assets/models/` or `assets/textures/`.
+
 ### 9.2 Approval
 
 1. Every generated image starts in `concept/` or `review/`.
