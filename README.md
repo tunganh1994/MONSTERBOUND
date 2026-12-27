@@ -23,6 +23,7 @@ Bộ khởi tạo dự án cho một game Monster Collecting RPG quy mô lớn, 
 ## Nguồn sự thật
 - `CLAUDE.md`: quy tắc làm việc dành cho Claude Code.
 - `docs/design/GDD.md`: game cần trở thành sản phẩm gì.
+- `docs/design/STORY_DESIGN_GUIDE.md`: tài liệu định hướng cốt truyện và thiết kế do Product Owner cung cấp; khi khác với quyết định đã duyệt thì theo Decision Register.
 - `docs/technical/TDD.md`: hệ thống dự kiến được xây dựng như thế nào.
 - `docs/architecture/ARCHITECTURE.md`: ranh giới và nguyên tắc kiến trúc.
 - `docs/planning/ROADMAP.md`: các giai đoạn phát triển.
