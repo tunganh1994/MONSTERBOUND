@@ -21,6 +21,7 @@ Then read these before work:
 3. `docs/technical/TDD.md`
 4. `docs/architecture/ARCHITECTURE.md`
 5. Relevant roadmap, task and ADR documents.
+6. `docs/design/STYLE_BIBLE.md` before creating, prompting for or reviewing any art. It is the single source of art style rules for every AI.
 
 Priority:
 - Explicit Product Owner decision in the current task

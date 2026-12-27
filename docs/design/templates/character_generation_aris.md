@@ -38,7 +38,7 @@ Locked Identity Traits for Aris (must preserve exactly):
 - Teal explorer jacket with cream cuffs
 - Cream inner shirt with brown belt and gold buckle
 - Navy trousers (with cream knee patch on right leg)
-- Brown boots with orange cuffs and brown crossbody satchel
+- Brown boots with orange cuffs and brown crossbody satchel, closed, on his right hip (do NOT draw the red-and-white ball seen in the reference)
 
 Technical Presentation:
 - [BACKGROUND: e.g., clean solid chroma background for clean alpha cutout / transparent background]
@@ -47,7 +47,7 @@ Technical Presentation:
 
 ### Negative Prompt
 ```text
-pixel art, 8-bit, 16-bit, realistic, 3D render, semi-realistic, harsh angular anime face, tall 7-head adult proportions, washed-out colors, muddy airbrush shading, sketchy messy lines, missing cyan hair streak, wrong scarf color, wrong jacket color, missing crossbody satchel, extra limbs, cropped boots, text, watermark, UI elements
+pixel art, 8-bit, 16-bit, realistic, 3D render, semi-realistic, harsh angular anime face, tall 7-head adult proportions, washed-out colors, muddy airbrush shading, sketchy messy lines, missing cyan hair streak, wrong scarf color, wrong jacket color, missing crossbody satchel, red and white ball, Poke Ball, item sticking out of the bag, extra limbs, cropped boots, text, watermark, UI elements
 ```
 
 ---
@@ -64,4 +64,5 @@ pixel art, 8-bit, 16-bit, realistic, 3D render, semi-realistic, harsh angular an
   - [ ] Cream inner shirt
   - [ ] Navy trousers
   - [ ] Brown boots + crossbody satchel
+- [ ] No red-and-white ball in or on the satchel (see `STYLE_BIBLE.md` section 3.2).
 - [ ] Silhouette reads cleanly at game camera distance against 3D cel-shaded scenes.
