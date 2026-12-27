@@ -117,7 +117,8 @@ AI phải gọi cùng API luật chiến đấu với người chơi.
 Nhân vật và sinh vật vẽ 2D nét rõ, màu đậm, đặt trong môi trường 3D có ánh sáng và depth of field nổi bật (ADR-0009). Chỉ tham khảo phong cách của game khác, không dùng lại tài sản. "HD-2D" là cách gọi nội bộ, không dùng khi quảng bá.
 - Người, NPC và sinh vật: sprite 2D cùng một phong cách, viền rõ, bóng đổ thành mảng.
 - Màu nhân vật không bị nhợt nhạt dưới ánh sáng và sương của cảnh.
-- Môi trường: 3D.
+- Môi trường: 3D Stylized với cel shading, outline rõ và nhiều lớp chiều sâu.
+- Ánh sáng và bóng đổ mang phong cách hoạt hình; nhân vật và sinh vật theo hướng Cartoon Fantasy.
 - Lighting, shadow, particles, weather và depth effects có kiểm soát.
 - Battle presentation có thể dùng bố cục riêng.
 - Prototype dùng placeholder có license phù hợp; chưa sản xuất art chính thức.

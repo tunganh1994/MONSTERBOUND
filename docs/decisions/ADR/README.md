@@ -18,6 +18,6 @@ Use `ADR_TEMPLATE.md`. Accepted ADRs are authoritative unless superseded by a la
 | [0006](0006-creature-definition-instance.md) | Creature Definition/Instance | Accepted. Danh sách thuộc tính đầy đủ: Deferred |
 | [0007](0007-testing-and-build.md) | GUT và build tự động | Accepted |
 | [0008](0008-cross-platform-strategy.md) | Chiến lược đa nền tảng Windows, Android và iOS | Accepted. Build và kiểm thử iOS: Deferred. Mức Android và iOS tối thiểu: Prototype Required |
-| [0009](0009-clean-line-art-direction.md) | Phong cách vẽ 2D nét rõ trong môi trường 3D | Accepted. Cách vẽ sprite: Prototype Required |
+| [0009](0009-clean-line-art-direction.md) | Phong cách vẽ 2D nét rõ trong môi trường 3D | Accepted, đã duyệt Art Direction mục tiêu. Cách vẽ sprite: Prototype Required |
 
 Tóm tắt và lý do của mọi quyết định đã duyệt: [DECISION_REGISTER.md](../DECISION_REGISTER.md).

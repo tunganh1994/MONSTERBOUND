@@ -1,6 +1,6 @@
 # ADR-0009: Phong cách vẽ 2D nét rõ trong môi trường 3D
 
-- Status: Accepted (2026-12-27). Cách vẽ sprite và chi phí trên máy thật: Prototype Required
+- Status: Accepted (2026-12-27). Art Direction mục tiêu: Approved (2026-12-27). Cách vẽ sprite và chi phí trên máy thật: Prototype Required
 - Date: 2026-12-27
 - Decision owners: Product Owner
 - Thay thế: phần pixel art trong quyết định G1 cũ
@@ -22,6 +22,23 @@ Chọn phương án 1.
 - Hình ảnh phải nguyên bản hoặc có license phù hợp. Ảnh tham khảo của bên khác không được đưa vào repository hoặc tài liệu.
 - Chưa có thiết kế nhân vật hoặc sinh vật nào được duyệt là art chính thức (G7 vẫn Deferred).
 
+### Art Direction được duyệt (2026-12-27)
+Product Owner đã xem hai hình prototype `canh_nguoi_va_sinh_vat.png` và `canh_goc_nhin_xa.png`, và duyệt phong cách của chúng làm mục tiêu:
+- 3D Stylized và Cel Shading.
+- Cartoon Fantasy cho nhân vật và sinh vật.
+- Outline rõ ràng.
+- Môi trường 3D nhiều lớp chiều sâu.
+- Ánh sáng và bóng đổ mang phong cách hoạt hình.
+
+Trong hai hình này, nhân vật và sinh vật là sprite 2D, còn môi trường là 3D dùng cel shading.
+
+**Phạm vi phê duyệt:** chỉ Art Direction và việc tiếp tục M0.2. Chưa phê duyệt Foundation, gameplay hoặc chất lượng đồ họa cuối cùng.
+
+**Quy định đi kèm:**
+- Prototype phải là cảnh 3D thật trong Godot, không dùng ảnh minh họa tĩnh thay thế.
+- Có thể tinh chỉnh cây cỏ và môi trường, nhưng không tự đổi Art Direction.
+- Nếu Android không đạt được phong cách này, báo phương án và đánh đổi để Product Owner quyết định. Không tự hạ tiêu chuẩn mỹ thuật.
+
 ## Rationale
 Người và sinh vật luôn đứng cạnh nhau, nên cùng một kiểu nét và màu sẽ đồng bộ. Sprite 2D vẫn dùng được pipeline đang thử, không phải làm model 3D cho từng con.
 
@@ -31,6 +48,7 @@ Người và sinh vật luôn đứng cạnh nhau, nên cùng một kiểu nét 
 - Risks:
   - Viền mảnh dễ bị răng cưa hoặc nhấp nháy khi camera di chuyển.
   - DOF có thể làm mờ sprite. Trong một cảnh mẫu chạy Mobile renderer, cách vẽ có alpha làm DOF mờ mặt sinh vật; cắt cứng phần trong suốt thì hết mờ nhưng viền hơi răng cưa. Mẫu này chỉ chạy trên GPU giả lập bằng phần mềm, chưa đo trên máy thật.
+  - Cel shading, outline và cỏ dày của môi trường có thể nặng trên điện thoại; chưa có số đo.
   - Sprite không nhận ánh sáng thì giữ màu tốt, nhưng có thể trông tách khỏi cảnh ban đêm.
 - Follow-up work: Kiểm chứng trong M0.2. Chọn độ phân giải chuẩn và số khung hình cho sprite trước khi sản xuất art.
 
