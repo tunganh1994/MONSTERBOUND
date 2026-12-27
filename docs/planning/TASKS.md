@@ -18,7 +18,7 @@
 ### iOS — waiting for macOS/Xcode (official release target)
 - [ ] IOS-01 Get access to macOS and Xcode (own Mac or a cloud build service).
 - [ ] IOS-02 Record iPhone and iPad models and OS versions.
-- [ ] IOS-03 First export and run on a real iPhone and iPad. *(thời điểm chờ duyệt: P13)*
+- [ ] IOS-03 First export and run on a real iPhone and iPad. *(bản rút gọn, ngay khi có môi trường build và trước khi sản xuất nội dung: P13)*
 - [ ] IOS-04 Measure both renderers on iOS and update ADR-0002.
 - [ ] IOS-05 Pass the iOS Release Gate in `ROADMAP.md`.
 

@@ -16,7 +16,7 @@ Một game nhập vai phiêu lưu thu thập sinh vật trong thế giới AETHE
 ## 3. Target platforms and mode
 - Windows: keyboard/mouse, hỗ trợ controller là mục tiêu cần đánh giá.
 - Android: touch-first, chỉ dùng màn hình ngang trong initial scope.
-- iOS (iPhone và iPad): nền tảng phát hành chính thức, touch-first. Việc build và kiểm thử chờ môi trường macOS/Xcode. Hướng màn hình chờ duyệt (P12).
+- iOS (iPhone và iPad): nền tảng phát hành chính thức, touch-first. Việc build và kiểm thử chờ môi trường macOS/Xcode. Chỉ dùng màn hình ngang (P12).
 - Single-player, offline-first.
 - Không có online PvP, trading, multiplayer, account service hoặc microtransactions trong initial scope.
 

@@ -43,6 +43,9 @@ Sổ ghi các quyết định **đã được Product Owner duyệt**, kèm lý 
 | P8 | Một codebase dùng chung cho ba nền tảng, thiết kế đa nền tảng ngay từ đầu | Tránh phải viết lại UI, save và input khi làm iOS | Không dự kiến | 2026-12-27 | 0004, 0008 |
 | P10 | Áp dụng các yêu cầu đa nền tảng ở mục 9 của TDD từ M0.3 trở đi. M0.2 giữ nguyên phạm vi Windows và Android | Product Owner yêu cầu. Không over-engineer hoặc tạo abstraction không cần thiết | Không dự kiến | 2026-12-27 | 0008 |
 | P11 | iOS Release Gate: phải build trên macOS/Xcode, cài và kiểm thử trên iPhone và iPad thật trước khi phát hành iOS | Kết quả trên Windows và Android không chứng minh được iOS | Không dự kiến | 2026-12-27 | 0008 |
+| P12 | Android và iOS (iPhone và iPad) đều dùng màn hình ngang | Product Owner quyết định. Một hướng màn hình cho cả ba nền tảng | Không dự kiến | 2026-12-27 | 0008 |
+| P13 | Chạy thử một bản iOS rút gọn ngay khi có macOS/Xcode hoặc dịch vụ build macOS, trước khi sản xuất nội dung | Phát hiện lỗi riêng của iOS sớm, khi còn dễ sửa | Có môi trường build macOS | 2026-12-27 | 0008 |
+| P6 | Kênh phát hành dự kiến: Steam, Google Play và App Store. Là định hướng, chưa cam kết | Khớp với ba nền tảng phát hành chính thức | Trước Phase 6 | 2026-12-27 | |
 
 ### Đã được thay (chỉ để tra cứu)
 
@@ -93,6 +96,7 @@ Sổ ghi các quyết định **đã được Product Owner duyệt**, kèm lý 
 | R3 | Đọc Decision Register và Decision Matrix trước khi làm việc, ghi trong `CLAUDE.md` | Tránh quên lý do của các quyết định cũ sau nhiều tháng | Không dự kiến | 2026-12-27 | |
 | M0 | Đóng M0.1 theo Final Review | Các điều kiện kết thúc M0.1 đã đạt | Không dự kiến | 2026-12-27 | |
 | M1 | Kế hoạch M0.2: phạm vi prototype, 12 cấu hình đo, bài đo nhiệt 20 phút, điểm dừng gửi ảnh | Kiểm chứng rủi ro đồ họa trước khi làm Foundation | Có kết quả M0.2 | 2026-12-27 | 0001, 0002 |
+| M2 | Tải và cài công cụ theo Setup Guide phiên bản 2: Godot 4.7.2 và export templates, Temurin JDK 17, Android command-line tools, platform-tools, build-tools 36.1.0, GUT 9.7.1. Kiểm tra checksum trước khi dùng. Không cài SDK Platform, NDK, CMake, Gradle hoặc công cụ khác; nếu báo thiếu thì dừng và gửi nguyên văn thông báo. Không commit keystore hoặc mật khẩu | Chỉ cài phần thật sự cần cho M0.2 | Có lỗi hoặc thiếu thành phần | 2026-12-27 | |
 | R2 | Không mở rộng gameplay trước khi chứng minh được pipeline đồ họa | Đồ họa trên Android là rủi ro kỹ thuật lớn nhất | M0.2 hoàn thành | 2026-12-26 | |
 
 Cột "Vì sao" ghi lý do Product Owner nêu, hoặc lý do trong đề xuất đã được duyệt.

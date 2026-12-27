@@ -24,7 +24,7 @@ Chọn phương án 1.
 - Chỉ tạo adapter khi có tính năng thật sự cần API riêng của một nền tảng.
 
 Giữ nguyên từ ADR-0003:
-- Màn hình ngang là hướng duy nhất trên Android trong initial scope. Hướng màn hình trên iPhone và iPad chờ Product Owner duyệt (P12).
+- Màn hình ngang là hướng duy nhất trên Android trong initial scope. Product Owner duyệt áp dụng màn hình ngang cho cả iPhone và iPad (P12, 2026-12-27).
 - Mức Android tối thiểu tạm là arm64 và Android 10 (API 29), cần kiểm chứng.
 
 ## Rationale
@@ -37,7 +37,7 @@ Sửa UI, save, input và tên file từ đầu rẻ hơn nhiều so với sửa
   - Lỗi riêng của iOS không lộ ra cho tới khi có bản build đầu tiên. Đã có báo cáo lỗi còn mở với Godot 4.7.2: [treo khi chuyển sang scene 3D](https://github.com/godotengine/godot/issues/125817), [văng khi iPadOS cấp cửa sổ mới](https://github.com/godotengine/godot/issues/125807), [văng lúc mở trên chip A10](https://github.com/godotengine/godot/issues/124881).
   - Từ iPadOS 26, Apple bỏ dần chế độ bắt buộc toàn màn hình. App build bằng iOS 27 SDK có thể bị đổi kích thước cửa sổ trên cả iPhone và iPad ([TN3192](https://developer.apple.com/documentation/technotes/tn3192-migrating-your-app-from-the-deprecated-uirequiresfullscreen-key)). Khóa màn hình ngang không bảo đảm game luôn có khung hình ngang.
   - Mỗi năm Apple có thể nâng phiên bản Xcode và SDK bắt buộc.
-- Follow-up work: Chạy một bản iOS rút gọn ngay khi có macOS và Xcode (P13), rồi cập nhật ADR-0002 với kết quả renderer trên iOS.
+- Follow-up work: Chạy một bản iOS rút gọn ngay khi có macOS/Xcode hoặc dịch vụ build macOS, trước khi sản xuất nội dung (P13, đã duyệt 2026-12-27), rồi cập nhật ADR-0002 với kết quả renderer trên iOS.
 
 ## Validation
 - Windows và Android: build, cài và chạy trên máy thật ở mỗi milestone.

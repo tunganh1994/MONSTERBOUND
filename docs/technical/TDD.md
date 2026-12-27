@@ -7,7 +7,7 @@
 - Language: GDScript.
 - Rendering: thử Mobile trước, so với Compatibility trên Android thật; chưa khóa (ADR-0002).
 - Platforms: Windows, Android và iOS là ba nền tảng phát hành chính thức, một codebase (ADR-0008). Build và kiểm thử iOS chờ môi trường macOS/Xcode.
-- Android chỉ dùng màn hình ngang trong initial scope. Hướng màn hình trên iPhone và iPad chờ duyệt (P12).
+- Android và iOS (iPhone, iPad) đều dùng màn hình ngang (P2, P12).
 - Data: Godot Resources chỉ cho nội dung đóng gói cùng game; JSON là định dạng save chính (ADR-0005) và dùng cho import/export.
 - Version control: Git + GitHub.
 - Automated tests: GUT 9.7.1, dùng với Godot 4.7.x (ADR-0007).
@@ -228,6 +228,6 @@ Do not promise performance until tested on a defined device matrix.
 2. Renderer choice after Windows/Android prototype.
 3. GDScript-only baseline vs any C# requirement.
 4. Android minimum OS/device tier.
-5. Landscape vs portrait: đã chốt màn hình ngang cho Android (ADR-0008).
+5. Landscape vs portrait: đã chốt màn hình ngang cho Android và iOS (ADR-0008).
 6. CI feasibility.
 7. HD-2D camera/sprite pipeline proof of concept.

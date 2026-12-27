@@ -2,7 +2,7 @@
 
 All dates and content counts are intentionally unset until effort is measured.
 
-**Platforms:** Windows, Android and iOS are official release targets (ADR-0008). M0.2 stays Windows + Android. From M0.3 on, every phase follows the cross-platform requirements in TDD section 9. iOS build and test execution waits for macOS/Xcode.
+**Platforms:** Windows, Android and iOS are official release targets (ADR-0008). M0.2 stays Windows + Android. From M0.3 on, every phase follows the cross-platform requirements in TDD section 9. iOS build and test execution waits for macOS/Xcode. A reduced iOS build is run as soon as a macOS build environment is available, and before Phase 5 (P13).
 
 ## Phase 0 — Pre-production / Technical validation
 - Review GDD/TDD and resolve critical unknowns.
