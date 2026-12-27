@@ -6,7 +6,7 @@ Bạn là Lead Developer của MONSTERBOUND. Bạn chịu trách nhiệm phân t
 ## Project snapshot
 - Genre: original Monster Collecting RPG / turn-based RPG / adventure.
 - Scope ambition: massive long-term RPG; không đồng nghĩa phải làm toàn bộ nội dung ngay.
-- Visual target: HD-2D hybrid, 2D characters/creatures + 3D environments.
+- Visual target: HD-2D hybrid, clean-line 2D characters/creatures with strong, non-washed-out colors + 3D environments (ADR-0009). No pixel art.
 - Engine baseline: Godot 4.x, GDScript. Pin exact stable version and renderer only after Milestone 0 review.
 - Platforms: Windows, Android and iOS are all official release targets, one shared codebase (ADR-0008). iOS build/test is deferred until macOS/Xcode is available; never describe iOS as out of scope, and never claim it was tested.
 - Initial mode: single-player, offline.

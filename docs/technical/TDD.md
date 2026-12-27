@@ -129,7 +129,8 @@ Use deterministic/random-seed injection where practical so battle logic can be t
 ## 7. World
 - 3D world root.
 - CharacterBody3D for collision/movement if appropriate.
-- 2D sprite presentation for player and NPCs.
+- 2D clean-line sprite presentation for player, NPCs and creatures (ADR-0009).
+- Sprite resolution, texture filtering, edge anti-aliasing and lit/unlit shading are chosen from prototype results. Character colors must not wash out under scene light, fog or tonemapping.
 - Camera and sprite sorting need an early technical prototype.
 - Use area/scene streaming only when profiling justifies it.
 - Keep map/interaction IDs stable.

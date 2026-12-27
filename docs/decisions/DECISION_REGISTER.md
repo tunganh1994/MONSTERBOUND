@@ -24,11 +24,17 @@ Sổ ghi các quyết định **đã được Product Owner duyệt**, kèm lý 
 
 | ID | Quyết định | Vì sao | Xem lại khi | Ngày duyệt | ADR |
 |---|---|---|---|---|---|
-| G1 | Phong cách theo hướng Octopath Traveler: pixel art, môi trường 3D, ánh sáng và DOF nổi bật | Định hướng hình ảnh của Product Owner. Chỉ tham khảo phong cách, không dùng lại tài sản | Prototype cho thấy không khả thi | 2026-12-26 | 0002 |
+| G1 | Người, NPC và sinh vật vẽ 2D nét rõ, màu đậm, không nhợt nhạt, đặt trong môi trường 3D có ánh sáng và DOF nổi bật | Product Owner chọn đường nét và màu sắc rõ. Người và sinh vật cùng một phong cách nên đồng bộ. Chỉ tham khảo phong cách, không dùng lại tài sản của bên khác | Prototype cho thấy không khả thi | 2026-12-27 | 0009 |
 | G2 | Thử Mobile trước, bắt buộc so với Compatibility trên Android thật | Mobile có sẵn DOF, nhưng hiệu ứng đồ họa không đủ để quyết định; phải xét cả hiệu năng và nhiệt độ | Có kết quả M0.2 | 2026-12-26 | 0002 |
 | G4 | Dùng bài đo và ngưỡng ở mục 4 của báo cáo M0.1 | So sánh công bằng, quyết định bằng số đo | Có thêm thiết bị thử | 2026-12-27 | 0002 |
 | G8 | M0.2 đo thêm Average FPS, 1% Low, P95, RAM, nhiệt độ và pin nếu đo được; ba mức DOF (OFF, LOW, HIGH); hai cấu hình ánh sáng (Day, Night) | FPS trung bình che mất hiện tượng giật và nóng máy. DOF và đèn là phần tốn nhất của phong cách này | Có kết quả M0.2 | 2026-12-27 | 0002 |
 | G6 | Dùng placeholder có license phù hợp | Chưa có artist | Có artist | 2026-12-26 | |
+
+### Đã được thay (chỉ để tra cứu)
+
+| ID | Quyết định cũ | Vì sao lúc đó | Được thay bởi | Ngày duyệt | ADR |
+|---|---|---|---|---|---|
+| G1 cũ | Phong cách theo hướng Octopath Traveler: pixel art, môi trường 3D, ánh sáng và DOF nổi bật | Định hướng hình ảnh ban đầu của Product Owner | G1. Chỉ phần pixel art thay đổi | 2026-12-26 | 0002 |
 
 ## Nền tảng
 

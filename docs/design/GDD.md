@@ -114,13 +114,14 @@ AI phải gọi cùng API luật chiến đấu với người chơi.
 - Không dùng index mảng làm ID nhiệm vụ hoặc hội thoại.
 
 ## 10. Visual and audio direction
-HD-2D hybrid, tham khảo phong cách Octopath Traveler: pixel art, môi trường 3D, ánh sáng và depth of field nổi bật. Chỉ tham khảo phong cách, không dùng lại tài sản. "HD-2D" là cách gọi nội bộ, không dùng khi quảng bá.
-- Nhân vật và sinh vật: sprite 2D.
+Nhân vật và sinh vật vẽ 2D nét rõ, màu đậm, đặt trong môi trường 3D có ánh sáng và depth of field nổi bật (ADR-0009). Chỉ tham khảo phong cách của game khác, không dùng lại tài sản. "HD-2D" là cách gọi nội bộ, không dùng khi quảng bá.
+- Người, NPC và sinh vật: sprite 2D cùng một phong cách, viền rõ, bóng đổ thành mảng.
+- Màu nhân vật không bị nhợt nhạt dưới ánh sáng và sương của cảnh.
 - Môi trường: 3D.
 - Lighting, shadow, particles, weather và depth effects có kiểm soát.
 - Battle presentation có thể dùng bố cục riêng.
 - Prototype dùng placeholder có license phù hợp; chưa sản xuất art chính thức.
-- Cần prototype pixel-art readability, camera, sprite sorting, shadows, post-processing và hiệu năng Android trước khi cam kết pipeline. Hiệu năng iOS được kiểm chứng riêng khi có bản build.
+- Cần prototype độ rõ của nét và màu, camera, sprite sorting, shadows, post-processing và hiệu năng Android trước khi cam kết pipeline. Hiệu năng iOS được kiểm chứng riêng khi có bản build.
 
 Âm nhạc, hiệu ứng âm thanh và hình ảnh phải nguyên bản hoặc có license phù hợp.
 
@@ -152,7 +153,7 @@ Dời ra sau Vertical Slice: Inventory, XP và Leveling, Evolution, Shop, Econom
 
 ## 14. Open design questions
 - Tên thương mại của game (nghiên cứu trước khi công bố), thế giới và sinh vật.
-- Camera perspective và cách xử lý pixel-perfect trong môi trường 3D.
+- Camera perspective và độ phân giải chuẩn của sprite nét rõ trong môi trường 3D.
 - Combat rules, type chart và capture formula.
 - Target Android và iOS device tier.
 - Controller support.

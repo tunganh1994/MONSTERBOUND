@@ -16,20 +16,21 @@
 - [x] Hoàn thiện ADR-0004, 0005, 0006; đồng bộ Decision Matrix, GDD và TDD.
 - [x] Bổ sung chỉ số đo cho M0.2 và viết hướng dẫn cài đặt.
 - [x] **M0.1 đã đóng.** Final Review và kế hoạch M0.2 được duyệt (2026-12-27).
+- [x] Đổi phong cách đồ họa: người, NPC và sinh vật vẽ 2D nét rõ, thay pixel art (ADR-0009, 2026-12-27).
 
 ## In progress
 - [ ] Đưa tài liệu lên GitHub repository `tunganh1994/MONSTERBOUND` (Private).
 - [ ] Review and approve GDD/TDD.
 - [ ] M0 technical validation.
-- [ ] M0.2 bước 1, cài công cụ (đã duyệt, quyết định M2). **Đang dừng** vì lỗi ở build-tools.
-  - [x] Checksum khớp: Godot 4.7.2 và export templates (SHA-512), JDK 17 (SHA-256), command-line tools, platform-tools, build-tools 36.1.0 (SHA-1 do Google công bố).
-  - [x] Giải nén vào `D:\MONSTERBOUND_tools`: Godot 4.7.2 và templates, JDK 17.0.21.1, command-line tools 24.0, platform-tools 37.0.3. Lệnh xem phiên bản của Godot, Java và adb chạy được.
-  - [x] Tải GUT 9.7.1, đúng commit của tag `v9.7.1`. Chưa chép vào project.
-  - [ ] build-tools 36.1.0: sdkmanager báo `Package build-tools not found.` File zip đã tải và khớp checksum, chưa giải nén.
-  - [ ] Chưa làm: tạo và mở project, smoke test, kiểm tra Android export, keystore, kết nối điện thoại.
+- [ ] **M0.2** (kế hoạch 8 bước)
+  - [x] Bước 1: cài đủ công cụ theo Setup Guide, checksum khớp. Tạo project, thêm GUT 9.7.1. Smoke test headless đạt; test cố ý sai trả mã lỗi 1.
+  - [x] Kiểm tra export: bản Windows debug chạy được. APK debug arm64 (target API 36) export được khi tắt Gradle và không có SDK Platform, chữ ký hợp lệ. **Chưa cài lên điện thoại.**
+  - [x] Bước 2: cảnh thử có Day và Night, nhân vật đi lại; 4/4 test đạt. Ảnh: `m0_2/windows_day.png`, `m0_2/windows_night.png`.
+  - [ ] **Điểm dừng:** ảnh bước 2 dùng nhân vật pixel cũ. Cần đổi sang nhân vật nét rõ, rồi Product Owner xem lại.
+  - [ ] Khóa ký release và kết nối Redmi K100 Pro Max: chờ Product Owner thao tác.
+  - [ ] Bước 3 đến 8: chưa bắt đầu.
 
 ## Current blockers / unknowns
-- sdkmanager bản mới tự tải Android CLI (ngoài danh sách) vào `.android\bin` trong thư mục người dùng. Chờ Product Owner quyết định cách cài build-tools và việc xóa Android CLI.
 - Renderer và phiên bản Godot cho Foundation chờ kết quả prototype.
 - Android minimum device tier not defined; hiện chỉ có một máy cao cấp (Redmi K100 Pro Max).
 - Chưa build hoặc kiểm thử iOS: có iPhone và iPad, chưa có macOS/Xcode.
@@ -38,4 +39,4 @@
 - Project/world/creature names are provisional.
 
 ## Next action
-Product Owner chọn cách cài build-tools 36.1.0. Sau đó kiểm tra môi trường, smoke test và cấu hình Android export. Chưa bắt đầu prototype.
+Product Owner xem ảnh Day và Night. Sau đó làm bước 3 (DOF ba mức, ba cách vẽ sprite trong suốt).
