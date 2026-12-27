@@ -17,7 +17,7 @@
 | **Dimensions / Format** | `180×392` px, JPEG (RGB), `28,434` bytes |
 | **SHA-256 Checksum** | `51197e324e5046c03cdd58b1e1ec7f08f18346cabf7ed76e26546898e821808f` |
 
-Verify checksum locally before upload (optional):
+Verify checksum locally before upload (optional; use the file from Git, see the checksum note in [`../visual_references/README.md`](../visual_references/README.md)):
 - **PowerShell (Windows):**
   ```powershell
   Get-FileHash docs\design\visual_references\characters\aris_primary_style_reference.jpg -Algorithm SHA256

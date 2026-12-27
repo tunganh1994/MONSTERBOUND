@@ -13,6 +13,8 @@ This directory stores original, PO-approved visual reference assets used for art
 
 > The character reference is stored in Display P3 and shows a red-and-white ball that must not be reproduced. See [STYLE_BIBLE.md](../STYLE_BIBLE.md) section 3.2.
 
+> **Checksum:** the SHA-256 values describe the files in Git. Copies that passed through the Claude project folder, including the one it placed on the Product Owner's PC, have a Content Credentials (C2PA) block added to the character file, so size and checksum differ (about 34 KB). The picture and its colour profile are identical. For a byte-exact original, take the file from Git.
+
 ## Non-Negotiable Reference Image Rules
 
 1. **Preserve the original asset:** Do not re-encode, overwrite, replace, or search for an alternative image to substitute for `characters/aris_primary_style_reference.jpg`.
