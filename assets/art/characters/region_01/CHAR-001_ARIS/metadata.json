@@ -10,11 +10,13 @@
   ],
   "output_paths": {
     "concept": [],
-    "review": [],
+    "review": [
+      "assets/art/characters/region_01/CHAR-001_ARIS/review/CHAR-001_ARIS_front_v01.png"
+    ],
     "approved": [],
     "rejected": []
   },
-  "approval_status": "draft",
+  "approval_status": "in_review",
   "history": [
     {
       "date": "2026-12-28",
@@ -22,6 +24,15 @@
       "by": "Claude",
       "files": [],
       "note": "Record created. No images generated and no design approved."
+    },
+    {
+      "date": "2026-12-28",
+      "event": "submitted",
+      "by": "Antigravity (generate_image)",
+      "files": [
+        "assets/art/characters/region_01/CHAR-001_ARIS/review/CHAR-001_ARIS_front_v01.png"
+      ],
+      "note": "Phase 1 full-body front view (832x1248 PNG, 586x1115 figure, 898,187 B, SHA-256 0fbefc9df4220975b7c87fe237f300644d2f911fe4b2c323b845fa2bfa381bc4) generated from MASTER_CHARACTER_REFERENCE.png after PO Step 1 approval. Passed Section 7 and STYLE-12 internal checks; satchel closed per STYLE-11. Awaiting explicit PO approval before moving to approved/ or generating remaining views."
     }
   ]
 }

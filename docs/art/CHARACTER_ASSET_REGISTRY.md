@@ -8,7 +8,7 @@ One record per character. Visual rules are in [MONSTERBOUND_VISUAL_STYLE_GUIDE.m
 
 | ID | Name | Category | Region | Description | Status | Folder |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| CHAR-001 | ARIS (provisional name) | character | region_01 | Main character, a young adventurer | draft | [`assets/art/characters/region_01/CHAR-001_ARIS/`](../../assets/art/characters/region_01/CHAR-001_ARIS/metadata.json) |
+| CHAR-001 | ARIS (provisional name) | character | region_01 | Main character, a young adventurer | in_review | [`assets/art/characters/region_01/CHAR-001_ARIS/`](../../assets/art/characters/region_01/CHAR-001_ARIS/metadata.json) |
 | CHAR-002 | PROFESSOR_VANCE | character | — | Named as an example by the Product Owner; no design supplied | reserved ID, not started | — |
 
 ## CHAR-001 — ARIS
@@ -17,15 +17,15 @@ One record per character. Visual rules are in [MONSTERBOUND_VISUAL_STYLE_GUIDE.m
 | :--- | :--- | :--- | :--- |
 | 1–4 | ID, name, role, region | draft | See overview. The region comes from the Product Owner's folder example |
 | 5 | Identity reference | supplied by Product Owner | [`MASTER_CHARACTER_REFERENCE.png`](references/MASTER_CHARACTER_REFERENCE.png) |
-| 6 | Full-body front view | missing | |
+| 6 | Full-body front view | in_review | [`CHAR-001_ARIS_front_v01.png`](../../assets/art/characters/region_01/CHAR-001_ARIS/review/CHAR-001_ARIS_front_v01.png) (`832×1248` PNG; awaiting PO approval before Phase 2 views) |
 | 7 | Three-quarter view | missing | The reference is close to this angle, but posed and only 180×392 px |
 | 8 | Side view | missing | |
 | 9 | Back view | missing | |
 | 10 | Expression sheet | missing | |
 | 11 | Outfit and accessory sheet | missing | |
 | 12 | Color palette | draft | Below |
-| 13 | Asset metadata | draft | [`metadata.json`](../../assets/art/characters/region_01/CHAR-001_ARIS/metadata.json) |
-| 14 | Approval status | draft | Final look not approved (ADR-0010) |
+| 13 | Asset metadata | in_review | [`metadata.json`](../../assets/art/characters/region_01/CHAR-001_ARIS/metadata.json) |
+| 14 | Approval status | in_review | Front view v01 submitted for PO review; no asset approved yet (ADR-0010) |
 
 ### Identity traits (Aris only)
 
