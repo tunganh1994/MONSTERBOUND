@@ -20,4 +20,35 @@
 [Điểm thống nhất, điểm khác nhau, khuyến nghị]
 
 ## Quyết định của Product Owner
-[Nguyên văn, ngày, commit đã xem, ID mới trong Decision Register]
+Thay đổi trong repo được duyệt khi Product Owner merge pull request. Ghi ở đây link pull request và mọi lời duyệt ngoài repo.
+
+- Pull request:
+- Lời duyệt nguyên văn:
+- Ngày, nơi nói:
+- Commit đã xem:
+- Việc và danh sách file được phép:
+- ID mới trong Decision Register:
+
+---
+
+# Mẫu báo cáo: `<agent>_report.md`
+
+Chép phần dưới sang file riêng, tối đa 40 dòng. `needs_approval` chỉ báo rằng có việc cần duyệt; nó không phải lời duyệt.
+
+```markdown
+---
+task_id: T-XXX
+status: done            # done | missing_context | blocked
+cited_decisions: []     # ví dụ [G1, G20]
+needs_approval: false
+reviewed_commit:        # commit đã đọc; để trống nếu không đọc được repo
+---
+
+## Đề xuất
+
+## Lý do (kèm ID quyết định)
+
+## Rủi ro
+
+## Câu hỏi còn mở
+```

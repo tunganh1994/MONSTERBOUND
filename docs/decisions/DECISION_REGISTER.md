@@ -116,6 +116,10 @@ Sổ ghi các quyết định **đã được Product Owner duyệt**, kèm lý 
 | C7 | Dùng CLI và gói thuê bao hiện có. Không phát sinh chi phí API nếu Product Owner chưa đồng ý | Kiểm soát chi phí | Product Owner yêu cầu | 2026-12-28 | |
 | C8 | Chỉ viết script tự động khi quy trình thủ công chứng minh có nhu cầu. Chưa dùng SQLite hoặc orchestrator | Đơn giản, không làm chậm game | Sau task T-001 | 2026-12-28 | |
 | C9 | Repository để Public | ChatGPT cần truy cập được repository | Product Owner yêu cầu | 2026-12-28 | |
+| C10 | Thay đổi repo đi qua pull request; Product Owner merge là duyệt. AI không merge và không đẩy thẳng lên nhánh chung. Tên commit không phải bằng chứng duyệt. Chi tiết ở [WORKFLOW](../WORKFLOW.md#approval) | Duyệt bằng hành động thật, gắn với đúng danh sách file, làm được trên điện thoại | Product Owner yêu cầu | 2026-12-28 | |
+| C11 | Không dùng `ai_state` ở MVP. Lời duyệt cho việc ngoài repo ghi trong `task.md` | Tránh nguồn trạng thái thứ hai mà ChatGPT không đọc được | Quy trình thủ công thực sự bất tiện | 2026-12-28 | |
+| C12 | Bảng loại task và tài liệu bắt buộc đọc nằm trong [WORKFLOW](../WORKFLOW.md#required-reading-by-task-type), không tạo `ROUTING.md` | Một nơi để cập nhật, tiết kiệm token | Product Owner yêu cầu | 2026-12-28 | |
+| C13 | Nexus là ChatGPT trong vai trò Architect | Hai tên cho cùng một vai trò dễ gây nhầm | Product Owner yêu cầu | 2026-12-28 | |
 
 ## Tên và quy trình
 
