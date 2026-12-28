@@ -48,7 +48,8 @@ Báo cáo: [claude_report.md](claude_report.md). ChatGPT và Antigravity chưa �
 
 Khuyến nghị: dùng bản tự dựng cho prototype nếu Product Owner chấp nhận ngoại hình. Nếu chưa đạt, thử Tripo Pro một tháng. Thuê artist chỉ xem xét cho bản phát hành.
 
-**Cần Product Owner quyết định:** báo cáo được viết trước khi có C14. Theo C14, làm model 3D thuộc Antigravity, nên task này tạm dừng cho tới khi Product Owner chọn cách đi tiếp.
+**Lưu ý:** báo cáo được viết trước C14. Khuyến nghị dùng bản tự dựng không còn hiệu lực, vì làm model 3D nay thuộc Antigravity. Bước tiếp theo là Antigravity đánh giá khả năng và đề xuất pipeline trong `antigravity_report.md`, chỉ bắt đầu khi Product Owner xác nhận sau khi pull request được merge.
 
 ## Quyết định của Product Owner
 - 2026-12-28, thẻ "Duyệt Aris 3D này để đưa vào bản thử?": "Chờ so sánh cách làm khác". Bản tự dựng chưa được duyệt.
+- 2026-12-28: "Đồng ý giao Antigravity đánh giá khả năng sản xuất model 3D Aris và đề xuất pipeline. Chưa cho phép tạo model, mua công cụ hoặc phát sinh chi phí."
