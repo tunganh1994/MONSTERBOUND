@@ -1,7 +1,7 @@
 # T-004: FX-001_FOOT_DUST — Footstep Dust
 
-- Trạng thái: PROPOSED
-- Người ghi hiện tại: Nexus
+- Trạng thái: READY_FOR_REVIEW
+- Người ghi hiện tại: Antigravity
 - Số vòng review: 0/2
 
 ## 1. Asset Specification (Nexus)
@@ -91,7 +91,25 @@ Không bổ sung `figure_px` hoặc `cycle_length`: template nêu đây là trư
 
 ## 2. Bàn giao (Antigravity)
 
-Chưa bắt đầu. Chỉ điền phần này sau khi PO cho phép sản xuất và Antigravity bàn giao file.
+- **File và SHA-256:**
+  - `assets/art/effects/shared/FX-001_FOOT_DUST/review/FX-001_FOOT_DUST_footstep_dust_sheet_v01.png` (`1152×128` px, PNG RGBA 8-bit, `24,846` B, SHA-256: `17326a4984333b0ebd333af405e1f1e3a43308c6c3cfdfab76f64fa0eda6042b`)
+  - `assets/art/effects/shared/FX-001_FOOT_DUST/review/FX-001_FOOT_DUST_footstep_dust_sheet_v01.json` (manifest)
+  - `assets/art/effects/shared/FX-001_FOOT_DUST/metadata.json` (`approval_status: "in_review"`)
+  - Đã cập nhật `docs/art/ENVIRONMENT_ASSET_REGISTRY.md` (đăng ký `FX-001`).
+- **Commit / nhánh:** nhánh `antigravity/t-004-fx-001-foot-dust-v01` (tạo từ `nexus/fx-001-foot-dust-spec` tại `0f7d169`), nộp qua Pull Request vào `claude/project-thread-g454ap`.
+- **Công cụ và nguồn hình:** Vẽ nguyên bản hoàn toàn bằng Python 3.12 + Pillow 13.0.0 (supersampling 4× rồi hạ về 1× với cạnh cứng hard-edge alpha), màu bám bảng màu Style Guide (`#1A0E10` outline, `#F4E9D3` cream base, `#D4C3A8` warm cel shadow). Không dùng ảnh bên thứ ba, không AI watermark.
+- **Tự kiểm tra K1 đến K10 *(chưa phải nghiệm thu — chờ Claude review)*:**
+  - **K1:** Đạt — PNG RGBA 8-bit, sRGB, nền trong suốt thật, straight alpha nhị phân `{0, 255}`, RGB của pixel `alpha=0` bằng `(0,0,0)`. Không nền caro, không chữ, không watermark.
+  - **K2:** Đạt — `1152×128` px = `6 × 192` rộng × `1 × 128` cao; cạnh ô chia hết cho 4; ≤ 4096 px.
+  - **K3:** Đạt — Khoảng cách tối thiểu tới mép ô trong cả 6 frame: Frame 0 `(62/62/88/14)`, Frame 1 `(40/40/59/14)`, Frame 2 `(24/24/42/15)`, Frame 3 `(20/20/45/23)`, Frame 4 `(19/19/45/34)`, Frame 5 `(21/21/69/44)` px (tất cả ≥ 4 px, không lấn ô).
+  - **K4:** Đạt — Mọi frame căn đối xứng tuyệt đối theo `origin_x = 96` (`center_x = 95.5`), đường chân `baseline_px = 112` (Frame 0–1 có nét viền dưới `y = 113`, lệch 1 px đúng ngưỡng).
+  - **K5:** Đạt — Đủ 6 frame đúng diễn tiến một lần (`emerge → inflate → peak → separate → shrink → nearly dissipated`), `loop = false`.
+  - **K6:** Đạt — Không vẽ bóng trên đất, không ánh sáng theo giờ trong ngày, không glow/painterly.
+  - **K7:** Không áp dụng (hiệu ứng đối xứng dùng chung 4 hướng).
+  - **K8:** Đạt — Đã kiểm tra trực quan trên nền tối (`#20242E`), nền sáng (`#F5F7FA`) và nền cỏ xanh (`#71B838`): không quầng sáng, không viền trắng.
+  - **K9:** Đạt — Đúng quy ước tên, có manifest cùng tên, đã cập nhật `metadata.json` và `ENVIRONMENT_ASSET_REGISTRY.md`.
+  - **K10:** Đạt — Nguồn vẽ nguyên bản 100%, dùng thương mại an toàn, không chứa thông tin cá nhân.
+- **Từ vòng 2, danh sách ô đã đổi:** Không áp dụng (vòng bàn giao đầu tiên, `v01`).
 
 ## 3. Asset Review Report (Claude)
 

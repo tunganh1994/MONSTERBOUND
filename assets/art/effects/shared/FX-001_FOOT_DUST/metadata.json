@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "id": "FX-001",
+  "name": "FOOT_DUST",
+  "category": "effect",
+  "region": "shared",
+  "description": "Shared one-shot cel-shaded footstep dust puff effect (2-3 rounded cream puffs, warm near-black outline, flat matte colors, hard edge) triggered when a character's foot touches the ground while walking. Stays at world spawn point; not direction-specific.",
+  "reference_paths": [
+    "docs/handoffs/T-004_footstep_dust/task.md",
+    "docs/art/MONSTERBOUND_VISUAL_STYLE_GUIDE.md"
+  ],
+  "output_paths": {
+    "concept": [],
+    "review": [
+      "assets/art/effects/shared/FX-001_FOOT_DUST/review/FX-001_FOOT_DUST_footstep_dust_sheet_v01.png",
+      "assets/art/effects/shared/FX-001_FOOT_DUST/review/FX-001_FOOT_DUST_footstep_dust_sheet_v01.json"
+    ],
+    "approved": [],
+    "rejected": []
+  },
+  "color_palette": {
+    "outline": "#1A0E10",
+    "base_cream": "#F4E9D3",
+    "shadow_warm_tan": "#D4C3A8"
+  },
+  "approval_status": "in_review",
+  "history": [
+    {
+      "date": "2026-12-28",
+      "event": "created",
+      "by": "Antigravity (Python 3.12 + Pillow 13.0.0, 4x supersampled cel-shaded 2D raster)",
+      "files": [
+        "assets/art/effects/shared/FX-001_FOOT_DUST/review/FX-001_FOOT_DUST_footstep_dust_sheet_v01.png",
+        "assets/art/effects/shared/FX-001_FOOT_DUST/review/FX-001_FOOT_DUST_footstep_dust_sheet_v01.json"
+      ],
+      "note": "Created FX-001_FOOT_DUST v01 per PO-authorized T-004 spec (6 frames, 192x128 px cells, 1152x128 px RGBA 8-bit straight alpha, 15 FPS, loop=false, origin 96x112). Submitted to review/ for Claude Code review; not approved yet."
+    }
+  ]
+}
