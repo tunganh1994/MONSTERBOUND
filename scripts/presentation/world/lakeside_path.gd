@@ -14,6 +14,8 @@ const TALL_GRASS: Array[Rect2] = [
 	Rect2(11.5, -0.4, 5.5, 3.6), Rect2(16.0, 4.6, 5.0, 2.8), Rect2(22.5, -1.6, 6.5, 4.4),
 ]
 
+var grass: TallGrass
+
 
 func _ready() -> void:
 	_random.seed = 20261228
@@ -147,24 +149,11 @@ func _build_props() -> void:
 	_flowers(30.2, 2.6, 4, 0.6, WHITE)
 
 
-## Rows of blades, thick enough to hide the boots of whoever walks through.
 func _build_tall_grass() -> void:
+	grass = TallGrass.new()
 	for patch in TALL_GRASS:
-		var spots: Array[Transform3D] = []
-		var z := patch.position.y
-		while z <= patch.end.y:
-			var x := patch.position.x
-			while x <= patch.end.x:
-				var spot := _tuft_place(
-					x + _random.randf_range(-0.12, 0.12), z + _random.randf_range(-0.1, 0.1), _random.randf_range(2.8, 4.2)
-				)
-				# Rounded corners look less like a carpet.
-				var half := patch.size * 0.5
-				if ((Vector2(spot.origin.x, spot.origin.z) - patch.get_center()) / half).length() < 1.24:
-					spots.append(spot)
-				x += 0.3
-			z += 0.36
-		_scatter("TallGrass", _tuft_mesh(), "tall_grass", spots)
+		grass.add_patch(patch, _random)
+	add_child(grass)
 
 
 # --- background --------------------------------------------------------------

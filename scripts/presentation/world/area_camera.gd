@@ -7,7 +7,7 @@ const PITCH_DEGREES := 28.0
 const FOV_DEGREES := 20.0
 ## Height of the visible area at the target, in metres.
 const VIEW_HEIGHT := 11.33
-const FOLLOW_SPEED := 5.0
+const FOLLOW_SPEED := 7.0
 
 ## Left and right end of the camera's own path.
 var limits := Vector2(0.0, 24.0)

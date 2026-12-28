@@ -3,6 +3,8 @@ extends Node
 ## Root of the demo. Switches between title, world and battle and opens the menus on top.
 
 const WORLD := preload("res://scenes/demo/world_view.tscn")
+## Pause between the rustle in the grass and the wipe.
+const STARTLE_TIME := 0.3
 const BATTLE := preload("res://scenes/demo/battle_view.tscn")
 
 ## Tests replace this so that they never touch a real save.
@@ -15,6 +17,7 @@ var battle_view: BattleView
 
 var _hud: DemoHud
 var _title: TitleScreen
+var _wipe := ScreenWipe.new()
 
 
 func _ready() -> void:
@@ -29,6 +32,7 @@ func _ready() -> void:
 	_title.setup(session, loader.errors.is_empty())
 	_title.start_requested.connect(_enter_world)
 	add_child(_title)
+	add_child(_wipe)
 
 
 func _notification(what: int) -> void:
@@ -81,12 +85,16 @@ func _talk() -> void:
 
 func _start_battle(battle: Battle) -> void:
 	_hud.hide()
+	world.startle()
+	await get_tree().create_timer(STARTLE_TIME).timeout
+	await _wipe.close()
 	battle_view = BATTLE.instantiate()
 	battle_view.setup(session, battle)
 	battle_view.closed.connect(_end_battle.bind(battle))
 	# The world keeps its state while it is out of the tree. Leaving waits for the physics step.
 	remove_child.call_deferred(world)
 	add_child.call_deferred(battle_view)
+	_wipe.open.call_deferred()
 
 
 func _end_battle(battle: Battle) -> void:
@@ -97,6 +105,7 @@ func _end_battle(battle: Battle) -> void:
 	world.place_player()
 	_hud.show()
 	_hud.refresh()
+	_wipe.open()
 
 
 func _exit_tree() -> void:

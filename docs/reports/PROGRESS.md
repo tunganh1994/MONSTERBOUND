@@ -48,7 +48,7 @@
   - [ ] Bước 7 và 8: chưa bắt đầu.
 
 - Thử nghiệm ARIS-2D-001 (2026-12-28): Aris 2D trong cảnh 3D, bản 2 dáng mũm mĩm và camera như ảnh mẫu, chạy riêng tại `prototypes/aris_2d_001/`. Khung hình là hình tạm; chưa chạy trên Windows hoặc điện thoại. [Báo cáo](../handoffs/ARIS-2D-001/report.md). Product Owner đồng ý dáng này cho demo (G24).
-- [ ] DEMO-001 (2026-12-28): demo trọn vòng chơi, nội dung nhỏ, hình tạm; 45/45 test đạt trên Linux, chưa chạy trên Windows hoặc điện thoại. [Báo cáo](../handoffs/DEMO-001/report.md). Chờ Product Owner chơi thử.
+- [ ] DEMO-001 (2026-12-28): demo trọn vòng chơi, nội dung nhỏ, hình tạm; bản 2 sửa di chuyển và cỏ cao theo góp ý; 48/48 test đạt trên Linux, chưa chạy trên Windows hoặc điện thoại. [Báo cáo](../handoffs/DEMO-001/report.md). Chờ Product Owner chơi thử.
 
 ## Current blockers / unknowns
 - Renderer và phiên bản Godot cho Foundation chờ kết quả prototype.

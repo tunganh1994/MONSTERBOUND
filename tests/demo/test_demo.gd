@@ -194,3 +194,37 @@ func test_a_new_game_asks_before_it_replaces_a_save() -> void:
 	await wait_physics_frames(2)
 	assert_not_null(_demo.world)
 	assert_gt(DirAccess.get_files_at(FOLDER).size(), 1, "the old save is kept")
+
+
+func test_aris_steps_aside_so_that_the_speaker_stays_visible() -> void:
+	_press("UI_NEW_GAME")
+	await wait_physics_frames(2)
+	await _walk_to(1.9, 3.1)
+	await _talk()
+	await wait_seconds(0.6)
+	assert_gt(absf(_demo.world.player.position.x - WorldView.PROFESSOR_PLACE.x), WorldView.SIDE_STEP - 0.05)
+	assert_eq(_demo.world.neighbour, "npc.professor", "still close enough to talk")
+
+
+func test_nothing_moves_between_the_encounter_and_the_battle() -> void:
+	_press("UI_NEW_GAME")
+	await wait_physics_frames(2)
+	_demo.session.talk_to("npc.professor")
+	_demo.world.battle_started.emit(_demo.session.start_battle("creature.wave_heron"))
+	var place := _demo.world.player.position
+	Input.action_press("move_right")
+	while _demo.battle_view == null:
+		assert_eq(_demo.world.player.position, place)
+		await wait_physics_frames(1)
+	_release()
+	while _demo.battle_view != null:
+		_press("BATTLE_FLEE")
+		await wait_process_frames(1)
+	await wait_physics_frames(2)
+	await _walk_to(place.x + 2.0, place.z)
+
+
+func test_pressed_grass_springs_back_and_comes_to_rest() -> void:
+	assert_gt(TallGrass.spring(0.0), 0.4)
+	assert_lt(TallGrass.spring(0.3), 0.0, "it swings past the middle")
+	assert_almost_eq(TallGrass.spring(2.0), 0.0, 0.01)

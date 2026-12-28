@@ -35,7 +35,6 @@ func _make_materials() -> void:
 	_toon("lamp", "#6b4638", "#4a2f2b", "#2c1c20", {facet_strength = 0.0})
 	_toon("corner_leaf", "#1f9a6a", "#0c6f5e", "#074a4e", {facet_strength = 0.0, lit_edge = 0.55})
 	_toon("herb", "#4fbf2a", "#2f9a2c", "#146a30", {facet_strength = 0.0, lit_edge = 0.5})
-	_toon("tall_grass", "#35a336", "#1f8236", "#125c34", {facet_strength = 0.0, lit_edge = 0.4})
 	_toon("tuft", "#7ed321", "#5fbe1c", "#2a8a2a", {facet_strength = 0.0, lit_edge = 0.4})
 	for ink_name: String in ["ink", "ink_thin"]:
 		var ink := ShaderMaterial.new()

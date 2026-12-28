@@ -9,6 +9,7 @@ signal neighbour_changed(npc_id: String)
 const PROFESSOR := "npc.professor"
 const PROFESSOR_PLACE := Vector3(1.9, 0.0, 1.5)
 const TALK_DISTANCE := 2.3
+const SIDE_STEP := 1.35
 
 var neighbour := ""
 
@@ -16,6 +17,7 @@ var _session: GameSession
 
 @onready var player: Player = $Player
 @onready var _camera: AreaCamera = $Camera3D
+@onready var _area: LakesidePath = $Area
 
 
 func setup(session: GameSession) -> void:
@@ -30,11 +32,14 @@ func _ready() -> void:
 
 ## Puts the player where the session says, for example after loading or losing.
 func place_player() -> void:
+	player.set_physics_process(true)
 	var place := _session.state.player_position
 	var area := LakesidePath.WALK_AREA
 	place = place.clamp(area.position, area.end)
 	player.position = Vector3(place.x, 0.0, place.y)
 	_camera.jump_to(place.x)
+	_area.grass.press(Vector2.INF)
+	_touch_grass(place, 0.0)
 	_update_neighbour()
 
 
@@ -46,7 +51,12 @@ func _add_professor() -> void:
 	var professor := StaticBody3D.new()
 	professor.name = "Professor"
 	professor.position = PROFESSOR_PLACE
-	professor.add_child(Standee.create(PROFESSOR, AreaCamera.PITCH_DEGREES))
+	var figure := Standee.create(PROFESSOR, AreaCamera.PITCH_DEGREES)
+	professor.add_child(figure)
+	# Slow breathing, so that the still drawing does not look like a signboard.
+	var breath := figure.create_tween().set_loops().set_trans(Tween.TRANS_SINE)
+	breath.tween_property(figure, "scale:y", figure.scale.y * 1.018, 1.1)
+	breath.tween_property(figure, "scale:y", figure.scale.y, 1.1)
 	professor.add_child(Standee.shadow(1.5))
 	var shape := CollisionShape3D.new()
 	var cylinder := CylinderShape3D.new()
@@ -61,11 +71,26 @@ func _on_player_walked(distance: float) -> void:
 	var place := Vector2(player.position.x, player.position.z)
 	_session.state.player_position = place
 	_update_neighbour()
+	_touch_grass(place, distance)
 	if LakesidePath.in_tall_grass(place):
 		var battle := _session.walk_in_grass(distance, LakesidePath.ENCOUNTER_ID)
 		if battle != null:
 			player.release()
 			battle_started.emit(battle)
+
+
+func _touch_grass(place: Vector2, distance: float) -> void:
+	player.in_grass = LakesidePath.in_tall_grass(place)
+	_area.grass.press(place if player.in_grass else Vector2.INF, distance)
+
+
+## The moment before a battle: Aris stops and something rustles beside him.
+func startle() -> void:
+	player.release()
+	player.set_physics_process(false)
+	var place := Vector2(player.position.x, player.position.z)
+	if LakesidePath.in_tall_grass(place):
+		_area.grass.burst(place + Vector2(0.9, 0.1))
 
 
 func _update_neighbour() -> void:
@@ -75,8 +100,28 @@ func _update_neighbour() -> void:
 		neighbour_changed.emit(near)
 
 
-## Turns Aris towards the person he talks to.
+## Turns Aris towards the person he talks to. If he stands right in front, he first takes a
+## step to the side, because he would cover the speaker.
 func face_neighbour() -> void:
 	player.release()
+	var beside := player.position.x - PROFESSOR_PLACE.x
+	if player.position.z > PROFESSOR_PLACE.z and absf(beside) < SIDE_STEP:
+		var goal := PROFESSOR_PLACE.x + (SIDE_STEP if beside > 0.0 else -SIDE_STEP)
+		# Made by the parent, because the world itself stands still during a dialogue.
+		var step := get_parent().create_tween()
+		step.tween_method(_step_to, player.position.x, goal, absf(goal - player.position.x) / Player.SPEED)
+		step.tween_callback(_look_at_neighbour)
+	else:
+		_look_at_neighbour()
+
+
+func _step_to(x: float) -> void:
+	var distance := x - player.position.x
+	player.position.x = x
+	_session.state.player_position.x = x
+	player.animation.advance(Vector2(distance, 0.0), absf(distance), get_process_delta_time())
+
+
+func _look_at_neighbour() -> void:
 	var offset := PROFESSOR_PLACE - player.position
 	player.animation.face(SpriteWalker.pick_facing(Vector2(offset.x, offset.z), player.animation.facing))

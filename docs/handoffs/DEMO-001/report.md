@@ -25,7 +25,16 @@ Một khu ven hồ, một giáo sư, một nhiệm vụ, ba bãi cỏ cao, ba lo
 | Chạy trên Windows, Android, iOS | **Chưa thử** |
 | Hiệu năng | **Chưa đo** |
 
-GUT: 45/45 test đạt (Linux, Godot 4.7.2).
+GUT: 48/48 test đạt (Linux, Godot 4.7.2).
+
+## Bản 2 (2026-12-29)
+Sửa theo góp ý của Product Owner: "các hoạt ảnh, hiệu ứng đi vào bụi xấu", "di chuyển còn hơi chậm và nặng nề", "NPC xấu quá".
+
+- Tốc độ đi từ 2,35 lên 3,7 m/s, có tăng tốc ngắn và nhún nhẹ mỗi bước. Sải chân được kéo dài 1,3 lần để chân không chạy quá nhanh, nên bàn chân trượt nhẹ.
+- Cỏ cao mới: lay theo gió, rẽ ra khi Aris đi qua rồi bật lại, che chân, rơi lá.
+- Vào trận: cỏ rung mạnh, rồi màn hình chuyển bằng các vạt chéo.
+- Khi nói chuyện, Aris bước sang bên để không che giáo sư. Giáo sư thở nhẹ.
+- **Hình giáo sư chưa đổi.** Hình mới thuộc phần việc của Nexus và Antigravity (C17).
 
 ## Hình tạm, chưa phải asset chính thức
 - Aris: 40 khung hình tạm của ARIS-2D-001. Chưa có hướng trái thật.

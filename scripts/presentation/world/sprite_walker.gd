@@ -2,6 +2,8 @@ class_name SpriteWalker
 extends Node
 ## Picks the sprite frame. Holds no movement rules.
 ## Walk frames follow the distance covered, not a clock, so the steps always match the speed.
+## The strides are drawn for a slow walk. STRIDE stretches them so that the legs do not race at
+## full speed; the price is that the feet slide a little.
 
 ## Height of Aris in metres, about 2.5 heads.
 const FIGURE_HEIGHT := 2.55
@@ -10,6 +12,9 @@ enum Facing { DOWN, UP, LEFT, RIGHT }
 
 const SHEET_INFO := "res://assets/placeholder/characters/aris_placeholder_sheet.json"
 const IDLE_FPS := 5.0
+const STRIDE := 1.3
+## Small hop on every step, in metres.
+const HOP := 0.09
 ## Below this distance per second he is pushing against something: stand still.
 const MIN_SPEED := 0.25
 ## A diagonal keeps the current facing until the other axis is clearly stronger.
@@ -25,6 +30,9 @@ var _idle_time := 0.0
 var _walked := 0.0
 var _idle_frames := 4
 var _walk_frames := 6
+## Metres the figure stands lower, so that tall grass covers the boots.
+var sunk := 0.0
+var _ground_y := 0.0
 var _cycle_side := 1.0
 var _cycle_vertical := 1.0
 
@@ -34,8 +42,8 @@ func _ready() -> void:
 	_idle_frames = int(info["idle_columns"])
 	_walk_frames = int(info["walk_columns"])
 	# The sheet gives the lengths in figure heights.
-	_cycle_side = float(info["cycle_length_side"]) * FIGURE_HEIGHT
-	_cycle_vertical = float(info["cycle_length_vertical"]) * FIGURE_HEIGHT
+	_cycle_side = float(info["cycle_length_side"]) * FIGURE_HEIGHT * STRIDE
+	_cycle_vertical = float(info["cycle_length_vertical"]) * FIGURE_HEIGHT * STRIDE
 	var rows: Array = info["rows"]
 	assert(rows == ["down", "up", "left", "right"], "Sheet rows must follow Facing")
 	_place_sprite(info)
@@ -83,6 +91,7 @@ func face(new_facing: Facing) -> void:
 
 func _show() -> void:
 	sprite.frame_coords = Vector2i(frame_index + (_idle_frames if walking else 0), facing)
+	sprite.position.y = _ground_y - sunk + (absf(sin(_walked * TAU)) * HOP if walking else 0.0)
 
 
 ## The card stands upright so that trees and rocks hide it correctly. It is stretched by
@@ -97,4 +106,5 @@ func _place_sprite(info: Dictionary) -> void:
 	# its lowest pixel touches the ground. On screen the feet stay where the body stands.
 	var below: float = (float(cell[1]) - float(info["baseline_px"])) * pixel
 	var forward := below / sin(deg_to_rad(AreaCamera.PITCH_DEGREES))
-	sprite.position = Vector3(0.0, float(cell[1]) * 0.5 * pixel * stretch, forward)
+	_ground_y = float(cell[1]) * 0.5 * pixel * stretch
+	sprite.position = Vector3(0.0, _ground_y, forward)
