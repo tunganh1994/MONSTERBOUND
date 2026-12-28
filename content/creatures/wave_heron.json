@@ -1,0 +1,5 @@
+{
+  "schema_version": 1, "id": "creature.wave_heron", "name_key": "CREATURE_WAVE_HERON", "types": ["aqua"],
+  "base_stats": {"hp": 46, "attack": 30, "defense": 42, "speed": 58},
+  "moves": ["move.wing_gust", "move.wave_beak"], "capture_rate": 60
+}

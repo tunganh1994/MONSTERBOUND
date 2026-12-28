@@ -1,0 +1,76 @@
+key,vi,en
+CREATURE_EMBER_LYNX,Linh Miêu Lửa,Ember Lynx
+CREATURE_WAVE_HERON,Diệc Sóng,Wave Heron
+CREATURE_AZURE_PANGOLIN,Tê Tê Giáp Xanh,Azure Pangolin
+TYPE_NEUTRAL,Thường,Neutral
+TYPE_FLAME,Lửa,Flame
+TYPE_AQUA,Nước,Aqua
+TYPE_STONE,Đá,Stone
+TYPE_WIND,Gió,Wind
+MOVE_TACKLE,Húc,Tackle
+MOVE_EMBER_POUNCE,Vồ Lửa,Ember Pounce
+MOVE_WILD_BLAZE,Bùng Cháy,Wild Blaze
+MOVE_WAVE_BEAK,Mỏ Sóng,Wave Beak
+MOVE_WING_GUST,Quạt Gió,Wing Gust
+MOVE_ROCK_ROLL,Lăn Đá,Rock Roll
+QUEST_FIRST_BOND,Mối liên kết đầu tiên,The First Bond
+QUEST_FIRST_BOND_NOT_STARTED,Nói chuyện với giáo sư gần cột đèn.,Talk to the professor near the lamp.
+QUEST_FIRST_BOND_ACTIVE,Đi vào bụi cỏ cao và liên kết với một sinh vật hoang dã.,Walk into the tall grass and bond with a wild creature.
+QUEST_FIRST_BOND_READY,Quay lại báo tin cho giáo sư.,Return to the professor.
+QUEST_FIRST_BOND_COMPLETED,Hoàn thành! Bạn có thể tiếp tục khám phá.,Completed! You can keep exploring.
+NPC_PROFESSOR,Giáo sư,Professor
+PROF_HELLO_1,"Aris! Đúng lúc quá, ta đang cần người giúp.","Aris! Just in time, I need a hand."
+PROF_HELLO_2,"Các sinh vật quanh hồ rất tò mò, nhưng chúng chỉ tin người biết đồng hành cùng chúng.","The creatures around the lake are curious, but they only trust those who walk beside them."
+PROF_HELLO_3,Linh Miêu Lửa này đã quấn quýt cháu từ sáng tới giờ. Từ nay nó là bạn của cháu.,This Ember Lynx has been following you all morning. From now on it is your companion.
+PROF_HELLO_4,"Hãy vào bụi cỏ cao phía bên phải và liên kết với một sinh vật nữa. Khi nó mệt, tinh thể liên kết sẽ dễ thành công hơn.","Go into the tall grass to the right and bond with one more creature. The bond crystal works better when it is tired."
+PROF_ACTIVE_1,Bụi cỏ cao ở phía bên phải con đường. Cứ bình tĩnh nhé.,The tall grass is to the right along the path. Take your time.
+PROF_HEAL,Ta đã chăm sóc cả đội của cháu. Đứa nào cũng khoẻ lại rồi!,I have looked after your team. Everyone is feeling well again!
+PROF_READY_1,"Ồ, cháu có bạn mới rồi kìa!","Oh, you have made a new friend!"
+PROF_READY_2,Cháu thấy không? Liên kết không phải là bắt giữ mà là được tin tưởng.,"You see? A bond is not about catching, it is about being trusted."
+PROF_READY_3,Đây mới chỉ là khởi đầu. Hãy đi khám phá quanh hồ thêm nữa nhé!,This is only the beginning. Go and explore more around the lake!
+PROF_DONE_1,Chào cháu! Chuyến đi thế nào rồi?,Hello again! How is the journey going?
+UI_CONTINUE,Chơi tiếp,Continue
+UI_NEW_GAME,Chơi mới,New game
+UI_SUBTITLE,Bản demo nội bộ,Internal demo
+UI_CONFIRM_NEW,Bắt đầu lại từ đầu? Bản lưu hiện tại được đổi tên và cất đi.,Start over? The current save is renamed and kept.
+UI_YES,Bắt đầu lại,Start over
+UI_NO,Quay lại,Go back
+UI_SAVE_RECOVERED,Bản lưu mới nhất bị hỏng. Đã mở bản sao lưu trước đó.,The latest save was damaged. The previous backup was opened.
+UI_SAVE_BROKEN,Không đọc được bản lưu. File vẫn được giữ lại trên máy.,The save cannot be read. The files are kept on this device.
+UI_SAVE_TOO_NEW,Bản lưu này thuộc phiên bản game mới hơn.,This save belongs to a newer version of the game.
+UI_CONTENT_BROKEN,Dữ liệu game bị lỗi nên không thể bắt đầu.,The game data is damaged and the game cannot start.
+UI_TALK,Nói chuyện,Talk
+UI_PARTY,Đội hình,Team
+UI_SAVE,Lưu,Save
+UI_SAVED,Đã lưu game.,Game saved.
+UI_SAVE_FAILED,Không lưu được game!,The game could not be saved!
+UI_CLOSE,Đóng,Close
+UI_LEAD,Lên đầu,Make first
+UI_FIRST,Ra trận đầu tiên,Goes first
+UI_EMPTY_PARTY,Bạn chưa có người bạn nào.,You have no companions yet.
+UI_NEXT,Tiếp,Next
+UI_CONTROLS,"Đi: mũi tên, WASD, hoặc giữ chuột hay ngón tay. Nói chuyện: E","Walk: arrows, WASD, or hold the mouse or a finger. Talk: E"
+BATTLE_APPEARS,{wild} hoang dã xuất hiện!,A wild {wild} appears!
+BATTLE_CHOOSE,{own} sẽ làm gì?,What will {own} do?
+BATTLE_REPLACE,Chọn bạn đồng hành ra thay.,Choose who steps in.
+BATTLE_ATTACK,Tấn công,Attack
+BATTLE_CAPTURE,Liên kết {chance}%,Bond {chance}%
+BATTLE_CAPTURE_FULL,Đội đã đủ 6,Team is full
+BATTLE_SWITCH,Đổi bạn,Switch
+BATTLE_FLEE,Rời đi,Leave
+BATTLE_BACK,Quay lại,Back
+BATTLE_WILD_NAME,{name} hoang dã,Wild {name}
+BATTLE_USES,{name} dùng {move}!,{name} uses {move}!
+BATTLE_MISSED,"{name} dùng {move}, nhưng trượt mất!","{name} uses {move}, but it misses!"
+BATTLE_CRITICAL,Đòn hiểm!,A critical hit!
+BATTLE_STRONG,Rất hiệu quả!,It is very effective!
+BATTLE_WEAK,Không hiệu quả lắm.,It is not very effective.
+BATTLE_SWITCHED,"{own}, đến lượt bạn!","{own}, your turn!"
+BATTLE_FAINTED,{name} kiệt sức rồi.,{name} is exhausted.
+BATTLE_CRYSTAL,Aris đưa tinh thể liên kết ra...,Aris holds out the bond crystal...
+BATTLE_CAUGHT,{wild} đã tin tưởng bạn và gia nhập đội!,{wild} trusts you and joins the team!
+BATTLE_BROKE_FREE,{wild} vẫn chưa tin bạn!,{wild} does not trust you yet!
+BATTLE_FLED,Bạn rời đi an toàn.,You left safely.
+BATTLE_WON,Bạn đã thắng!,You won!
+BATTLE_LOST,Cả đội đã kiệt sức. Giáo sư đưa mọi người về chăm sóc.,The whole team is exhausted. The professor takes everyone back to recover.
+BATTLE_HP,{hp} / {max},{hp} / {max}

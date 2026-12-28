@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "types": ["neutral", "flame", "aqua", "stone", "wind"],
+  "multipliers": {
+    "flame": {"flame": 0.5, "aqua": 0.5, "wind": 2.0},
+    "aqua": {"flame": 2.0, "aqua": 0.5, "stone": 2.0},
+    "stone": {"stone": 0.5, "wind": 2.0},
+    "wind": {"stone": 0.5, "aqua": 2.0}
+  }
+}

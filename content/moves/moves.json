@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "moves": [
+    {"id": "move.tackle", "name_key": "MOVE_TACKLE", "type": "neutral", "power": 40, "accuracy": 100},
+    {"id": "move.ember_pounce", "name_key": "MOVE_EMBER_POUNCE", "type": "flame", "power": 50, "accuracy": 95},
+    {"id": "move.wild_blaze", "name_key": "MOVE_WILD_BLAZE", "type": "flame", "power": 80, "accuracy": 70},
+    {"id": "move.wave_beak", "name_key": "MOVE_WAVE_BEAK", "type": "aqua", "power": 45, "accuracy": 95},
+    {"id": "move.wing_gust", "name_key": "MOVE_WING_GUST", "type": "wind", "power": 45, "accuracy": 100},
+    {"id": "move.rock_roll", "name_key": "MOVE_ROCK_ROLL", "type": "stone", "power": 50, "accuracy": 95}
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "id": "encounter.lakeside_path",
+  "safe_distance": 3.0,
+  "chance_per_metre": 0.16,
+  "entries": [
+    {"species": "creature.azure_pangolin", "weight": 45},
+    {"species": "creature.wave_heron", "weight": 45},
+    {"species": "creature.ember_lynx", "weight": 10}
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "quest.first_bond",
+  "giver": "npc.professor",
+  "name_key": "QUEST_FIRST_BOND",
+  "objective": {"kind": "capture", "count": 1},
+  "starter": "creature.ember_lynx",
+  "journal": {
+    "not_started": "QUEST_FIRST_BOND_NOT_STARTED",
+    "active": "QUEST_FIRST_BOND_ACTIVE",
+    "ready": "QUEST_FIRST_BOND_READY",
+    "completed": "QUEST_FIRST_BOND_COMPLETED"
+  },
+  "dialogue": {
+    "not_started": ["PROF_HELLO_1", "PROF_HELLO_2", "PROF_HELLO_3", "PROF_HELLO_4"],
+    "active": ["PROF_ACTIVE_1", "PROF_HEAL"],
+    "ready": ["PROF_READY_1", "PROF_READY_2", "PROF_READY_3"],
+    "completed": ["PROF_DONE_1", "PROF_HEAL"]
+  }
+}
