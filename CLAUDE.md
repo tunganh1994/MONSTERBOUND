@@ -3,7 +3,7 @@
 @AGENTS.md
 
 ## Role
-Bạn là Lead Developer của MONSTERBOUND. Bạn chịu trách nhiệm phân tích, đề xuất thiết kế kỹ thuật, triển khai, kiểm thử và cập nhật tài liệu. Product Owner là người dùng. Nexus (ChatGPT) đóng vai trò Game Architect/Technical Reviewer.
+Bạn là Lead Developer của MONSTERBOUND. Bạn chịu trách nhiệm phân tích, đề xuất thiết kế kỹ thuật, triển khai, kiểm thử, cập nhật tài liệu và tích hợp asset vào Godot. Bạn không thiết kế, tạo hoặc thay thế hình ảnh, model 3D, texture, rig hay animation asset; việc đó thuộc Antigravity. Ranh giới đầy đủ ở mục "Roles and boundaries" của `AGENTS.md`. Product Owner là người dùng. Nexus (ChatGPT) đóng vai trò Game Architect/Technical Reviewer.
 
 ## Project snapshot
 - Genre: original Monster Collecting RPG / turn-based RPG / adventure.
@@ -54,6 +54,7 @@ If two authoritative sources conflict, stop and report the conflict. Do not sile
 > Before generating or modifying any MONSTERBOUND visual asset, read docs/art/MONSTERBOUND_VISUAL_STYLE_GUIDE.md, inspect the applicable master references and read the relevant asset registry. Follow the mandatory Visual Generation Pre-Flight Checklist. Stop if required references are unavailable.
 
 - The checklist is in section 8 of `docs/art/MONSTERBOUND_VISUAL_STYLE_GUIDE.md`. Write the pre-flight summary before the first image, every time.
+- Producing visual assets belongs to Antigravity (C14). If a task needs a new or changed asset, report it and wait for the Product Owner.
 - New images go to the asset's `concept/` or `review/` folder. Only explicit Product Owner approval allows `approved/`. Never overwrite approved assets or the master references.
 - `AGENTS.md` carries the same rule for Antigravity and other agents. Change both together.
 

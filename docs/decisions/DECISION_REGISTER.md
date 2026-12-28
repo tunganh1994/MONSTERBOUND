@@ -35,6 +35,7 @@ Sổ ghi các quyết định **đã được Product Owner duyệt**, kèm lý 
 | G14 | Yêu cầu chuyển động nhân vật và 7 tình huống nghiệm thu ở mục 7.1 của TDD. Phải đề xuất kỹ thuật trước khi thay đổi lớn về AnimationTree, Skeleton hoặc điều khiển. Chỉ trong prototype M0.2, không mở rộng sang gameplay | Mẫu đi bộ đầu tiên chưa đạt. Người chơi phải thấy mình đang điều khiển một nhân vật RPG thật sự. Chỉ tham khảo nguyên tắc chuyển động của Pokémon Black 2, không sao chép sprite hoặc tài nguyên | Product Owner yêu cầu | 2026-12-27 | 0010 |
 | G19 | Duyệt chuyển động của nhân vật chính theo video 7 tình huống `7_tinh_huong_nghiem_thu.mp4` ngày 2026-12-28. Chỉ duyệt chuyển động, chưa duyệt ngoại hình. Chỉ đưa vào prototype khi ngoại hình mới đã sẵn sàng | Ngoại hình hiện tại là mẫu thô, nên thay hình trước rồi đưa vào một lần sẽ gọn hơn | Ngoại hình mới của nhân vật chính sẵn sàng | 2026-12-28 | 0010 |
 | G20 | Duyệt bộ 6 ảnh Aris (CHAR-001) trong `approved/` ngày 2026-12-28 làm ngoại hình chính thức của nhân vật chính: "bộ ảnh aris tôi duyệt ok nhé". Thay phần "ngoại hình chưa duyệt" trong G1, G19 và ADR-0010. Chưa duyệt model 3D | Có mẫu chính thức để dựng model 3D | Product Owner yêu cầu | 2026-12-28 | 0010 |
+| G21 | Hướng ưu tiên để làm model 3D Aris (T-001) là Hybrid: AI hỗ trợ tạo hình ban đầu nếu phù hợp, artist hoặc chuyên gia 3D kiểm soát topology, geometry và deformation, Claude Code tích hợp Godot, shader và kiểm thử. Giữ bộ 27 xương, idle 3,0 giây và walk 0,60 giây. **Chưa duyệt thuê artist, mua công cụ hoặc tạo model** | Product Owner chọn hướng này sau khi xem so sánh các cách làm | Sau báo cáo năng lực của Antigravity | 2026-12-28 | 0010 |
 | G16 | Tạm dừng đo hiệu năng trên điện thoại, chờ nhân vật chính 3D rồi mới đo bài 1 và bài 2 | Bài đo đang dở (2/12 cấu hình) dùng nhân vật 2D, nên số liệu không đại diện cho nhân vật 3D | Nhân vật chính 3D được duyệt và đã vào prototype | 2026-12-28 | 0010 |
 | G2 | Thử Mobile trước, bắt buộc so với Compatibility trên Android thật | Mobile có sẵn DOF, nhưng hiệu ứng đồ họa không đủ để quyết định; phải xét cả hiệu năng và nhiệt độ | Có kết quả M0.2 | 2026-12-26 | 0002 |
 | G4 | Dùng bài đo và ngưỡng ở mục 4 của báo cáo M0.1 | So sánh công bằng, quyết định bằng số đo | Có thêm thiết bị thử | 2026-12-27 | 0002 |
@@ -107,7 +108,7 @@ Sổ ghi các quyết định **đã được Product Owner duyệt**, kèm lý 
 
 | ID | Quyết định | Vì sao | Xem lại khi | Ngày duyệt | ADR |
 |---|---|---|---|---|---|
-| C1 | Claude là Primary Developer. ChatGPT là Architect, Antigravity là Visual Asset Producer và Researcher; cả hai chỉ được gọi khi cần | Tiết kiệm hạn mức, rõ trách nhiệm | Product Owner yêu cầu | 2026-12-28 | |
+| C1 | Claude là Primary Developer. ChatGPT là Architect, Antigravity là Visual Asset Producer và Researcher; cả hai chỉ được gọi khi cần. *Phần vai trò của Claude và Antigravity được thay bởi C14* | Tiết kiệm hạn mức, rõ trách nhiệm | Product Owner yêu cầu | 2026-12-28 | |
 | C2 | AI tạo ra sản phẩm không tự nghiệm thu | Tránh bỏ sót lỗi của chính mình | Product Owner yêu cầu | 2026-12-28 | |
 | C3 | Trao đổi qua `docs/handoffs/T-xxx/`, mỗi AI một file báo cáo. Quy trình ở [WORKFLOW](../WORKFLOW.md#ai-collaboration) | Không ghi đè nhau, dùng thư mục có sẵn | Sau task T-001 | 2026-12-28 | |
 | C4 | Mỗi task chỉ có một AI được ghi tại một thời điểm. Giới hạn số lượt trao đổi | Tránh xung đột Git và tốn hạn mức | Sau task T-001 | 2026-12-28 | |
@@ -120,6 +121,9 @@ Sổ ghi các quyết định **đã được Product Owner duyệt**, kèm lý 
 | C11 | Không dùng `ai_state` ở MVP. Lời duyệt cho việc ngoài repo ghi trong `task.md` | Tránh nguồn trạng thái thứ hai mà ChatGPT không đọc được | Quy trình thủ công thực sự bất tiện | 2026-12-28 | |
 | C12 | Bảng loại task và tài liệu bắt buộc đọc nằm trong [WORKFLOW](../WORKFLOW.md#required-reading-by-task-type), không tạo `ROUTING.md` | Một nơi để cập nhật, tiết kiệm token | Product Owner yêu cầu | 2026-12-28 | |
 | C13 | Nexus là ChatGPT trong vai trò Architect | Hai tên cho cùng một vai trò dễ gây nhầm | Product Owner yêu cầu | 2026-12-28 | |
+| C14 | Claude Code là Lead Developer: code, Godot và tích hợp asset, không tạo hoặc thay thế asset hình ảnh, model 3D, texture, rig hay animation. Antigravity phụ trách Art Production, gồm cả model 3D nếu công cụ hỗ trợ; nếu không đủ công cụ thì báo giới hạn và đề xuất pipeline khác. Chi tiết ở [AGENTS.md](../../AGENTS.md#roles-and-boundaries-c14-c15-c16) | Hai bên đang chồng lấn việc tạo nhân vật 3D | Product Owner yêu cầu | 2026-12-28 | |
+| C15 | Duyệt asset chỉ có hiệu lực với đúng asset được nêu. Duyệt bản 2D không phải là duyệt bản 3D, và không cho phép làm các asset liên quan. Product Owner duyệt mỹ thuật và nghiệm thu trong game | Tránh tự mở rộng phạm vi | Product Owner yêu cầu | 2026-12-28 | |
+| C16 | Claude Code phụ trách shader viền, shader cel shading, rendering pipeline, ánh sáng và tích hợp material trong Godot. Antigravity phụ trách mesh, UV, texture, material input và thông số hình ảnh thuộc asset. Nexus và Product Owner định hướng và duyệt kết quả hình ảnh. Claude không tự thay đổi visual direction hoặc tự tạo asset để bù cho lỗi model | Phân vai C14 chưa nói ai lo shader | Product Owner yêu cầu | 2026-12-28 | |
 
 ## Tên và quy trình
 

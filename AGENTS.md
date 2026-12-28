@@ -10,7 +10,29 @@ The checklist is in section 8 of [the guide](docs/art/MONSTERBOUND_VISUAL_STYLE_
 
 ## Everything else
 
-Follow [CLAUDE.md](CLAUDE.md). Its project rules apply to every agent, not only Claude. Rules shared by every agent live in this file, and `CLAUDE.md` imports it; do not repeat them elsewhere. Roles, when to call each agent, and limits are in [docs/WORKFLOW.md](docs/WORKFLOW.md).
+Follow [CLAUDE.md](CLAUDE.md). Its project rules apply to every agent, not only Claude. Rules shared by every agent live in this file, and `CLAUDE.md` imports it; do not repeat them elsewhere. When to call each agent, and limits, are in [docs/WORKFLOW.md](docs/WORKFLOW.md).
+
+## Roles and boundaries (C14, C15, C16)
+
+**Claude Code, Lead Developer**
+
+- Owns: system architecture, Godot 4.x and GDScript, gameplay systems, character controller, combat, quest, inventory, save/load, scenes, nodes, signals and resources, importing and integrating models, textures and animations into Godot, AnimationTree, state machines and gameplay animation control, shader code (including the outline and cel shading shaders), the rendering pipeline, lighting implementation, material integration, code review, testing, technical documentation.
+- Must not: design or redesign characters, creatures or environments; create images, concept art or other visual assets; create or replace 3D models, textures, rigs or animation assets; mark an asset as approved; change the visual direction; make an asset, or use a shader, to hide a fault in a model. Report the fault instead.
+
+**Antigravity, Art Production**
+
+- Owns: character, creature, evolution and environment design, props, UI art, visual asset production, 3D models (mesh and UV), textures, rigs and animation assets where its tools allow, material inputs and the visual parameters that belong to an asset, asset metadata and registries, managing the review and approved folders, uploading assets to GitHub through pull requests.
+- If its tools cannot do an item well, it reports the limit and proposes another pipeline. It does not deliver a low-quality substitute.
+
+**Visual result (C16):** Nexus and the Product Owner set the visual direction and review rendered results; the Product Owner gives the final approval. Shader and lighting values follow the Style Guide. When a value belongs to one asset, Antigravity supplies it and Claude Code applies it.
+
+**Order of work:** Antigravity produces the asset, the Product Owner approves the art, Claude Code integrates it into Godot, the Product Owner accepts the result in the game.
+
+**Every agent**
+
+- Does only the assigned task and does not widen its scope. If the next step belongs to another agent, it reports and waits for the Product Owner.
+- Never moves an asset from review to approved without the Product Owner's approval.
+- Approval covers only the asset it names. An approved 2D asset does not approve a 3D asset made from it, and approving one asset does not authorize producing related ones.
 
 ## Non-destructive policy (all agents)
 

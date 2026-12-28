@@ -3,19 +3,19 @@
 ## Roles
 - Product Owner (you): approves scope, priorities and major decisions.
 - Nexus: product/game/technical architecture, specification and review. Nexus is ChatGPT in the Architect role.
-- Claude Code: repository inspection, implementation, tests and documentation updates.
+- Claude Code: Lead Developer. Repository inspection, implementation, Godot integration, tests and documentation updates.
+- Antigravity: Art Production.
 
 ## AI collaboration
 
-- Claude: Primary Developer. Analysis, code, tests, documentation and the summary of each task.
-- ChatGPT: Architect, called only when needed.
-- Antigravity: Visual Asset Producer and Researcher. It does not accept its own work.
+What Claude and Antigravity may and may not do is in [AGENTS.md](../AGENTS.md#roles-and-boundaries-c14-c15-c16). ChatGPT is the Architect, called only when needed. No agent accepts its own work.
 
 | Work | Claude | ChatGPT | Antigravity | Review rounds |
 |---|---|---|---|---|
 | Small bug, ordinary code, documentation | Does it | No | No | 0 |
 | Architecture, data model, save format | Proposes and does it | Reviews | No | 1, at most 2 |
-| Creating or changing images | Reviews with the Style Guide checklist | No | Does it | 1 |
+| Creating or changing images, 3D models, textures, rigs, animation assets | Checks it with the Style Guide checklist and in Godot; integrates it after approval | No | Does it | 1 |
+| Shaders (outline, cel shading), rendering, lighting, materials in Godot | Does it | Reviews the visual result with the Product Owner | Supplies material inputs and asset parameters | 1 |
 | Choosing a tool or method | Summarizes | If it affects architecture | Researches | 1 |
 | Before a release | Does it and tests | Reviews | If visuals changed | 1 |
 
@@ -33,6 +33,7 @@ Every task: [AGENTS.md](../AGENTS.md) and the related rows of the [Decision Regi
 | Small bug, ordinary code | The [TDD](technical/TDD.md) sections it touches |
 | Architecture, data model, save format | [ARCHITECTURE](architecture/ARCHITECTURE.md), [TDD](technical/TDD.md), related [ADRs](decisions/ADR/), related [GDD](design/GDD.md) sections |
 | Creating or changing images | [Visual Style Guide](art/MONSTERBOUND_VISUAL_STYLE_GUIDE.md) with its pre-flight checklist, the applicable [references](art/references/), and the registry for the asset: [character](art/CHARACTER_ASSET_REGISTRY.md), [creature](art/CREATURE_ASSET_REGISTRY.md) or [environment](art/ENVIRONMENT_ASSET_REGISTRY.md) |
+| Shaders, rendering, lighting | [Visual Style Guide](art/MONSTERBOUND_VISUAL_STYLE_GUIDE.md) and its [references](art/references/), [ADR-0002](decisions/ADR/0002-renderer-selection.md), [ADR-0010](decisions/ADR/0010-3d-cel-shaded-characters.md), related [TDD](technical/TDD.md) sections |
 | 3D model, animation | Everything for images, plus [ADR-0010](decisions/ADR/0010-3d-cel-shaded-characters.md) and [TDD](technical/TDD.md) section 7.1 |
 | Story, game design | [GDD](design/GDD.md) and [STORY_DESIGN_GUIDE](design/STORY_DESIGN_GUIDE.md) |
 | New milestone | The full list in [CLAUDE.md](../CLAUDE.md), section "Document authority" |
