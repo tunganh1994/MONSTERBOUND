@@ -1,0 +1,23 @@
+unix,config,event,battery_temp_c,battery_level,pss_mb
+1798384348,mobile day off,start,31.9,90,
+1798384352,mobile day off,run1,31.9,90,319.4
+1798384362,mobile day off,run1,31.5,90,312.5
+1798384372,mobile day off,run1,32.1,90,305.5
+1798384442,mobile day off,run2,34.0,90,307.3
+1798384452,mobile day off,run2,34.0,90,305.6
+1798384462,mobile day off,run2,34.0,90,305.6
+1798384532,mobile day off,run3,36.1,89,307.1
+1798384542,mobile day off,run3,36.7,89,305.4
+1798384552,mobile day off,run3,37.0,89,305.4
+1798384619,mobile day off,end,38.0,89,
+1798385277,compatibility day off,start,34.1,89,
+1798385282,compatibility day off,run1,34.1,89,254.1
+1798385292,compatibility day off,run1,34.1,89,248.8
+1798385302,compatibility day off,run1,35.0,89,247.7
+1798385372,compatibility day off,run2,36.0,88,249.4
+1798385382,compatibility day off,run2,36.5,88,247.9
+1798385392,compatibility day off,run2,36.5,88,248.1
+1798385462,compatibility day off,run3,38.1,88,249.6
+1798385472,compatibility day off,run3,38.1,88,248.2
+1798385482,compatibility day off,run3,38.1,88,248.2
+1798385549,compatibility day off,end,39.6,87,

@@ -86,7 +86,7 @@ If two authoritative sources conflict, stop and report the conflict. Do not sile
 - If a tool or engine version is unavailable, report it rather than fabricating results.
 
 ## Current project state
-The project is in PRE-PRODUCTION. GDD and TDD are drafts. The game project has not yet been initialized. The immediate task is Milestone 0: technical validation and project foundation.
+The project is in PRE-PRODUCTION. GDD and TDD are drafts. The M0.2 Godot prototype is in the repository root; Foundation has not started. The immediate task is Milestone 0: technical validation and project foundation.
 
 ## Communication
 Respond in Vietnamese unless asked otherwise. Be direct and explicit. Separate:
