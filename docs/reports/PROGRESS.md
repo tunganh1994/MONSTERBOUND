@@ -47,7 +47,8 @@
   - [ ] Bước 6: **hoãn đến khi nhân vật 3D đã duyệt có trong prototype** (G16, 2026-12-28). Khi đó đo lại đủ 12 cấu hình từ đầu và cần bản release mới. Số liệu với nhân vật 2D (2/12 cấu hình, `m0_2/android_test1/`) và với camera cũ (`m0_2/android_test1_old_camera/`) chỉ để tham khảo.
   - [ ] Bước 7 và 8: chưa bắt đầu.
 
-- Thử nghiệm ARIS-2D-001 (2026-12-28): Aris 2D trong cảnh 3D, bản 2 dáng mũm mĩm và camera như ảnh mẫu, chạy riêng tại `prototypes/aris_2d_001/`. Khung hình là hình tạm; chưa chạy trên Windows hoặc điện thoại. [Báo cáo](../handoffs/ARIS-2D-001/report.md). Chờ Product Owner đánh giá.
+- Thử nghiệm ARIS-2D-001 (2026-12-28): Aris 2D trong cảnh 3D, bản 2 dáng mũm mĩm và camera như ảnh mẫu, chạy riêng tại `prototypes/aris_2d_001/`. Khung hình là hình tạm; chưa chạy trên Windows hoặc điện thoại. [Báo cáo](../handoffs/ARIS-2D-001/report.md). Product Owner đồng ý dáng này cho demo (G24).
+- [ ] DEMO-001 (2026-12-28): demo trọn vòng chơi, nội dung nhỏ, hình tạm; 45/45 test đạt trên Linux, chưa chạy trên Windows hoặc điện thoại. [Báo cáo](../handoffs/DEMO-001/report.md). Chờ Product Owner chơi thử.
 
 ## Current blockers / unknowns
 - Renderer và phiên bản Godot cho Foundation chờ kết quả prototype.
@@ -58,4 +59,4 @@
 - Project/world/creature names are provisional.
 
 ## Next action
-Product Owner chọn asset thử nghiệm cho quy trình mới ([T-003](../handoffs/T-003_asset_pipeline/claude_report.md)). Bài 1 và bài 2 trên Redmi K100 Pro Max vẫn tạm dừng theo G16; điều kiện "nhân vật chính 3D" cần Product Owner sửa lại cho khớp G23.
+Product Owner chơi thử DEMO-001 và nhận xét. Product Owner chọn asset thử nghiệm cho quy trình mới ([T-003](../handoffs/T-003_asset_pipeline/claude_report.md)). Bài 1 và bài 2 trên Redmi K100 Pro Max vẫn tạm dừng theo G16; điều kiện "nhân vật chính 3D" cần Product Owner sửa lại cho khớp G23.

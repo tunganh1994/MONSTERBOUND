@@ -1,0 +1,40 @@
+# DEMO-001: Bản demo đầu tiên
+
+- Trạng thái: chờ Product Owner chơi thử.
+- Nguồn yêu cầu: Product Owner, 2026-12-28: "bắt tay vào làm demo được rồi đó", rồi chọn "Trọn vòng chơi, nội dung nhỏ".
+- Người làm: Claude.
+
+## Có gì
+Một khu ven hồ, một giáo sư, một nhiệm vụ, ba bãi cỏ cao, ba loài sinh vật, trận đấu theo lượt, thu phục, đội hình tối đa 6 con, lưu và chơi tiếp. Tiếng Việt và tiếng Anh. Bàn phím, chuột và nút chạm.
+
+## Chạy
+- Trong Godot: mở `scenes/demo/demo_main.tscn` rồi chạy cảnh đó. Cảnh mặc định của project vẫn là prototype M0.2.
+- Bản Windows: export preset `Windows Demo` (feature `demo` đổi cảnh mở đầu).
+- Phím: WASD hoặc mũi tên để đi, E hoặc Space để nói chuyện, Q để mở đội hình.
+
+## Tiêu chí
+
+| Tiêu chí | Kết quả |
+|---|---|
+| Đi hết vòng: nhận nhiệm vụ, gặp sinh vật, thu phục, mở lại game, báo cáo | Đạt, test tự động qua cảnh thật |
+| Lưu an toàn: ghi dở, file hỏng, file bản mới hơn | Đạt, test tự động |
+| Trò chơi mới hỏi trước và giữ lại bản lưu cũ | Đạt, test tự động |
+| Nút nằm trong màn hình ở 4:3, 16:10, 16:9, 19.5:9 | Đạt, test tự động; chưa thử trên máy thật |
+| `scripts/domain` không dùng Node, file hoặc input | Đạt, test tự động |
+| Chạy từ gói đã export | Đạt trên Linux, không màn hình |
+| Chạy trên Windows, Android, iOS | **Chưa thử** |
+| Hiệu năng | **Chưa đo** |
+
+GUT: 45/45 test đạt (Linux, Godot 4.7.2).
+
+## Hình tạm, chưa phải asset chính thức
+- Aris: 40 khung hình tạm của ARIS-2D-001. Chưa có hướng trái thật.
+- Giáo sư và ba sinh vật: ảnh đứng yên có từ prototype M0.2, tỉ lệ khác Aris mũm mĩm.
+- Cây, đá, nhà, nước: hình khối dựng bằng code từ ARIS-2D-001.
+- Chưa có âm thanh, hoạt ảnh sinh vật và hình cho giao diện.
+
+Hình thật thuộc quy trình C18: Nexus viết đặc tả, Antigravity làm.
+
+## Còn chờ Product Owner
+- Công thức chiến đấu và cách xử lý khi đội đầy: [COMBAT_SPEC](../../design/COMBAT_SPEC.md) đang là bản tạm (V6, V7).
+- Style Guide còn ghi 4–5 đầu (STYLE-03) và G13 còn ghi 15%, khác với G24.

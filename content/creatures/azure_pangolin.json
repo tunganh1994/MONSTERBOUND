@@ -1,0 +1,5 @@
+{
+  "schema_version": 1, "id": "creature.azure_pangolin", "name_key": "CREATURE_AZURE_PANGOLIN", "types": ["stone"],
+  "base_stats": {"hp": 56, "attack": 46, "defense": 62, "speed": 35},
+  "moves": ["move.tackle", "move.rock_roll"], "capture_rate": 65
+}
