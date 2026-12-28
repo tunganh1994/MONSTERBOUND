@@ -1,0 +1,51 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://prototypes/aris_2d_001/scripts/aris_2d_001.gd" id="1"]
+[ext_resource type="Script" path="res://prototypes/aris_2d_001/scripts/clearing_builder.gd" id="2"]
+[ext_resource type="Script" path="res://prototypes/aris_2d_001/scripts/aris_2d_camera.gd" id="3"]
+[ext_resource type="PackedScene" path="res://prototypes/aris_2d_001/aris_2d.tscn" id="4"]
+
+[sub_resource type="Environment" id="env"]
+background_mode = 1
+background_color = Color(0.1, 0.42, 0.45, 1)
+tonemap_mode = 0
+
+[node name="Aris2d001" type="Node3D"]
+script = ExtResource("1")
+
+[node name="Clearing" type="Node3D" parent="."]
+script = ExtResource("2")
+
+[node name="Sun" type="DirectionalLight3D" parent="." groups=["aris_2d_sun"]]
+rotation_edit_mode = 0
+rotation = Vector3(-0.98, -0.5, 0)
+shadow_enabled = true
+shadow_bias = 0.05
+shadow_normal_bias = 1.5
+shadow_blur = 0.6
+directional_shadow_mode = 0
+directional_shadow_max_distance = 60.0
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("env")
+
+[node name="Camera3D" type="Camera3D" parent="."]
+script = ExtResource("3")
+current = true
+
+[node name="Aris" parent="." instance=ExtResource("4")]
+
+[node name="Hud" type="CanvasLayer" parent="."]
+
+[node name="Hint" type="Label" parent="Hud"]
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 24.0
+offset_top = -44.0
+offset_right = 700.0
+offset_bottom = -16.0
+theme_override_colors/font_outline_color = Color(0.05, 0.15, 0.1, 0.9)
+theme_override_constants/outline_size = 6
+theme_override_font_sizes/font_size = 16
+text = "Mũi tên hoặc WASD: đi"

@@ -19,6 +19,7 @@
 - [ ] AI-04 T-003: asset pipeline and first pilot asset. *([report](../handoffs/T-003_asset_pipeline/claude_report.md); the pilot waits for the Product Owner)*
 - [ ] AI-01 T-001: choose how to make the 3D model of Aris. *([task](../handoffs/T-001_aris_3d_model/task.md))*
 - [ ] AI-03 T-002: check that the Aris skeleton and animations can be reused for other humanoids. *([task](../handoffs/T-002_humanoid_reuse/task.md); PART B waits for the Product Owner)*
+- [ ] ARIS-2D-001: 2D Aris in a 3D scene, experiment. *([report](../handoffs/ARIS-2D-001/report.md); waits for the Product Owner)*
 - [ ] AI-02 Check Codex CLI, Claude Code and Antigravity CLI on Windows with the existing plans, on a copy of the project.
 
 ### iOS — waiting for macOS/Xcode (official release target)
