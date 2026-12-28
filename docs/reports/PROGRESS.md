@@ -20,6 +20,7 @@
 - [x] Đổi phong cách đồ họa: người, NPC và sinh vật vẽ 2D nét rõ, thay pixel art (ADR-0009, 2026-12-27). *(phần hình vẽ 2D đã được thay bằng model 3D cel shading ngày 2026-12-28, ADR-0010; outline và màu giữ nguyên)*
 - [x] Quy trình cộng tác ba AI bằng Markdown và chính sách không phá hủy (C1 đến C9, 2026-12-28). Bổ sung duyệt bằng pull request và bảng tài liệu bắt buộc đọc (C10 đến C13), và phân lại vai trò Claude, Antigravity (C14 đến C16).
 - [x] Sao lưu dự án và khôi phục thử: 552 file khớp, test 6/6 đạt. Vị trí ảnh và tài liệu: [DATA_LOCATIONS_AND_BACKUP.md](DATA_LOCATIONS_AND_BACKUP.md) (2026-12-28).
+- [x] Sửa lỗi chân biến dạng khi đi lâu và lỗi nhân vật cháy trắng ban đêm ([số đo](../handoffs/T-002_humanoid_reuse/technical_findings.md#9-kết-quả-sửa-hai-lỗi-2026-12-28), 2026-12-28). Chưa đưa vào prototype, chưa thử trên điện thoại.
 
 ## In progress
 - [ ] Đưa tài liệu lên GitHub repository `tunganh1994/MONSTERBOUND` (Public, C9).
