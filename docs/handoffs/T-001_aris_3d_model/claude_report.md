@@ -19,7 +19,7 @@ Dùng bản tự dựng cho prototype M0.2 nếu Product Owner chấp nhận ngo
 | Giống ảnh đã duyệt | Đúng màu và phụ kiện, còn thô ở bàn tay, tóc và viền | Chưa biết | Khả năng cao nhất, tùy artist |
 | Làm tiếp NPC, sinh vật | Mỗi con phải viết lại nhiều phần | Có thể nhanh nhất | Đắt nhất |
 
-**Bản tự dựng** (đo từ file GLB): 64.376 tam giác, 27 xương, có animation idle và walk. Nét viền vẽ phần thân thêm một lần. Chưa đo trên điện thoại (G16).
+**Bản tự dựng** (đo từ file GLB): 64.376 tam giác, 27 xương, có animation idle và walk. Kiểm tra 7 tình huống: chân không trượt, thời gian xoay như bản đã duyệt. Nét viền vẽ phần thân thêm một lần. Chưa đo trên điện thoại (G16).
 
 **Công cụ mã nguồn mở** không hợp lúc này. [Hunyuan3D 2.1](https://github.com/Tencent-Hunyuan/Hunyuan3D-2.1) cấm dùng cả kết quả ở EU, Anh và Hàn Quốc, trong khi game định phát hành trên Steam. [TRELLIS.2](https://github.com/microsoft/TRELLIS.2) dùng giấy phép MIT nhưng cần card NVIDIA 24 GB và mới thử trên Linux.
 
