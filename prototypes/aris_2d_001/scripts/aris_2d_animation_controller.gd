@@ -30,8 +30,9 @@ func _ready() -> void:
 	var info: Dictionary = JSON.parse_string(FileAccess.get_file_as_string(SHEET_INFO))
 	_idle_frames = int(info["idle_columns"])
 	_walk_frames = int(info["walk_columns"])
-	_cycle_side = info["cycle_length_side"]
-	_cycle_vertical = info["cycle_length_vertical"]
+	# The sheet gives the lengths in figure heights.
+	_cycle_side = float(info["cycle_length_side"]) * Aris2dCamera.FIGURE_HEIGHT
+	_cycle_vertical = float(info["cycle_length_vertical"]) * Aris2dCamera.FIGURE_HEIGHT
 	var rows: Array = info["rows"]
 	assert(rows == ["down", "up", "left", "right"], "Sheet rows must follow Facing")
 	_place_sprite(info)

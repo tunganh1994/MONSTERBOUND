@@ -3,7 +3,7 @@ extends CharacterBody3D
 ## Moves on the XZ plane and hands the result to the animation controller.
 ## Touch: hold a finger, Aris walks from his place on the screen towards it.
 
-const SPEED := 2.0
+const SPEED := 2.35
 const TOUCH_DEAD_ZONE := 0.04
 const SHADE_TINT := Color(0.66, 0.78, 0.86)
 const SHADE_LAYER := 2
@@ -50,7 +50,7 @@ func _read_direction() -> Vector2:
 		)
 	if direction.is_zero_approx() and _touch.is_finite():
 		var view := get_viewport()
-		var here := view.get_camera_3d().unproject_position(global_position + Vector3.UP * 0.8)
+		var here := view.get_camera_3d().unproject_position(global_position + Vector3.UP * 1.2)
 		var offset := (_touch - here) / view.get_visible_rect().size.y
 		direction = Vector2.ZERO if offset.length() < TOUCH_DEAD_ZONE else offset.normalized()
 	return direction
@@ -61,7 +61,7 @@ func _update_shade(delta: float) -> void:
 	var sun := get_tree().get_first_node_in_group("aris_2d_sun") as Node3D
 	if sun == null:
 		return
-	var from := global_position + Vector3.UP * 0.9
+	var from := global_position + Vector3.UP * 1.35
 	var query := PhysicsRayQueryParameters3D.create(
 		from, from + sun.global_basis.z * 30.0, SHADE_LAYER
 	)

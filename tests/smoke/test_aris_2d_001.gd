@@ -64,14 +64,14 @@ func test_facing_does_not_flicker_on_a_diagonal() -> void:
 func test_solid_props_block_and_flowers_do_not() -> void:
 	for prop: String in ["Tree2", "Rock", "Lamp"]:
 		var node := _root.get_node("Clearing/" + prop) as Node3D
-		_aris.position = Vector3(node.position.x, 0.0, node.position.z + 2.4)
+		_aris.position = Vector3(node.position.x, 0.0, node.position.z + 2.8)
 		await _hold(["ui_up"], 110)
 		assert_gt(_aris.position.z, node.position.z + 0.3, prop)
 		assert_false(_aris.animation.walking and prop == "Tree2", "pushing against a tree stands still")
 	var flowers := _root.get_node("Clearing/Flowers") as Node3D
 	_aris.position = flowers.position + Vector3(-1.0, 0.0, 0.0)
 	var moved := await _hold(["ui_right"], 60)
-	assert_almost_eq(moved.x, 2.0, 0.1, "flowers can be walked through")
+	assert_almost_eq(moved.x, Aris2dCharacter.SPEED, 0.1, "flowers can be walked through")
 
 
 func test_he_cannot_leave_the_clearing() -> void:
@@ -79,7 +79,7 @@ func test_he_cannot_leave_the_clearing() -> void:
 	for direction: Vector2 in [Vector2.LEFT, Vector2.RIGHT, Vector2.UP, Vector2.DOWN, Vector2(1, 1), Vector2(-1, -1)]:
 		_aris.position = Vector3(0.0, 0.0, 2.0)
 		_aris.set_physics_process(false)
-		for i in 400:
+		for i in 420:
 			_aris.walk(direction, 1.0 / 60.0)
 		assert_true(area.has_point(Vector2(_aris.position.x, _aris.position.z)), str(direction))
 		_aris.set_physics_process(true)
@@ -103,10 +103,10 @@ func test_walk_frames_follow_the_distance() -> void:
 		assert_between(fps, 10.0, 12.5, "playback speed asked for in the specification")
 
 
-func test_aris_fills_about_15_percent_of_the_screen_height() -> void:
+func test_aris_is_as_large_as_in_the_reference_picture() -> void:
 	var camera := _root.get_node("Camera3D") as Camera3D
 	var stretch := 1.0 / cos(deg_to_rad(Aris2dCamera.PITCH_DEGREES))
-	var top := camera.unproject_position(Vector3(0.0, Aris2dCamera.FIGURE_HEIGHT * stretch, 0.0))
-	var bottom := camera.unproject_position(Vector3.ZERO)
+	var top := camera.unproject_position(_aris.position + Vector3.UP * Aris2dCamera.FIGURE_HEIGHT * stretch)
+	var bottom := camera.unproject_position(_aris.position)
 	var share := (bottom.y - top.y) / camera.get_viewport().get_visible_rect().size.y
-	assert_almost_eq(share, 0.15, 0.01)
+	assert_almost_eq(share, 0.26, 0.015)

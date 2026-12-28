@@ -6,7 +6,7 @@ extends Node3D
 
 const SHADERS := "res://prototypes/aris_2d_001/shaders/"
 const PICTURE := Vector2(1672.0, 941.0)
-const WALK_AREA := Rect2(-9.4, -2.6, 18.8, 8.7)
+const WALK_AREA := Rect2(-9.2, -2.7, 18.4, 10.6)
 const LAKE_Y := -1.6
 const SHADE_LAYER := 2
 
@@ -176,7 +176,7 @@ static func _outward(tool: SurfaceTool) -> ArrayMesh:
 
 ## Back rim of the clearing, slightly wavy like in the picture.
 static func rim(x: float) -> float:
-	return -3.3 - 0.35 * sin(x * 0.42 + 0.6) - 0.012 * x * x
+	return -3.5 - 0.35 * sin(x * 0.42 + 0.6) - 0.012 * x * x
 
 
 static func _ground_height(x: float, z: float) -> float:
@@ -191,7 +191,7 @@ func _build_ground() -> void:
 	for j in rows + 1:
 		for i in columns + 1:
 			var x := lerpf(-19.0, 19.0, float(i) / columns)
-			var z := lerpf(11.0, -7.0, float(j) / rows)
+			var z := lerpf(13.0, -8.0, float(j) / rows)
 			var e := 0.05
 			tool.set_normal(Vector3(
 				_ground_height(x - e, z) - _ground_height(x + e, z), 2.0 * e,
@@ -219,7 +219,7 @@ func _build_ground() -> void:
 		x += _random.randf_range(0.10, 0.22)
 	for i in 46:
 		spots.append(_tuft_place(
-			_random.randf_range(-10.0, 10.0), _random.randf_range(-2.6, 6.0), _random.randf_range(0.45, 0.7)
+			_random.randf_range(-10.0, 10.0), _random.randf_range(-2.8, 7.5), _random.randf_range(0.45, 0.7)
 		))
 	_scatter("GrassTufts", _tuft_mesh(), "tuft", spots)
 

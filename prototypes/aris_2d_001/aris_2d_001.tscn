@@ -24,7 +24,7 @@ shadow_bias = 0.05
 shadow_normal_bias = 1.5
 shadow_blur = 0.6
 directional_shadow_mode = 0
-directional_shadow_max_distance = 52.0
+directional_shadow_max_distance = 60.0
 
 [node name="WorldEnvironment" type="WorldEnvironment" parent="."]
 environment = SubResource("env")
@@ -48,4 +48,4 @@ offset_bottom = -16.0
 theme_override_colors/font_outline_color = Color(0.05, 0.15, 0.1, 0.9)
 theme_override_constants/outline_size = 6
 theme_override_font_sizes/font_size = 16
-text = "Mũi tên hoặc WASD: đi     C: đổi cỡ nhân vật 15% / 27%"
+text = "Mũi tên hoặc WASD: đi"
