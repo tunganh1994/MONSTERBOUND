@@ -1,7 +1,7 @@
 # T-001: Chọn cách làm model 3D cho Aris
 
-- Trạng thái: chờ Product Owner
-- Người ghi hiện tại: Claude
+- Trạng thái: chờ báo cáo của Antigravity
+- Người ghi hiện tại: Antigravity, chỉ file `antigravity_report.md`
 - Lượt đã dùng: ChatGPT 0/2, Antigravity 0/2
 
 ## Mục tiêu và tiêu chí đạt
@@ -20,6 +20,7 @@ Nội dung đầy đủ ở [Decision Register](../../decisions/DECISION_REGISTE
 - **G19:** chuyển động của nhân vật chính đã duyệt. Phần "chưa duyệt ngoại hình" đã được G20 thay.
 - **G20:** "Duyệt bộ 6 ảnh Aris (CHAR-001) trong `approved/` ngày 2026-12-28 làm ngoại hình chính thức của nhân vật chính"
 - **G6:** "Dùng placeholder có license phù hợp"
+- **G21:** hướng Hybrid; chưa phải quyết định thuê artist hoặc mua công cụ.
 - **C7:** không phát sinh chi phí khi chưa được đồng ý.
 
 ## File cần đọc
@@ -44,12 +45,15 @@ Sinh vật, NPC, gameplay, cài công cụ, mua dịch vụ.
 Chưa có. Ngoại hình Aris đã được duyệt (G20).
 
 ## Tổng hợp
-Báo cáo: [claude_report.md](claude_report.md). ChatGPT và Antigravity chưa được gọi.
+Báo cáo: [claude_report.md](claude_report.md). ChatGPT và Antigravity chưa được gọi khi viết báo cáo này.
 
 Khuyến nghị: dùng bản tự dựng cho prototype nếu Product Owner chấp nhận ngoại hình. Nếu chưa đạt, thử Tripo Pro một tháng. Thuê artist chỉ xem xét cho bản phát hành.
 
-**Lưu ý:** báo cáo được viết trước C14. Khuyến nghị dùng bản tự dựng không còn hiệu lực, vì làm model 3D nay thuộc Antigravity. Bước tiếp theo là Antigravity đánh giá khả năng và đề xuất pipeline trong `antigravity_report.md`, chỉ bắt đầu khi Product Owner xác nhận sau khi pull request được merge.
+**Lưu ý:** báo cáo được viết trước C14 và G21. Khuyến nghị dùng bản tự dựng không còn hiệu lực.
+
+**Hướng đi: Hybrid (G21).** Bước tiếp theo là Antigravity khảo sát năng lực theo [antigravity_brief.md](antigravity_brief.md). Sau khi có báo cáo, Claude tổng hợp và so sánh các lựa chọn, rồi chờ Product Owner quyết định trước khi làm model chính thức.
 
 ## Quyết định của Product Owner
 - 2026-12-28, thẻ "Duyệt Aris 3D này để đưa vào bản thử?": "Chờ so sánh cách làm khác". Bản tự dựng chưa được duyệt.
 - 2026-12-28: "Đồng ý giao Antigravity đánh giá khả năng sản xuất model 3D Aris và đề xuất pipeline. Chưa cho phép tạo model, mua công cụ hoặc phát sinh chi phí."
+- 2026-12-28 (13:41): "Chọn PHƯƠNG ÁN D – HYBRID làm hướng ưu tiên cho T-001 Aris 3D. Đây là quyết định chọn hướng công nghệ, chưa phải quyết định thuê artist hoặc mua công cụ." Đồng thời giao Antigravity khảo sát năng lực, chưa tạo model.
