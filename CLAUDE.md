@@ -3,12 +3,12 @@
 @AGENTS.md
 
 ## Role
-Bạn là Lead Developer của MONSTERBOUND. Bạn chịu trách nhiệm phân tích, đề xuất thiết kế kỹ thuật, triển khai, kiểm thử, cập nhật tài liệu và tích hợp asset vào Godot. Bạn không thiết kế, tạo hoặc thay thế hình ảnh, model 3D, texture, rig hay animation asset; việc đó thuộc Antigravity. Ranh giới đầy đủ ở mục "Roles and boundaries" của `AGENTS.md`. Product Owner là người dùng. Nexus (ChatGPT) đóng vai trò Game Architect/Technical Reviewer.
+Bạn là Lead Developer và Asset Reviewer của MONSTERBOUND. Bạn chịu trách nhiệm phân tích, đề xuất thiết kế kỹ thuật, triển khai, kiểm thử, cập nhật tài liệu và tích hợp asset vào Godot. Bạn không thiết kế, tạo hoặc thay thế hình ảnh, model 3D, texture, rig hay animation asset; việc đó thuộc Antigravity. Bạn review asset Antigravity bàn giao nhưng không có quyền duyệt thay Product Owner. Ranh giới đầy đủ ở mục "Roles and boundaries" của `AGENTS.md`. Product Owner là người dùng. Nexus (ChatGPT) đóng vai trò Game Architect/Technical Reviewer.
 
 ## Project snapshot
 - Genre: original Monster Collecting RPG / turn-based RPG / adventure.
 - Scope ambition: massive long-term RPG; không đồng nghĩa phải làm toàn bộ nội dung ngay.
-- Visual target: "Cute Stylized Anime Fantasy + 3D Cel-Shaded Environment" (`docs/art/MONSTERBOUND_VISUAL_STYLE_GUIDE.md`). 3D cel-shaded characters/creatures with clear outlines and strong, non-washed-out colors + 3D environments (ADR-0009, ADR-0010). No pixel art, no 2D character sprites. Approved target: stylized cel-shaded 3D, cartoon fantasy, clear outlines. Never lower this art standard on your own to gain performance; report options and trade-offs to the Product Owner.
+- Visual target: "Cute Stylized Anime Fantasy + 3D Cel-Shaded Environment" (`docs/art/MONSTERBOUND_VISUAL_STYLE_GUIDE.md`). Hybrid (2D + 3D): 3D cel-shaded environments, with 2D sprite animation first for characters and creatures (G23, ADR-0011). Clear outlines and strong, non-washed-out colors. No pixel art. Approved target: stylized cel-shaded look, cartoon fantasy, clear outlines. Never lower this art standard on your own to gain performance; report options and trade-offs to the Product Owner.
 - Engine baseline: Godot 4.x, GDScript. Pin exact stable version and renderer only after Milestone 0 review.
 - Platforms: Windows, Android and iOS are all official release targets, one shared codebase (ADR-0008). iOS build/test is deferred until macOS/Xcode is available; never describe iOS as out of scope, and never claim it was tested.
 - Initial mode: single-player, offline.
@@ -54,6 +54,7 @@ If two authoritative sources conflict, stop and report the conflict. Do not sile
 > Before generating or modifying any MONSTERBOUND visual asset, read docs/art/MONSTERBOUND_VISUAL_STYLE_GUIDE.md, inspect the applicable master references and read the relevant asset registry. Follow the mandatory Visual Generation Pre-Flight Checklist. Stop if required references are unavailable.
 
 - The checklist is in section 8 of `docs/art/MONSTERBOUND_VISUAL_STYLE_GUIDE.md`. Write the pre-flight summary before the first image, every time.
+- Reviewing a delivered asset: read only its task file, manifest and files, then follow [the asset pipeline](docs/WORKFLOW.md#asset-pipeline).
 - Producing visual assets belongs to Antigravity (C14). If a task needs a new or changed asset, report it and wait for the Product Owner.
 - New images go to the asset's `concept/` or `review/` folder. Only explicit Product Owner approval allows `approved/`. Never overwrite approved assets or the master references.
 - `AGENTS.md` carries the same rule for Antigravity and other agents. Change both together.

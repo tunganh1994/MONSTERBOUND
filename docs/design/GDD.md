@@ -114,8 +114,8 @@ AI phải gọi cùng API luật chiến đấu với người chơi.
 - Không dùng index mảng làm ID nhiệm vụ hoặc hội thoại.
 
 ## 10. Visual and audio direction
-Nhân vật và sinh vật là model 3D cel shading, outline rõ, màu đậm, trong môi trường 3D có ánh sáng nổi bật và depth of field nhẹ (ADR-0009, ADR-0010). Luật hình ảnh chính thức: [Visual Style Guide](../art/MONSTERBOUND_VISUAL_STYLE_GUIDE.md). Chỉ tham khảo phong cách của game khác, không dùng lại tài sản. "HD-2D" là cách gọi nội bộ, không dùng khi quảng bá.
-- Người, NPC và sinh vật: model 3D cùng một phong cách, viền rõ, bóng đổ thành mảng.
+Đồ họa Hybrid (2D + 3D): nhân vật và sinh vật ưu tiên 2D Sprite Animation, cel shading, outline rõ, màu đậm, trong môi trường 3D có ánh sáng nổi bật và depth of field nhẹ (ADR-0009, ADR-0011). Luật hình ảnh chính thức: [Visual Style Guide](../art/MONSTERBOUND_VISUAL_STYLE_GUIDE.md). Chỉ tham khảo phong cách của game khác, không dùng lại tài sản. "HD-2D" là cách gọi nội bộ, không dùng khi quảng bá.
+- Người, NPC và sinh vật: cùng một phong cách, viền rõ, bóng đổ thành mảng.
 - Màu nhân vật không bị nhợt nhạt dưới ánh sáng và sương của cảnh.
 - Môi trường: 3D Stylized với cel shading, outline rõ và nhiều lớp chiều sâu.
 - Ánh sáng và bóng đổ mang phong cách hoạt hình; nhân vật và sinh vật theo hướng Cartoon Fantasy.
@@ -157,7 +157,7 @@ Dời ra sau Vertical Slice: Inventory, XP và Leveling, Evolution, Shop, Econom
 ## 14. Open design questions
 - Tên thương mại của game (nghiên cứu trước khi công bố), thế giới và sinh vật.
 - Camera cho bản chính thức (prototype đang dùng phương án B, G13).
-- Quy mô bộ sưu tập sinh vật, sau khi đo được công dựng model 3D cho mỗi con.
+- Quy mô bộ sưu tập sinh vật, sau khi đo được công làm asset cho mỗi con.
 - Combat rules, type chart và capture formula.
 - Target Android và iOS device tier.
 - Controller support.
