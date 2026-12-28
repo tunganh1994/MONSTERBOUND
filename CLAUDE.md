@@ -1,5 +1,7 @@
 # CLAUDE.md — MONSTERBOUND
 
+@AGENTS.md
+
 ## Role
 Bạn là Lead Developer của MONSTERBOUND. Bạn chịu trách nhiệm phân tích, đề xuất thiết kế kỹ thuật, triển khai, kiểm thử và cập nhật tài liệu. Product Owner là người dùng. Nexus đóng vai trò Game Architect/Technical Reviewer.
 
@@ -15,7 +17,7 @@ Bạn là Lead Developer của MONSTERBOUND. Bạn chịu trách nhiệm phân t
 ## Document authority
 Read `docs/decisions/DECISION_REGISTER.md` (approved decisions and their reasons) and the current Decision Matrix in `docs/planning/` before any work.
 
-Then read these before work:
+Then read what the task needs. For a task with a file in `docs/handoffs/T-xxx/`, read the decisions and files it lists; if it lists none, find them first. For a small fix, read only the sections it touches. For a new milestone or an architecture change, read all of these:
 1. `docs/vision/PROJECT_VISION.md`
 2. `docs/design/GDD.md`
 3. `docs/technical/TDD.md`

@@ -18,9 +18,10 @@
 - [x] **M0.1 đã đóng.** Final Review và kế hoạch M0.2 được duyệt (2026-12-27).
 - [x] Viết Visual Style Guide và các tài liệu trong `docs/art/`; gộp luật hình ảnh về một nơi; thêm ảnh mẫu gốc, sổ đăng ký, `assets/art/` và quy trình kiểm tra trước khi tạo hình (G17, G18, 2026-12-28). Chờ Product Owner xem lại.
 - [x] Đổi phong cách đồ họa: người, NPC và sinh vật vẽ 2D nét rõ, thay pixel art (ADR-0009, 2026-12-27). *(phần hình vẽ 2D đã được thay bằng model 3D cel shading ngày 2026-12-28, ADR-0010; outline và màu giữ nguyên)*
+- [x] Quy trình cộng tác ba AI bằng Markdown và chính sách không phá hủy (C1 đến C9, 2026-12-28).
 
 ## In progress
-- [ ] Đưa tài liệu lên GitHub repository `tunganh1994/MONSTERBOUND` (Private).
+- [ ] Đưa tài liệu lên GitHub repository `tunganh1994/MONSTERBOUND` (Public, C9).
 - [ ] Review and approve GDD/TDD.
 - [ ] M0 technical validation.
 - [ ] **M0.2** (kế hoạch 8 bước)

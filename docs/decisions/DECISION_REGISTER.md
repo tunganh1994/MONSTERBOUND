@@ -2,7 +2,7 @@
 
 Sổ ghi các quyết định **đã được Product Owner duyệt**, kèm lý do. Đọc file này trước khi đề xuất thay đổi kiến trúc, nền tảng, phạm vi hoặc công cụ.
 
-**Cập nhật:** 2026-12-27. Các mục đang chờ, dời lại hoặc cần thử nghiệm nằm trong [Decision Matrix](../planning/M0.1_DECISION_MATRIX.md).
+**Cập nhật:** 2026-12-28. Các mục đang chờ, dời lại hoặc cần thử nghiệm nằm trong [Decision Matrix](../planning/M0.1_DECISION_MATRIX.md).
 
 ## Quy tắc
 1. Chỉ thêm quyết định khi Product Owner đã duyệt rõ ràng.
@@ -101,6 +101,20 @@ Sổ ghi các quyết định **đã được Product Owner duyệt**, kèm lý 
 | V8 | Capture có xác suất thành công và thất bại, có xử lý khi party đầy | Capture là vòng lặp trọng tâm, và mọi kết quả phải có đường xử lý | Khi viết đặc tả Capture | 2026-12-27 | |
 | V9 | Sinh vật dùng dữ liệu chiến đấu cố định | Chưa có XP và Leveling, đủ cho prototype | Khi làm XP và Leveling | 2026-12-27 | |
 | V10 | Save/load phải đúng sau khi khởi động lại game | Tải lại trong cùng phiên chạy có thể che lỗi | Không dự kiến | 2026-12-27 | 0005 |
+
+## Cộng tác giữa các AI
+
+| ID | Quyết định | Vì sao | Xem lại khi | Ngày duyệt | ADR |
+|---|---|---|---|---|---|
+| C1 | Claude là Primary Developer. ChatGPT là Architect, Antigravity là Visual Asset Producer và Researcher; cả hai chỉ được gọi khi cần | Tiết kiệm hạn mức, rõ trách nhiệm | Product Owner yêu cầu | 2026-12-28 | |
+| C2 | AI tạo ra sản phẩm không tự nghiệm thu | Tránh bỏ sót lỗi của chính mình | Product Owner yêu cầu | 2026-12-28 | |
+| C3 | Trao đổi qua `docs/handoffs/T-xxx/`, mỗi AI một file báo cáo. Quy trình ở [WORKFLOW](../WORKFLOW.md#ai-collaboration) | Không ghi đè nhau, dùng thư mục có sẵn | Sau task T-001 | 2026-12-28 | |
+| C4 | Mỗi task chỉ có một AI được ghi tại một thời điểm. Giới hạn số lượt trao đổi | Tránh xung đột Git và tốn hạn mức | Sau task T-001 | 2026-12-28 | |
+| C5 | `docs/decisions/` là nơi duy nhất lưu quyết định, chia nhỏ và có ID. Thiếu ngữ cảnh thì báo `MISSING_CONTEXT`, không đoán | Không có hai bản quyết định lệch nhau | Product Owner yêu cầu | 2026-12-28 | |
+| C6 | Không xóa, ghi đè, di chuyển hoặc đổi tên file hiện có nếu Product Owner chưa duyệt cụ thể. Chính sách đầy đủ ở [AGENTS.md](../../AGENTS.md) | Bảo toàn dữ liệu dự án | Product Owner yêu cầu | 2026-12-28 | |
+| C7 | Dùng CLI và gói thuê bao hiện có. Không phát sinh chi phí API nếu Product Owner chưa đồng ý | Kiểm soát chi phí | Product Owner yêu cầu | 2026-12-28 | |
+| C8 | Chỉ viết script tự động khi quy trình thủ công chứng minh có nhu cầu. Chưa dùng SQLite hoặc orchestrator | Đơn giản, không làm chậm game | Sau task T-001 | 2026-12-28 | |
+| C9 | Repository để Public | ChatGPT cần truy cập được repository | Product Owner yêu cầu | 2026-12-28 | |
 
 ## Tên và quy trình
 

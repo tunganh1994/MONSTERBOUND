@@ -15,6 +15,10 @@
 - [ ] M0-10 Update TDD, ADRs and PROGRESS.
 - [ ] M0-11 Re-run the prototype on the latest Godot 4.8.x and choose the Foundation version.
 
+### AI collaboration
+- [ ] AI-01 T-001: choose how to make the 3D model of Aris. *([task](../handoffs/T-001_aris_3d_model/task.md))*
+- [ ] AI-02 Check Codex CLI, Claude Code and Antigravity CLI on Windows with the existing plans, on a copy of the project.
+
 ### iOS — waiting for macOS/Xcode (official release target)
 - [ ] IOS-01 Get access to macOS and Xcode (own Mac or a cloud build service).
 - [ ] IOS-02 Record iPhone and iPad models and OS versions.
