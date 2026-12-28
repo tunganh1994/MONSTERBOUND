@@ -46,6 +46,8 @@
   - [ ] Bước 6: **hoãn đến khi nhân vật 3D đã duyệt có trong prototype** (G16, 2026-12-28). Khi đó đo lại đủ 12 cấu hình từ đầu và cần bản release mới. Số liệu với nhân vật 2D (2/12 cấu hình, `m0_2/android_test1/`) và với camera cũ (`m0_2/android_test1_old_camera/`) chỉ để tham khảo.
   - [ ] Bước 7 và 8: chưa bắt đầu.
 
+- Thử nghiệm ARIS-2D-001 (2026-12-28): Aris 2D trong cảnh 3D, chạy riêng tại `prototypes/aris_2d_001/`. Khung hình là hình tạm; chưa chạy trên Windows hoặc điện thoại. [Báo cáo](../handoffs/ARIS-2D-001/report.md). Chờ Product Owner đánh giá.
+
 ## Current blockers / unknowns
 - Renderer và phiên bản Godot cho Foundation chờ kết quả prototype.
 - Android minimum device tier not defined; hiện chỉ có một máy cao cấp (Redmi K100 Pro Max).
