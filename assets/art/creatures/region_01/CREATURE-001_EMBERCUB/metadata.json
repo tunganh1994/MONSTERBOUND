@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "id": "CREATURE-001",
+  "name": "EMBERCUB",
+  "display_name": "Embercub",
+  "category": "creature",
+  "region": "region_01",
+  "element": "Fire",
+  "species": "Flame Fox",
+  "personality": [
+    "Playful",
+    "Curious",
+    "Brave"
+  ],
+  "visual_style": "Cute Stylized Anime Fantasy + Cel Shading",
+  "description": "Fire-element Flame Fox creature (Region 01). Playful, curious, and brave. Concept design package supplied directly by the Product Owner (identity, turnaround, and character development sheets preserved unmodified).",
+  "package_components": {
+    "identity": "Available",
+    "turnaround": "Available",
+    "expressions": "Available",
+    "color_palette": "Available",
+    "animation_reference": "Available"
+  },
+  "color_palette": {
+    "main_orange_fur": "#FF8A1E",
+    "golden_yellow": "#FFC93C",
+    "flame_red": "#E93A1E",
+    "cream_fur": "#FFE8C8",
+    "dark_outline": "#1B2A4A",
+    "amber_eyes": "#D9820D"
+  },
+  "reference_paths": [
+    "docs/art/references/MASTER_CHARACTER_REFERENCE.png"
+  ],
+  "output_paths": {
+    "concept": [],
+    "review": [
+      "assets/art/creatures/region_01/CREATURE-001_EMBERCUB/review/CREATURE-001_EMBERCUB_identity_v01.jpg",
+      "assets/art/creatures/region_01/CREATURE-001_EMBERCUB/review/CREATURE-001_EMBERCUB_turnaround_v01.jpg",
+      "assets/art/creatures/region_01/CREATURE-001_EMBERCUB/review/CREATURE-001_EMBERCUB_development_v01.jpg"
+    ],
+    "approved": [],
+    "rejected": []
+  },
+  "files": [
+    {
+      "sheet": "Identity Sheet",
+      "filename": "CREATURE-001_EMBERCUB_identity_v01.jpg",
+      "path": "assets/art/creatures/region_01/CREATURE-001_EMBERCUB/review/CREATURE-001_EMBERCUB_identity_v01.jpg",
+      "source_filename": "photo-20261228-060016-zw759v.jpg",
+      "dimensions": "1024x1024",
+      "format": "JPEG",
+      "size_bytes": 92991,
+      "sha256": "50324161f815866562c85873970efaa83d62efb1e0375755874d5db2597511cc"
+    },
+    {
+      "sheet": "Turnaround Sheet",
+      "filename": "CREATURE-001_EMBERCUB_turnaround_v01.jpg",
+      "path": "assets/art/creatures/region_01/CREATURE-001_EMBERCUB/review/CREATURE-001_EMBERCUB_turnaround_v01.jpg",
+      "source_filename": "photo-20261228-060016-0autlg.jpg",
+      "dimensions": "1024x576",
+      "format": "JPEG",
+      "size_bytes": 69626,
+      "sha256": "7465dd2cffdd7aac5c22cd9c58b5c9e0e09bf7abf1cf4fb0954d776bb77581f0"
+    },
+    {
+      "sheet": "Character Development Sheet",
+      "filename": "CREATURE-001_EMBERCUB_development_v01.jpg",
+      "path": "assets/art/creatures/region_01/CREATURE-001_EMBERCUB/review/CREATURE-001_EMBERCUB_development_v01.jpg",
+      "source_filename": "photo-20261228-060016-c23tjd.jpg",
+      "dimensions": "1024x576",
+      "format": "JPEG",
+      "size_bytes": 119670,
+      "sha256": "9c1b6ca903952c3000109f55710c09466f71f44e750fe3b76a2b30e8de0c3a21"
+    }
+  ],
+  "approval_status": "in_review",
+  "po_approval_status": "PENDING_REVIEW",
+  "history": [
+    {
+      "date": "2026-12-28",
+      "event": "created",
+      "by": "Antigravity (PO-supplied concept package registration)",
+      "files": [
+        "assets/art/creatures/region_01/CREATURE-001_EMBERCUB/review/CREATURE-001_EMBERCUB_identity_v01.jpg",
+        "assets/art/creatures/region_01/CREATURE-001_EMBERCUB/review/CREATURE-001_EMBERCUB_turnaround_v01.jpg",
+        "assets/art/creatures/region_01/CREATURE-001_EMBERCUB/review/CREATURE-001_EMBERCUB_development_v01.jpg"
+      ],
+      "note": "Registered PO-supplied Embercub concept package (3 original JPEG sheets preserved byte-for-byte in review/). Status set to in_review / PENDING_REVIEW; awaiting explicit Product Owner approval before moving to approved/."
+    }
+  ]
+}
