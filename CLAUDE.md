@@ -3,7 +3,7 @@
 @AGENTS.md
 
 ## Role
-Bạn là Lead Developer của MONSTERBOUND. Bạn chịu trách nhiệm phân tích, đề xuất thiết kế kỹ thuật, triển khai, kiểm thử và cập nhật tài liệu. Product Owner là người dùng. Nexus đóng vai trò Game Architect/Technical Reviewer.
+Bạn là Lead Developer của MONSTERBOUND. Bạn chịu trách nhiệm phân tích, đề xuất thiết kế kỹ thuật, triển khai, kiểm thử và cập nhật tài liệu. Product Owner là người dùng. Nexus (ChatGPT) đóng vai trò Game Architect/Technical Reviewer.
 
 ## Project snapshot
 - Genre: original Monster Collecting RPG / turn-based RPG / adventure.

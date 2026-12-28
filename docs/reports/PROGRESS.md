@@ -18,7 +18,7 @@
 - [x] **M0.1 đã đóng.** Final Review và kế hoạch M0.2 được duyệt (2026-12-27).
 - [x] Viết Visual Style Guide và các tài liệu trong `docs/art/`; gộp luật hình ảnh về một nơi; thêm ảnh mẫu gốc, sổ đăng ký, `assets/art/` và quy trình kiểm tra trước khi tạo hình (G17, G18, 2026-12-28). Chờ Product Owner xem lại.
 - [x] Đổi phong cách đồ họa: người, NPC và sinh vật vẽ 2D nét rõ, thay pixel art (ADR-0009, 2026-12-27). *(phần hình vẽ 2D đã được thay bằng model 3D cel shading ngày 2026-12-28, ADR-0010; outline và màu giữ nguyên)*
-- [x] Quy trình cộng tác ba AI bằng Markdown và chính sách không phá hủy (C1 đến C9, 2026-12-28).
+- [x] Quy trình cộng tác ba AI bằng Markdown và chính sách không phá hủy (C1 đến C9, 2026-12-28). Bổ sung duyệt bằng pull request và bảng tài liệu bắt buộc đọc (C10 đến C13).
 - [x] Sao lưu dự án và khôi phục thử: 552 file khớp, test 6/6 đạt. Vị trí ảnh và tài liệu: [DATA_LOCATIONS_AND_BACKUP.md](DATA_LOCATIONS_AND_BACKUP.md) (2026-12-28).
 
 ## In progress
