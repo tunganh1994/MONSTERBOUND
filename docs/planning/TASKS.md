@@ -17,6 +17,7 @@
 
 ### AI collaboration
 - [ ] AI-01 T-001: choose how to make the 3D model of Aris. *([task](../handoffs/T-001_aris_3d_model/task.md))*
+- [ ] AI-03 T-002: check that the Aris skeleton and animations can be reused for other humanoids. *([task](../handoffs/T-002_humanoid_reuse/task.md); PART B waits for the Product Owner)*
 - [ ] AI-02 Check Codex CLI, Claude Code and Antigravity CLI on Windows with the existing plans, on a copy of the project.
 
 ### iOS — waiting for macOS/Xcode (official release target)
