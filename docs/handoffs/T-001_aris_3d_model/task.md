@@ -1,15 +1,15 @@
 # T-001: Chọn cách làm model 3D cho Aris
 
-- Trạng thái: đang làm
+- Trạng thái: chờ Product Owner
 - Người ghi hiện tại: Claude
 - Lượt đã dùng: ChatGPT 0/2, Antigravity 0/2
 
 ## Mục tiêu và tiêu chí đạt
 Chọn một cách làm model 3D có khung xương cho Aris (CHAR-001) để đưa vào prototype M0.2. Task này chỉ chọn cách làm, chưa làm model.
 
-- [ ] So sánh ít nhất ba cách: tự dựng, công cụ tạo model từ ảnh, thuê artist.
-- [ ] Mỗi cách có chi phí, công sức, giấy phép sử dụng thương mại, và khả năng dùng lại chuyển động đã duyệt.
-- [ ] Có một khuyến nghị và một cách kiểm tra nhỏ trước khi làm thật.
+- [x] So sánh ít nhất ba cách: tự dựng, công cụ tạo model từ ảnh, thuê artist.
+- [x] Mỗi cách có chi phí, công sức, giấy phép sử dụng thương mại, và khả năng dùng lại chuyển động đã duyệt.
+- [x] Có một khuyến nghị và một cách kiểm tra nhỏ trước khi làm thật.
 
 ## Quyết định liên quan
 Nội dung đầy đủ ở [Decision Register](../../decisions/DECISION_REGISTER.md).
@@ -35,8 +35,7 @@ Theo báo cáo của Claude khi làm chuyển động G19, chưa đo lại trong
 - Animation trong file GLB: đứng yên 3,0 giây, đi 0,60 giây. Code Godot xử lý xoay người và giữ bàn chân.
 - Model dùng bộ xương khác phải gắn lại xương và kiểm tra lại lỗi trượt chân.
 - Model tạm có khoảng 63.000 tam giác, chưa từng được đo trên điện thoại.
-
-Claude đang làm một mẫu thử cho cách "tự dựng". Kết quả sẽ được thêm vào đây.
+- Bản Aris tự dựng có 64.376 tam giác, cùng 27 xương, chưa đo trên điện thoại. Chưa đưa vào repo, chờ Product Owner xem.
 
 ## Ngoài phạm vi
 Sinh vật, NPC, gameplay, cài công cụ, mua dịch vụ.
@@ -45,5 +44,8 @@ Sinh vật, NPC, gameplay, cài công cụ, mua dịch vụ.
 Chưa có. Ngoại hình Aris đã được duyệt (G20).
 
 ## Tổng hợp
+Báo cáo: [claude_report.md](claude_report.md). ChatGPT và Antigravity chưa được gọi.
+
+Khuyến nghị: dùng bản tự dựng cho prototype nếu Product Owner chấp nhận ngoại hình. Nếu chưa đạt, thử Tripo Pro một tháng. Thuê artist chỉ xem xét cho bản phát hành.
 
 ## Quyết định của Product Owner
