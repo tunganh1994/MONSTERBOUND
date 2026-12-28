@@ -3,19 +3,18 @@
 ## Roles
 - Product Owner (you): approves scope, priorities and major decisions.
 - Nexus: product/game/technical architecture, specification and review. Nexus is ChatGPT in the Architect role.
-- Claude Code: repository inspection, implementation, tests and documentation updates.
+- Claude Code: Lead Developer. Repository inspection, implementation, Godot integration, tests and documentation updates.
+- Antigravity: Art Production.
 
 ## AI collaboration
 
-- Claude: Primary Developer. Analysis, code, tests, documentation and the summary of each task.
-- ChatGPT: Architect, called only when needed.
-- Antigravity: Visual Asset Producer and Researcher. It does not accept its own work.
+What Claude and Antigravity may and may not do is in [AGENTS.md](../AGENTS.md#roles-and-boundaries-c14-c15). ChatGPT is the Architect, called only when needed. No agent accepts its own work.
 
 | Work | Claude | ChatGPT | Antigravity | Review rounds |
 |---|---|---|---|---|
 | Small bug, ordinary code, documentation | Does it | No | No | 0 |
 | Architecture, data model, save format | Proposes and does it | Reviews | No | 1, at most 2 |
-| Creating or changing images | Reviews with the Style Guide checklist | No | Does it | 1 |
+| Creating or changing images, 3D models, textures, rigs, animation assets | Checks it with the Style Guide checklist and in Godot; integrates it after approval | No | Does it | 1 |
 | Choosing a tool or method | Summarizes | If it affects architecture | Researches | 1 |
 | Before a release | Does it and tests | Reviews | If visuals changed | 1 |
 

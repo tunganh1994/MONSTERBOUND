@@ -107,7 +107,7 @@ Sổ ghi các quyết định **đã được Product Owner duyệt**, kèm lý 
 
 | ID | Quyết định | Vì sao | Xem lại khi | Ngày duyệt | ADR |
 |---|---|---|---|---|---|
-| C1 | Claude là Primary Developer. ChatGPT là Architect, Antigravity là Visual Asset Producer và Researcher; cả hai chỉ được gọi khi cần | Tiết kiệm hạn mức, rõ trách nhiệm | Product Owner yêu cầu | 2026-12-28 | |
+| C1 | Claude là Primary Developer. ChatGPT là Architect, Antigravity là Visual Asset Producer và Researcher; cả hai chỉ được gọi khi cần. *Phần vai trò của Claude và Antigravity được thay bởi C14* | Tiết kiệm hạn mức, rõ trách nhiệm | Product Owner yêu cầu | 2026-12-28 | |
 | C2 | AI tạo ra sản phẩm không tự nghiệm thu | Tránh bỏ sót lỗi của chính mình | Product Owner yêu cầu | 2026-12-28 | |
 | C3 | Trao đổi qua `docs/handoffs/T-xxx/`, mỗi AI một file báo cáo. Quy trình ở [WORKFLOW](../WORKFLOW.md#ai-collaboration) | Không ghi đè nhau, dùng thư mục có sẵn | Sau task T-001 | 2026-12-28 | |
 | C4 | Mỗi task chỉ có một AI được ghi tại một thời điểm. Giới hạn số lượt trao đổi | Tránh xung đột Git và tốn hạn mức | Sau task T-001 | 2026-12-28 | |
@@ -120,6 +120,8 @@ Sổ ghi các quyết định **đã được Product Owner duyệt**, kèm lý 
 | C11 | Không dùng `ai_state` ở MVP. Lời duyệt cho việc ngoài repo ghi trong `task.md` | Tránh nguồn trạng thái thứ hai mà ChatGPT không đọc được | Quy trình thủ công thực sự bất tiện | 2026-12-28 | |
 | C12 | Bảng loại task và tài liệu bắt buộc đọc nằm trong [WORKFLOW](../WORKFLOW.md#required-reading-by-task-type), không tạo `ROUTING.md` | Một nơi để cập nhật, tiết kiệm token | Product Owner yêu cầu | 2026-12-28 | |
 | C13 | Nexus là ChatGPT trong vai trò Architect | Hai tên cho cùng một vai trò dễ gây nhầm | Product Owner yêu cầu | 2026-12-28 | |
+| C14 | Claude Code là Lead Developer: code, Godot và tích hợp asset, không tạo hoặc thay thế asset hình ảnh, model 3D, texture, rig hay animation. Antigravity phụ trách Art Production, gồm cả model 3D nếu công cụ hỗ trợ; nếu không đủ công cụ thì báo giới hạn và đề xuất pipeline khác. Chi tiết ở [AGENTS.md](../../AGENTS.md#roles-and-boundaries-c14-c15) | Hai bên đang chồng lấn việc tạo nhân vật 3D | Product Owner yêu cầu | 2026-12-28 | |
+| C15 | Duyệt asset chỉ có hiệu lực với đúng asset được nêu. Duyệt bản 2D không phải là duyệt bản 3D, và không cho phép làm các asset liên quan. Product Owner duyệt mỹ thuật và nghiệm thu trong game | Tránh tự mở rộng phạm vi | Product Owner yêu cầu | 2026-12-28 | |
 
 ## Tên và quy trình
 
