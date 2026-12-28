@@ -91,25 +91,25 @@ Không bổ sung `figure_px` hoặc `cycle_length`: template nêu đây là trư
 
 ## 2. Bàn giao (Antigravity)
 
-- **File và SHA-256:**
-  - `assets/art/effects/shared/FX-001_FOOT_DUST/review/FX-001_FOOT_DUST_footstep_dust_sheet_v01.png` (`1152×128` px, PNG RGBA 8-bit, `24,846` B, SHA-256: `17326a4984333b0ebd333af405e1f1e3a43308c6c3cfdfab76f64fa0eda6042b`)
-  - `assets/art/effects/shared/FX-001_FOOT_DUST/review/FX-001_FOOT_DUST_footstep_dust_sheet_v01.json` (manifest)
-  - `assets/art/effects/shared/FX-001_FOOT_DUST/metadata.json` (`approval_status: "in_review"`)
-  - Đã cập nhật `docs/art/ENVIRONMENT_ASSET_REGISTRY.md` (đăng ký `FX-001`).
-- **Commit / nhánh:** nhánh `antigravity/t-004-fx-001-foot-dust-v01` (tạo từ `nexus/fx-001-foot-dust-spec` tại `0f7d169`), nộp qua Pull Request vào `claude/project-thread-g454ap`.
-- **Công cụ và nguồn hình:** Vẽ nguyên bản hoàn toàn bằng Python 3.12 + Pillow 13.0.0 (supersampling 4× rồi hạ về 1× với cạnh cứng hard-edge alpha), màu bám bảng màu Style Guide (`#1A0E10` outline, `#F4E9D3` cream base, `#D4C3A8` warm cel shadow). Không dùng ảnh bên thứ ba, không AI watermark.
-- **Tự kiểm tra K1 đến K10 *(chưa phải nghiệm thu — chờ Claude review)*:**
-  - **K1:** Đạt — PNG RGBA 8-bit, sRGB, nền trong suốt thật, straight alpha nhị phân `{0, 255}`, RGB của pixel `alpha=0` bằng `(0,0,0)`. Không nền caro, không chữ, không watermark.
-  - **K2:** Đạt — `1152×128` px = `6 × 192` rộng × `1 × 128` cao; cạnh ô chia hết cho 4; ≤ 4096 px.
-  - **K3:** Đạt — Khoảng cách tối thiểu tới mép ô trong cả 6 frame: Frame 0 `(62/62/88/14)`, Frame 1 `(40/40/59/14)`, Frame 2 `(24/24/42/15)`, Frame 3 `(20/20/45/23)`, Frame 4 `(19/19/45/34)`, Frame 5 `(21/21/69/44)` px (tất cả ≥ 4 px, không lấn ô).
-  - **K4:** Đạt — Mọi frame căn đối xứng tuyệt đối theo `origin_x = 96` (`center_x = 95.5`), đường chân `baseline_px = 112` (Frame 0–1 có nét viền dưới `y = 113`, lệch 1 px đúng ngưỡng).
-  - **K5:** Đạt — Đủ 6 frame đúng diễn tiến một lần (`emerge → inflate → peak → separate → shrink → nearly dissipated`), `loop = false`.
-  - **K6:** Đạt — Không vẽ bóng trên đất, không ánh sáng theo giờ trong ngày, không glow/painterly.
-  - **K7:** Không áp dụng (hiệu ứng đối xứng dùng chung 4 hướng).
-  - **K8:** Đạt — Đã kiểm tra trực quan trên nền tối (`#20242E`), nền sáng (`#F5F7FA`) và nền cỏ xanh (`#71B838`): không quầng sáng, không viền trắng.
-  - **K9:** Đạt — Đúng quy ước tên, có manifest cùng tên, đã cập nhật `metadata.json` và `ENVIRONMENT_ASSET_REGISTRY.md`.
-  - **K10:** Đạt — Nguồn vẽ nguyên bản 100%, dùng thương mại an toàn, không chứa thông tin cá nhân.
-- **Từ vòng 2, danh sách ô đã đổi:** Không áp dụng (vòng bàn giao đầu tiên, `v01`).
+### Phiên bản `v02` (Thiết kế lại — đang trình duyệt `READY_FOR_REVIEW`)
+- **Lý do tạo `v02`:** `v01` bị PO từ chối về mặt thị giác (trông giống đá/bóng kem, viền đen dày, đối xứng). `v01` vẫn được giữ nguyên trong `review/` để đối chiếu cho đến khi PO quyết định.
+- **File bàn giao và SHA-256 (`review/`):**
+  - Sprite sheet: `FX-001_FOOT_DUST_footstep_dust_sheet_v02.png` (`1152×128` px, PNG RGBA 8-bit straight alpha, `28,584` B, SHA-256: `125f2133fe79dc2e9dc86610f7e9cd562dcaa3aeed1e3be0617334460e3a270e`)
+  - Manifest: `FX-001_FOOT_DUST_footstep_dust_sheet_v02.json` (`15 FPS`, `loop: false`, `origin_x: 96`, `baseline_px: 112`)
+  - 6 PNG frame rời (`192×128` px RGBA):
+    - `FX-001_FOOT_DUST_footstep_dust_frame_01_v02.png` (`2,298` B, SHA-256: `38fef259fa6a7056b01719ba2341fcfe03dda45d4e5f4c20b532368b4b657a23`)
+    - `FX-001_FOOT_DUST_footstep_dust_frame_02_v02.png` (`5,793` B, SHA-256: `60ee19c3d4915d53f9e6e7cbeb40d2065c9ccc8df0e14f68ff1695d284942178`)
+    - `FX-001_FOOT_DUST_footstep_dust_frame_03_v02.png` (`9,169` B, SHA-256: `bcea49af63db162cf76cc7c300ef7bcabcdcdb6fd89da4857f6eae016ecc0096`)
+    - `FX-001_FOOT_DUST_footstep_dust_frame_04_v02.png` (`7,521` B, SHA-256: `9d3414be5c24f7aa4f332e879908bfbb75709c2d8e4fed06bc2205d8d21c6d5b`)
+    - `FX-001_FOOT_DUST_footstep_dust_frame_05_v02.png` (`3,900` B, SHA-256: `ccfd609ec2cc9a847ab644f931d9e5116b17eb79d944e0d81d69c3aaf959d38b`)
+    - `FX-001_FOOT_DUST_footstep_dust_frame_06_v02.png` (`175` B, rỗng trong suốt hoàn toàn — tan hết không còn dư lượng, SHA-256: `ecb776a99ba0f7c8c013d795f6942f6f903aaa2d25e0fb11d3a9ccb0e543988d`)
+- **Công cụ & bảng màu `v02`:** Python 3.12 + Pillow 13.0.0 (supersampling 4×, bụi phẳng hữu cơ bất đối xứng, dải bụi mờ mềm & hạt bay tự nhiên). Màu đất/beige ấm cel-shaded nhẹ: `#F8EFDC`, `#E2CDAB`, `#B69670`, viền đất mỏng nhẹ `#8C6E4E` (không viền đen dày, không glow, không bóng đất).
+- **Tự kiểm tra `v02` *(chưa phải nghiệm thu — chờ Claude review & PO duyệt)*:**
+  - `K1` Đạt: PNG RGBA 8-bit, sRGB, straight alpha mềm `0..255` sạch, không nền màu, không crosshair/chữ/watermark.
+  - `K2` Đạt: `1152×128` px (`6×1` ô `192×128` px).
+  - `K3–K4` Đạt: Cả 5 frame có nội dung đều cách mép ô ≥ `7 px`, căn quanh gốc `(96, 112)`; Frame 6 trong suốt hoàn toàn.
+  - `K5–K6, K8–K10` Đạt: Kiểm tra trực quan đạt trên nền tối, nền cỏ xanh sáng (`#71B838`), nền sáng và ở kích thước gameplay thực tế cạnh Aris (`ARIS-2D-001/scene.png`).
+- **Bản đối chiếu `v01` (đã giữ nguyên, không xóa):** `FX-001_FOOT_DUST_footstep_dust_sheet_v01.png` (`24,846` B, SHA-256: `17326a4984333b0ebd333af405e1f1e3a43308c6c3cfdfab76f64fa0eda6042b`) + manifest `v01`.
 
 ## 3. Asset Review Report (Claude)
 
