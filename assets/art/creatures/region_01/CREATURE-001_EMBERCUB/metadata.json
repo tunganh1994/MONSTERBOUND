@@ -13,13 +13,15 @@
     "Brave"
   ],
   "visual_style": "Cute Stylized Anime Fantasy + Cel Shading",
-  "description": "Fire-element Flame Fox creature (Region 01). Playful, curious, and brave. Concept design package supplied directly by the Product Owner (identity, turnaround, and character development sheets preserved unmodified).",
+  "description": "Fire-element Flame Fox creature (Region 01). Playful, curious, and brave. Features flame-shaped head tuft, red forehead and teardrop cheek markings, fluffy cream chest ruff with flame-red outer tips, four cream-colored paws, large amber eyes, and a sculpted layered flame tail with cream base ruff.",
   "package_components": {
-    "identity": "Available",
-    "turnaround": "Available",
-    "expressions": "Available",
-    "color_palette": "Available",
-    "animation_reference": "Available"
+    "front_view": "In review (CREATURE-001_EMBERCUB_front_v02.png — PENDING_REVIEW)",
+    "three_quarter_view": "Missing (pending front_v02 PO approval)",
+    "side_view": "Missing (pending front_v02 PO approval)",
+    "back_view": "Missing (pending front_v02 PO approval)",
+    "expressions": "Missing (pending front_v02 PO approval)",
+    "animation_reference": "Missing (pending front_v02 PO approval)",
+    "color_palette": "Available (6 HEX values preserved)"
   },
   "color_palette": {
     "main_orange_fur": "#FF8A1E",
@@ -30,48 +32,27 @@
     "amber_eyes": "#D9820D"
   },
   "reference_paths": [
-    "docs/art/references/MASTER_CHARACTER_REFERENCE.png"
+    "docs/art/references/MASTER_CHARACTER_REFERENCE.png",
+    "assets/art/characters/region_01/CHAR-001_ARIS/approved/CHAR-001_ARIS_front_v01.png"
   ],
   "output_paths": {
     "concept": [],
     "review": [
-      "assets/art/creatures/region_01/CREATURE-001_EMBERCUB/review/CREATURE-001_EMBERCUB_identity_v01.jpg",
-      "assets/art/creatures/region_01/CREATURE-001_EMBERCUB/review/CREATURE-001_EMBERCUB_turnaround_v01.jpg",
-      "assets/art/creatures/region_01/CREATURE-001_EMBERCUB/review/CREATURE-001_EMBERCUB_development_v01.jpg"
+      "assets/art/creatures/region_01/CREATURE-001_EMBERCUB/review/CREATURE-001_EMBERCUB_front_v02.png"
     ],
     "approved": [],
     "rejected": []
   },
   "files": [
     {
-      "sheet": "Identity Sheet",
-      "filename": "CREATURE-001_EMBERCUB_identity_v01.jpg",
-      "path": "assets/art/creatures/region_01/CREATURE-001_EMBERCUB/review/CREATURE-001_EMBERCUB_identity_v01.jpg",
-      "source_filename": "photo-20261228-060016-zw759v.jpg",
+      "sheet": "Full-Body Front View (v02)",
+      "filename": "CREATURE-001_EMBERCUB_front_v02.png",
+      "path": "assets/art/creatures/region_01/CREATURE-001_EMBERCUB/review/CREATURE-001_EMBERCUB_front_v02.png",
       "dimensions": "1024x1024",
-      "format": "JPEG",
-      "size_bytes": 92991,
-      "sha256": "50324161f815866562c85873970efaa83d62efb1e0375755874d5db2597511cc"
-    },
-    {
-      "sheet": "Turnaround Sheet",
-      "filename": "CREATURE-001_EMBERCUB_turnaround_v01.jpg",
-      "path": "assets/art/creatures/region_01/CREATURE-001_EMBERCUB/review/CREATURE-001_EMBERCUB_turnaround_v01.jpg",
-      "source_filename": "photo-20261228-060016-0autlg.jpg",
-      "dimensions": "1024x576",
-      "format": "JPEG",
-      "size_bytes": 69626,
-      "sha256": "7465dd2cffdd7aac5c22cd9c58b5c9e0e09bf7abf1cf4fb0954d776bb77581f0"
-    },
-    {
-      "sheet": "Character Development Sheet",
-      "filename": "CREATURE-001_EMBERCUB_development_v01.jpg",
-      "path": "assets/art/creatures/region_01/CREATURE-001_EMBERCUB/review/CREATURE-001_EMBERCUB_development_v01.jpg",
-      "source_filename": "photo-20261228-060016-c23tjd.jpg",
-      "dimensions": "1024x576",
-      "format": "JPEG",
-      "size_bytes": 119670,
-      "sha256": "9c1b6ca903952c3000109f55710c09466f71f44e750fe3b76a2b30e8de0c3a21"
+      "format": "PNG",
+      "size_bytes": 978848,
+      "sha256": "457fe7bafe5b6b3ccd28103ac053482ef740f0484f0ce0a47c7dfcaaa912b20e",
+      "status": "PENDING_REVIEW"
     }
   ],
   "approval_status": "in_review",
@@ -81,12 +62,24 @@
       "date": "2026-12-28",
       "event": "created",
       "by": "Antigravity (PO-supplied concept package registration)",
+      "files": [],
+      "note": "Initial registration of PO-supplied v01 concept package (3 JPEG sheets)."
+    },
+    {
+      "date": "2026-12-28",
+      "event": "rejected",
+      "by": "Product Owner",
+      "files": [],
+      "note": "Deleted all 3 failed v01 files (identity_v01.jpg, turnaround_v01.jpg, development_v01.jpg) per explicit PO approval after Quality Audit (Meta AI watermark, low-res compound sheets, anatomy/tail defects). Design description and 6 HEX color values preserved."
+    },
+    {
+      "date": "2026-12-28",
+      "event": "submitted",
+      "by": "Antigravity (generate_image)",
       "files": [
-        "assets/art/creatures/region_01/CREATURE-001_EMBERCUB/review/CREATURE-001_EMBERCUB_identity_v01.jpg",
-        "assets/art/creatures/region_01/CREATURE-001_EMBERCUB/review/CREATURE-001_EMBERCUB_turnaround_v01.jpg",
-        "assets/art/creatures/region_01/CREATURE-001_EMBERCUB/review/CREATURE-001_EMBERCUB_development_v01.jpg"
+        "assets/art/creatures/region_01/CREATURE-001_EMBERCUB/review/CREATURE-001_EMBERCUB_front_v02.png"
       ],
-      "note": "Registered PO-supplied Embercub concept package (3 original JPEG sheets preserved byte-for-byte in review/). Status set to in_review / PENDING_REVIEW; awaiting explicit Product Owner approval before moving to approved/."
+      "note": "Generated clean v02 full-body front view (1024x1024 PNG, 978,848 B, SHA-256 457fe7bafe5b6b3ccd28103ac053482ef740f0484f0ce0a47c7dfcaaa912b20e) inspired by original Embercub concept and styled to MONSTERBOUND official references. All 4 cream paws visible, dark navy outlines (#1B2A4A), flat #E7EAEF background, zero watermark, zero ground shadow, zero glow/painterly effects. Status PENDING_REVIEW; awaiting explicit PO approval before generating additional views."
     }
   ]
 }

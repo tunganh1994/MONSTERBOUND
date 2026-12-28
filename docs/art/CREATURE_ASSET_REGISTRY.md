@@ -18,15 +18,20 @@ One row per asset. Visual rules are in [MONSTERBOUND_VISUAL_STYLE_GUIDE.md](MONS
 - **Approval Status:** `in_review` (`PENDING_REVIEW` — awaiting explicit Product Owner approval; nothing in `approved/`)
 - **Metadata:** [`metadata.json`](../../assets/art/creatures/region_01/CREATURE-001_EMBERCUB/metadata.json)
 
-### Supplied Concept Package Files (`review/`, unmodified originals)
+### Current Asset Files (`review/`)
 
-| Sheet | Covers | Filename | Repository Path | Resolution & Size | Status |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| Identity Sheet | Identity (Available) | `CREATURE-001_EMBERCUB_identity_v01.jpg` | [`assets/art/creatures/region_01/CREATURE-001_EMBERCUB/review/CREATURE-001_EMBERCUB_identity_v01.jpg`](../../assets/art/creatures/region_01/CREATURE-001_EMBERCUB/review/CREATURE-001_EMBERCUB_identity_v01.jpg) | `1024×1024` JPEG (`92,991` B) | `in_review` (`PENDING_REVIEW`) |
-| Turnaround Sheet | Turnaround — Front, 3/4, Side, Back (Available) | `CREATURE-001_EMBERCUB_turnaround_v01.jpg` | [`assets/art/creatures/region_01/CREATURE-001_EMBERCUB/review/CREATURE-001_EMBERCUB_turnaround_v01.jpg`](../../assets/art/creatures/region_01/CREATURE-001_EMBERCUB/review/CREATURE-001_EMBERCUB_turnaround_v01.jpg) | `1024×576` JPEG (`69,626` B) | `in_review` (`PENDING_REVIEW`) |
-| Character Development Sheet | Expressions (6), Color Palette (6 HEX), Animation Reference (5 poses) (Available) | `CREATURE-001_EMBERCUB_development_v01.jpg` | [`assets/art/creatures/region_01/CREATURE-001_EMBERCUB/review/CREATURE-001_EMBERCUB_development_v01.jpg`](../../assets/art/creatures/region_01/CREATURE-001_EMBERCUB/review/CREATURE-001_EMBERCUB_development_v01.jpg) | `1024×576` JPEG (`119,670` B) | `in_review` (`PENDING_REVIEW`) |
+| Sheet | Filename | Repository Path | Resolution & Size | Status |
+| :--- | :--- | :--- | :--- | :--- |
+| Full-Body Front View (v02) | `CREATURE-001_EMBERCUB_front_v02.png` | [`assets/art/creatures/region_01/CREATURE-001_EMBERCUB/review/CREATURE-001_EMBERCUB_front_v02.png`](../../assets/art/creatures/region_01/CREATURE-001_EMBERCUB/review/CREATURE-001_EMBERCUB_front_v02.png) | `1024×1024` PNG (`978,848` B) | `in_review` (`PENDING_REVIEW`) |
+| Three-Quarter View | — | — | — | `missing` *(awaiting `front_v02` PO approval)* |
+| Side View | — | — | — | `missing` *(awaiting `front_v02` PO approval)* |
+| Back View | — | — | — | `missing` *(awaiting `front_v02` PO approval)* |
+| Expression Sheet | — | — | — | `missing` *(awaiting `front_v02` PO approval)* |
+| Animation Reference | — | — | — | `missing` *(awaiting `front_v02` PO approval)* |
 
-### Color Palette (from Character Development Sheet)
+> **Cleanup note (2026-12-28):** Failed v01 files (`CREATURE-001_EMBERCUB_identity_v01.jpg`, `turnaround_v01.jpg`, `development_v01.jpg`) were deleted per explicit PO approval following Quality Audit; design identity and 6 HEX palette below are preserved.
+
+### Color Palette (Preserved 6 HEX Values)
 
 | Swatch Name | HEX |
 | :--- | :--- |
