@@ -4,7 +4,7 @@ Dành cho Product Owner, ChatGPT, Claude và Antigravity. Kiểm tra ngày 2026-
 
 - **Repository:** `tunganh1994/MONSTERBOUND` (Public).
 - **Nhánh dùng chung và mới nhất:** `claude/project-thread-g454ap`. Nhánh mặc định trên GitHub cũ hơn, đừng đọc nhầm.
-- **Thư mục trên máy của Product Owner** không phải là bản Git. Prototype hiện chỉ có ở đó.
+- **Thư mục trên máy của Product Owner** không phải là bản Git.
 
 ## 1. Đã sao lưu và khôi phục thử
 
@@ -31,8 +31,8 @@ Không nằm trong bản sao lưu: bộ công cụ phát triển và khóa ký �
 | Embercub, CREATURE-001: front v02 và v03 | [`.../CREATURE-001_EMBERCUB/review/`](../../assets/art/creatures/region_01/CREATURE-001_EMBERCUB/review/) | Chờ duyệt | Có |
 | Ảnh tham khảo ban đầu | [`docs/design/visual_references/`](../design/visual_references/) | Tham khảo | Có |
 | Cinderkit (pixel art cũ) | [`docs/design/cinderkit/`](../design/cinderkit/) | Không phải mẫu phong cách, chưa quyết định giữ hay vẽ lại | Có |
-| Hình tạm của prototype | `assets/placeholder/` | Tạm, không phải art chính thức | **Chưa** |
-| Ảnh chụp và số đo M0.2 | `docs/reports/m0_2/` | Báo cáo kỹ thuật | **Chưa** |
+| Hình tạm của prototype | `assets/placeholder/` | Tạm, không phải art chính thức | Có |
+| Ảnh chụp và số đo M0.2 | `docs/reports/m0_2/` | Báo cáo kỹ thuật | Có |
 
 Ảnh mẫu nhân vật có một quả bóng đỏ trắng. Không vẽ lại chi tiết này (Style Guide, mục 1.3).
 
@@ -55,7 +55,7 @@ Trạng thái chính xác của từng ảnh: [Character Registry](../art/CHARAC
 
 ## 4. Code
 
-Prototype Godot M0.2 (`project.godot`, `scenes/`, `scripts/`, `shaders/`, `tests/`, `tools/`, `addons/gut/`) **chưa có trên GitHub**. AI chỉ đọc GitHub chưa xem được code này, nên không được kết luận là dự án chưa có prototype.
+Prototype Godot M0.2 (`project.godot`, `scenes/`, `scripts/`, `shaders/`, `tests/`, `tools/`, `addons/gut/`) nằm ở thư mục gốc của repository. Đây là bản chụp từ máy của Product Owner ngày 2026-12-28; hai script trong `tools/benchmark/` nhận đường dẫn công cụ và khóa ký qua tham số thay vì ghi sẵn. Prototype vẫn dùng nhân vật 2D tạm.
 
 ## 5. Việc cần ChatGPT và Antigravity lưu ý
 
