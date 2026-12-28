@@ -15,12 +15,12 @@
   "visual_style": "Cute Stylized Anime Fantasy + Cel Shading",
   "description": "Fire-element Flame Fox creature (Region 01). Playful, curious, and brave. Features flame-shaped head tuft, red forehead and teardrop cheek markings, fluffy cream chest ruff with flame-red outer tips, four cream-colored paws, large amber eyes, and a sculpted layered flame tail with cream base ruff.",
   "package_components": {
-    "front_view": "In review (CREATURE-001_EMBERCUB_front_v02.png — PENDING_REVIEW)",
-    "three_quarter_view": "Missing (pending front_v02 PO approval)",
-    "side_view": "Missing (pending front_v02 PO approval)",
-    "back_view": "Missing (pending front_v02 PO approval)",
-    "expressions": "Missing (pending front_v02 PO approval)",
-    "animation_reference": "Missing (pending front_v02 PO approval)",
+    "front_view": "In review (CREATURE-001_EMBERCUB_front_v03.png — PENDING_REVIEW; v02 kept for comparison)",
+    "three_quarter_view": "Missing (pending front_v03 PO approval)",
+    "side_view": "Missing (pending front_v03 PO approval)",
+    "back_view": "Missing (pending front_v03 PO approval)",
+    "expressions": "Missing (pending front_v03 PO approval)",
+    "animation_reference": "Missing (pending front_v03 PO approval)",
     "color_palette": "Available (6 HEX values preserved)"
   },
   "color_palette": {
@@ -38,20 +38,31 @@
   "output_paths": {
     "concept": [],
     "review": [
-      "assets/art/creatures/region_01/CREATURE-001_EMBERCUB/review/CREATURE-001_EMBERCUB_front_v02.png"
+      "assets/art/creatures/region_01/CREATURE-001_EMBERCUB/review/CREATURE-001_EMBERCUB_front_v02.png",
+      "assets/art/creatures/region_01/CREATURE-001_EMBERCUB/review/CREATURE-001_EMBERCUB_front_v03.png"
     ],
     "approved": [],
     "rejected": []
   },
   "files": [
     {
-      "sheet": "Full-Body Front View (v02)",
+      "sheet": "Full-Body Front View (v02 — comparison reference)",
       "filename": "CREATURE-001_EMBERCUB_front_v02.png",
       "path": "assets/art/creatures/region_01/CREATURE-001_EMBERCUB/review/CREATURE-001_EMBERCUB_front_v02.png",
       "dimensions": "1024x1024",
       "format": "PNG",
       "size_bytes": 978848,
       "sha256": "457fe7bafe5b6b3ccd28103ac053482ef740f0484f0ce0a47c7dfcaaa912b20e",
+      "status": "SUPERSEDED_KEPT_FOR_COMPARISON"
+    },
+    {
+      "sheet": "Full-Body Front View (v03 — anatomy revision)",
+      "filename": "CREATURE-001_EMBERCUB_front_v03.png",
+      "path": "assets/art/creatures/region_01/CREATURE-001_EMBERCUB/review/CREATURE-001_EMBERCUB_front_v03.png",
+      "dimensions": "1024x1024",
+      "format": "PNG",
+      "size_bytes": 1091081,
+      "sha256": "14d2797fad8b7c753980ed5404d0492c0a02b683b7314c54f9fc7bb2797822bf",
       "status": "PENDING_REVIEW"
     }
   ],
@@ -80,6 +91,15 @@
         "assets/art/creatures/region_01/CREATURE-001_EMBERCUB/review/CREATURE-001_EMBERCUB_front_v02.png"
       ],
       "note": "Generated clean v02 full-body front view (1024x1024 PNG, 978,848 B, SHA-256 457fe7bafe5b6b3ccd28103ac053482ef740f0484f0ce0a47c7dfcaaa912b20e) inspired by original Embercub concept and styled to MONSTERBOUND official references. All 4 cream paws visible, dark navy outlines (#1B2A4A), flat #E7EAEF background, zero watermark, zero ground shadow, zero glow/painterly effects. Status PENDING_REVIEW; awaiting explicit PO approval before generating additional views."
+    },
+    {
+      "date": "2026-12-28",
+      "event": "revised",
+      "by": "Antigravity (generate_image)",
+      "files": [
+        "assets/art/creatures/region_01/CREATURE-001_EMBERCUB/review/CREATURE-001_EMBERCUB_front_v03.png"
+      ],
+      "note": "Part A anatomy revision: narrowed hips by 19.4% (392px -> 316px) and hind-paw stance width by 29.8% (426px -> 299px) symmetrically closer to body axis with straight forward-pointing hind paws; head, ears, amber eyes, head flame tuft, chest ruff, flame tail, and 6 HEX palette preserved 100% identically to v02. v02 kept untouched for comparison. Status PENDING_REVIEW; awaiting explicit PO approval."
     }
   ]
 }
