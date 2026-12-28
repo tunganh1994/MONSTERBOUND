@@ -16,7 +16,7 @@ One record per character. Visual rules are in [MONSTERBOUND_VISUAL_STYLE_GUIDE.m
 | # | Item | Status | File or note |
 | :--- | :--- | :--- | :--- |
 | 1–4 | ID, name, role, region | approved | See overview. The region comes from the Product Owner's folder example |
-| 5 | Identity reference | supplied by Product Owner | [`MASTER_CHARACTER_REFERENCE.png`](references/MASTER_CHARACTER_REFERENCE.png) |
+| 5 | Identity reference | supplied by Product Owner | The v01 sheets below were made from [`MASTER_CHARACTER_REFERENCE_v01.png`](references/archive/MASTER_CHARACTER_REFERENCE_v01.png). New drawings also use the current [`MASTER_CHARACTER_REFERENCE.png`](references/MASTER_CHARACTER_REFERENCE.png) for body shape |
 | 6 | Full-body front view | approved | [`CHAR-001_ARIS_front_v01.png`](../../assets/art/characters/region_01/CHAR-001_ARIS/approved/CHAR-001_ARIS_front_v01.png) (`832×1248` PNG; approved by Product Owner 2026-12-28) |
 | 7 | Three-quarter view | approved | [`CHAR-001_ARIS_three_quarter_v01.png`](../../assets/art/characters/region_01/CHAR-001_ARIS/approved/CHAR-001_ARIS_three_quarter_v01.png) (`832×1248` PNG; approved by Product Owner 2026-12-28) |
 | 8 | Side view | approved | [`CHAR-001_ARIS_side_v01.png`](../../assets/art/characters/region_01/CHAR-001_ARIS/approved/CHAR-001_ARIS_side_v01.png) (`832×1248` PNG; exact right-facing profile, approved by Product Owner 2026-12-28) |
@@ -25,7 +25,10 @@ One record per character. Visual rules are in [MONSTERBOUND_VISUAL_STYLE_GUIDE.m
 | 11 | Outfit and accessory sheet | approved | [`CHAR-001_ARIS_outfit_v01.png`](../../assets/art/characters/region_01/CHAR-001_ARIS/approved/CHAR-001_ARIS_outfit_v01.png) (`1248×832` PNG; 6 isolated pieces, satchel closed, approved by Product Owner 2026-12-28) |
 | 12 | Color palette | approved | Below |
 | 13 | Asset metadata | approved | [`metadata.json`](../../assets/art/characters/region_01/CHAR-001_ARIS/metadata.json) |
-| 14 | Approval status | approved | Complete 2D character reference package (6 sheets) approved by Product Owner 2026-12-28; ready for 3D cel-shaded model production (ADR-0010) |
+| 14 | Approval status | approved | Complete 2D character reference package (6 sheets) approved by Product Owner 2026-12-28; new production is 2D sprites first (G23) |
+| 15 | Views with the new proportions (about 2.5 heads, G25) | missing | Front, three-quarter, back, right and left, by Antigravity. [Draft brief](../handoffs/ARIS-2D-001/antigravity_brief.md), not assigned yet |
+
+> **Proportions:** the approved v01 sheets show Aris about 4 heads tall. They stay approved for his face, hair, clothing, accessories and colours. New drawings use about 2.5 heads ([guide, section 1.4](MONSTERBOUND_VISUAL_STYLE_GUIDE.md#14-reference-b-and-the-approved-aris-sheets)).
 
 ### Identity traits (Aris only)
 
@@ -34,11 +37,11 @@ One record per character. Visual rules are in [MONSTERBOUND_VISUAL_STYLE_GUIDE.m
 - Teal explorer jacket with cream rolled cuffs; cream shirt; brown belt with a gold square buckle.
 - Navy trousers with a cream patch on his right knee.
 - Brown boots with orange cuffs and cream soles.
-- Brown crossbody satchel on his right hip, strap over his left shoulder. **Closed:** the red-and-white ball in the reference must not be reproduced (guide section 1.3).
+- Brown crossbody satchel on his right hip, strap over his left shoulder. **Closed:** the red-and-white ball in the archived reference must not be reproduced (guide section 1.3).
 
 ### Palette
 
-sRGB, sampled from the reference. The reference file is stored in Display P3; convert it to sRGB before sampling.
+sRGB, sampled from the archived v01 reference, which is stored in Display P3 and was converted to sRGB first. Unchanged by the new master.
 
 | Part | Base | Shadow |
 | :--- | :--- | :--- |
@@ -55,7 +58,7 @@ sRGB, sampled from the reference. The reference file is stored in Display P3; co
 
 ## Not registered
 
-The professor visible in the environment reference is an early prototype figure without an approved design. Do not use it as the design of CHAR-002.
+The professor visible in the archived environment reference and in the demo is an early prototype figure without an approved design. Do not use it as the design of CHAR-002.
 
 ## Adding a character
 

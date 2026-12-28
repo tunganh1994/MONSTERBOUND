@@ -26,7 +26,7 @@ Không nằm trong bản sao lưu: bộ công cụ phát triển và khóa ký �
 
 | Nhóm | Thư mục | Trạng thái | Trên GitHub |
 |---|---|---|---|
-| Ảnh mẫu gốc (nhân vật, môi trường) | [`docs/art/references/`](../art/references/) | Không được thay đổi | Có |
+| Ảnh mẫu gốc (nhân vật, môi trường) | [`docs/art/references/`](../art/references/) | Không được thay đổi nếu Product Owner chưa yêu cầu; bản cũ ở `archive/` | Có |
 | Aris, CHAR-001: 6 ảnh | [`.../CHAR-001_ARIS/approved/`](../../assets/art/characters/region_01/CHAR-001_ARIS/approved/) | **Đã duyệt** (G20) | Có |
 | Embercub, CREATURE-001: front v02 và v03 | [`.../CREATURE-001_EMBERCUB/review/`](../../assets/art/creatures/region_01/CREATURE-001_EMBERCUB/review/) | Chờ duyệt | Có |
 | Ảnh tham khảo ban đầu | [`docs/design/visual_references/`](../design/visual_references/) | Tham khảo | Có |

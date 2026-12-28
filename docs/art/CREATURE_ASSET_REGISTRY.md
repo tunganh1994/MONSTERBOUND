@@ -4,7 +4,7 @@ One row per asset. Visual rules are in [MONSTERBOUND_VISUAL_STYLE_GUIDE.md](MONS
 
 | ID | Name | Category | Region | Description | References | Status | Folder |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| CREATURE-001 | EMBERCUB | creature | region_01 | Fire-element Flame Fox (Playful, Curious, Brave) | [`MASTER_CHARACTER_REFERENCE.png`](references/MASTER_CHARACTER_REFERENCE.png) | `in_review` (`PENDING_REVIEW`) | [`assets/art/creatures/region_01/CREATURE-001_EMBERCUB/`](../../assets/art/creatures/region_01/CREATURE-001_EMBERCUB/metadata.json) |
+| CREATURE-001 | EMBERCUB | creature | region_01 | Fire-element Flame Fox (Playful, Curious, Brave) | [`MASTER_CHARACTER_REFERENCE_v01.png`](references/archive/MASTER_CHARACTER_REFERENCE_v01.png) (style only, archived) | `in_review` (`PENDING_REVIEW`) | [`assets/art/creatures/region_01/CREATURE-001_EMBERCUB/`](../../assets/art/creatures/region_01/CREATURE-001_EMBERCUB/metadata.json) |
 
 ## CREATURE-001 — EMBERCUB
 
@@ -45,7 +45,7 @@ One row per asset. Visual rules are in [MONSTERBOUND_VISUAL_STYLE_GUIDE.md](MONS
 
 ## Not registered
 
-- The three creatures visible in the environment reference are early prototype figures without approved designs.
+- The three creatures visible in the archived environment reference are early prototype figures without approved designs.
 - `docs/design/cinderkit/` holds a creature in pixel art, which conflicts with the guide. It is not a style reference and not a production asset. The Product Owner has not decided whether to redraw or remove it.
 
 ## Adding a creature

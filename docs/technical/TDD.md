@@ -132,6 +132,7 @@ Use deterministic/random-seed injection where practical so battle logic can be t
 - CharacterBody3D for collision/movement if appropriate.
 - 2D sprite animation first for player, NPCs and creatures, shown with Sprite3D in the 3D world (ADR-0011). 3D models with skeletons stay available as a fallback (ADR-0010).
 - Outline method, anti-aliasing, polygon and bone budgets are chosen from prototype measurements. Character colors must not wash out under scene light, fog or tonemapping.
+- Outdoor camera (G25): about 28° down, 20° vertical field of view, 11.33 m visible height at the target, main character about 27% of screen height. Values live in `AreaCamera`.
 - Camera and sprite sorting need an early technical prototype.
 - Use area/scene streaming only when profiling justifies it.
 - Keep map/interaction IDs stable.

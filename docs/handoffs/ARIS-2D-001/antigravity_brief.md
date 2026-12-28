@@ -8,10 +8,10 @@ Vẽ 5 ảnh gốc của CHAR-001 Aris theo dáng mũm mĩm, ngộ nghĩnh: trư
 ## Đọc trước
 1. [AGENTS.md](../../../AGENTS.md) và [Visual Style Guide](../../art/MONSTERBOUND_VISUAL_STYLE_GUIDE.md), làm đủ checklist mục 8.
 2. Ảnh đã duyệt trong [`approved/`](../../../assets/art/characters/region_01/CHAR-001_ARIS/approved/): giữ mặt, tóc, vệt tóc xanh, khăn, áo, túi, miếng vá, giày.
-3. Ảnh mẫu Product Owner gửi ngày 2026-12-28 (Product Owner đính kèm khi giao) và [cảnh thử](scene.png).
+3. Ảnh mẫu [nhân vật](../../art/references/MASTER_CHARACTER_REFERENCE.png), [cỡ trong cảnh](../../art/references/CHARACTER_IN_SCENE_REFERENCE.png) và [cảnh thử](scene.png).
 
 ## Hình dáng
-- Cao khoảng 2,5 đầu, tính cả tóc. Phiếu này khác STYLE-03 (4–5 đầu), chỉ áp dụng cho thử nghiệm.
+- Cao khoảng 2,5 đầu, tính cả tóc. Đây là tỉ lệ chính thức (STYLE-03, G25).
 - Đầu to, má tròn, mắt to; thân, tay, chân ngắn và mập; bàn tay tròn, giày to.
 - Viền ngoài đậm và đều, nét bên trong mảnh hơn. Màu phẳng, rõ, không mờ nhạt.
 
