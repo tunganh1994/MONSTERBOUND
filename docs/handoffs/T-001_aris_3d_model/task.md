@@ -28,6 +28,16 @@ Nội dung đầy đủ ở [Decision Register](../../decisions/DECISION_REGISTE
 - [Character Asset Registry](../../art/CHARACTER_ASSET_REGISTRY.md), mục CHAR-001, và 6 ảnh trong `approved/`
 - [TDD](../../technical/TDD.md), mục 7.1
 
+## Ràng buộc kỹ thuật
+Theo báo cáo của Claude khi làm chuyển động G19, chưa đo lại trong task này:
+
+- Model phải dùng được bộ xương hiện có: 27 xương, gồm hông, cột sống, ngực, đầu, hai chân có khớp ngón, hai tay, túi, tóc, đuôi khăn và áo khoác.
+- Animation trong file GLB: đứng yên 3,0 giây, đi 0,60 giây. Code Godot xử lý xoay người và giữ bàn chân.
+- Model dùng bộ xương khác phải gắn lại xương và kiểm tra lại lỗi trượt chân.
+- Model tạm có khoảng 63.000 tam giác, chưa từng được đo trên điện thoại.
+
+Claude đang làm một mẫu thử cho cách "tự dựng". Kết quả sẽ được thêm vào đây.
+
 ## Ngoài phạm vi
 Sinh vật, NPC, gameplay, cài công cụ, mua dịch vụ.
 
