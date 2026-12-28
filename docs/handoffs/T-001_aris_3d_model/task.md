@@ -1,6 +1,6 @@
 # T-001: Chọn cách làm model 3D cho Aris
 
-- Trạng thái: MISSING_CONTEXT (xem Giả định)
+- Trạng thái: đang làm
 - Người ghi hiện tại: Claude
 - Lượt đã dùng: ChatGPT 0/2, Antigravity 0/2
 
@@ -17,7 +17,8 @@ Nội dung đầy đủ ở [Decision Register](../../decisions/DECISION_REGISTE
 - **G1:** "Người, NPC và sinh vật là model 3D cel shading, giữ outline rõ và màu đậm, không nhợt nhạt"
 - **G10:** "Không tự ý hạ tiêu chuẩn mỹ thuật."
 - **G16:** "Tạm dừng đo hiệu năng trên điện thoại, chờ nhân vật chính 3D"
-- **G19:** "Chỉ duyệt chuyển động, chưa duyệt ngoại hình."
+- **G19:** chuyển động của nhân vật chính đã duyệt. Phần "chưa duyệt ngoại hình" đã được G20 thay.
+- **G20:** "Duyệt bộ 6 ảnh Aris (CHAR-001) trong `approved/` ngày 2026-12-28 làm ngoại hình chính thức của nhân vật chính"
 - **G6:** "Dùng placeholder có license phù hợp"
 - **C7:** không phát sinh chi phí khi chưa được đồng ý.
 
@@ -31,7 +32,7 @@ Nội dung đầy đủ ở [Decision Register](../../decisions/DECISION_REGISTE
 Sinh vật, NPC, gameplay, cài công cụ, mua dịch vụ.
 
 ## Giả định
-- `MISSING_CONTEXT`: Character Asset Registry ghi bộ 6 ảnh Aris đã được duyệt ngày 2026-12-28, nhưng G1 và ADR-0010 ghi ngoại hình cuối chưa duyệt. Câu hỏi cho Product Owner: bộ 6 ảnh này có phải ngoại hình chính thức để dựng model 3D không?
+Chưa có. Ngoại hình Aris đã được duyệt (G20).
 
 ## Tổng hợp
 
