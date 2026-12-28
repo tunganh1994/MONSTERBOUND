@@ -130,7 +130,7 @@ Use deterministic/random-seed injection where practical so battle logic can be t
 ## 7. World
 - 3D world root.
 - CharacterBody3D for collision/movement if appropriate.
-- 3D cel-shaded models with skeletons for player, NPCs and creatures (ADR-0010).
+- 2D sprite animation first for player, NPCs and creatures, shown with Sprite3D in the 3D world (ADR-0011). 3D models with skeletons stay available as a fallback (ADR-0010).
 - Outline method, anti-aliasing, polygon and bone budgets are chosen from prototype measurements. Character colors must not wash out under scene light, fog or tonemapping.
 - Camera and sprite sorting need an early technical prototype.
 - Use area/scene streaming only when profiling justifies it.

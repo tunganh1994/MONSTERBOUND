@@ -19,6 +19,7 @@
 - [x] Viết Visual Style Guide và các tài liệu trong `docs/art/`; gộp luật hình ảnh về một nơi; thêm ảnh mẫu gốc, sổ đăng ký, `assets/art/` và quy trình kiểm tra trước khi tạo hình (G17, G18, 2026-12-28). Chờ Product Owner xem lại.
 - [x] Đổi phong cách đồ họa: người, NPC và sinh vật vẽ 2D nét rõ, thay pixel art (ADR-0009, 2026-12-27). *(phần hình vẽ 2D đã được thay bằng model 3D cel shading ngày 2026-12-28, ADR-0010; outline và màu giữ nguyên)*
 - [x] Quy trình cộng tác ba AI bằng Markdown và chính sách không phá hủy (C1 đến C9, 2026-12-28). Bổ sung duyệt bằng pull request và bảng tài liệu bắt buộc đọc (C10 đến C13), và phân lại vai trò Claude, Antigravity (C14 đến C16).
+- [x] Chốt vai trò và trạng thái asset pipeline (C17, C18), đồ họa Hybrid ưu tiên 2D Sprite Animation (G23, ADR-0011, 2026-12-28). Chưa có asset nào đi qua quy trình này.
 - [x] Sao lưu dự án và khôi phục thử: 552 file khớp, test 6/6 đạt. Vị trí ảnh và tài liệu: [DATA_LOCATIONS_AND_BACKUP.md](DATA_LOCATIONS_AND_BACKUP.md) (2026-12-28).
 
 ## In progress
@@ -55,4 +56,4 @@
 - Project/world/creature names are provisional.
 
 ## Next action
-Đưa nhân vật chính 3D vào prototype sau khi Product Owner duyệt ngoại hình (ADR-0010). Sau đó mới đo bài 1 và bài 2 trên Redmi K100 Pro Max (quyết định G16).
+Product Owner chọn asset thử nghiệm cho quy trình mới ([T-003](../handoffs/T-003_asset_pipeline/claude_report.md)). Bài 1 và bài 2 trên Redmi K100 Pro Max vẫn tạm dừng theo G16; điều kiện "nhân vật chính 3D" cần Product Owner sửa lại cho khớp G23.

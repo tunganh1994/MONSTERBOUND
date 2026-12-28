@@ -34,6 +34,7 @@ Covers IDs, folders, filenames and metadata only. Visual rules and the approval 
 | :--- | :--- |
 | Views | `CHAR-001_ARIS_front_v01.png`, `..._three_quarter_v01.png`, `..._side_v01.png`, `..._back_v01.png` |
 | Sheets | `CHAR-001_ARIS_expressions_v01.png`, `CHAR-001_ARIS_outfit_v01.png` |
+| Sprite sheets | `CHAR-001_ARIS_walk_sheet_v01.png`, with its manifest `CHAR-001_ARIS_walk_sheet_v01.json` |
 | Environment | `ENV-001_PEACEFUL_VILLAGE_overview_v01.png` |
 
 - Every change gets a new version number. Never overwrite a file in `approved/`.
@@ -61,5 +62,15 @@ Covers IDs, folders, filenames and metadata only. Visual rules and the approval 
 
 - `category`: `character`, `creature`, `environment`, `prop`, `effect` or `ui`.
 - `approval_status`: `draft`, `in_review`, `approved`, `rejected` or `retired`. Only an explicit Product Owner decision sets `approved`; the history entry quotes or links it.
+- Pipeline states ([WORKFLOW](../WORKFLOW.md#asset-pipeline)) belong to one deliverable and are kept only in its `task.md`. They map to `approval_status` like this:
+
+  | Pipeline state | `approval_status` | Folder |
+  | :--- | :--- | :--- |
+  | `PROPOSED`, `IN_PRODUCTION` | `draft` | `concept/` or none |
+  | `READY_FOR_REVIEW`, `REVISION_REQUIRED`, `REVIEW_PASSED` | `in_review` | `review/` |
+  | `APPROVED`, `INTEGRATED` | `approved` | `approved/` |
+  | `REJECTED` | `rejected` | `rejected/` |
+
+  If an asset already has approved files, a new deliverable does not change its overall `approval_status`; the new files are listed under `output_paths` and in `history`.
 - `history` events: `created`, `revised`, `submitted`, `approved`, `rejected`. Name the tool used in `by`.
 - Paths are relative to the project root and use `/`.
