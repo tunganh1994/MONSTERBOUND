@@ -19,7 +19,8 @@ Hai điểm là **cách đọc của Claude**, Product Owner chưa nói nguyên 
 - Positive: Không cần rig và gắn xương cho từng nhân vật.
 - Negative: Mỗi động tác phải làm cho từng hướng. Camera không xoay tự do. Bốn hướng không xoay mượt như G14 và TDD 7.1 yêu cầu.
 - Risks: Mẫu đi bộ 2D đầu tiên từng bị từ chối vì hướng nhìn và trượt chân. Giữ mặt và trang phục giống nhau giữa các khung là điểm khó nhất. Bộ nhớ texture tăng theo số nhân vật.
-- Chưa giải quyết: Style Guide mục 2 và 4.3 vẫn ghi nhân vật là model 3D. Theo yêu cầu, file đó không được sửa. Về kỹ thuật dựng hình thì theo ADR này; về phong cách thì theo Style Guide.
+- *Cập nhật 2026-12-29 (G25): Style Guide đã sửa theo ADR này; tỉ lệ nhân vật và camera theo G25 thay cho G13. Đoạn dưới chỉ còn để tra cứu.*
+- Chưa giải quyết lúc viết: Style Guide mục 2 và 4.3 vẫn ghi nhân vật là model 3D. Theo yêu cầu, file đó không được sửa. Về kỹ thuật dựng hình thì theo ADR này; về phong cách thì theo Style Guide.
 
 ## Validation
 - Một asset sprite đi hết quy trình trong [WORKFLOW](../../WORKFLOW.md#asset-pipeline).

@@ -121,7 +121,8 @@ AI phải gọi cùng API luật chiến đấu với người chơi.
 - Ánh sáng và bóng đổ mang phong cách hoạt hình; nhân vật và sinh vật theo hướng Cartoon Fantasy.
 - Lighting, shadow, particles, weather và depth effects có kiểm soát.
 - Khi đi, đầu, thân và mắt của nhân vật cùng hướng theo hướng di chuyển; khi dừng, giữ hướng cuối cùng và không tự nhìn về camera.
-- Camera của prototype: góc nhìn rộng, nhân vật khoảng 15% chiều cao màn hình.
+- Nhân vật: dáng mũm mĩm, ngộ nghĩnh, cao khoảng 2,5 đầu (G25).
+- Camera: nhìn từ trên xuống khoảng 28°, nhân vật chính khoảng 27% chiều cao màn hình (G25).
 - Battle presentation có thể dùng bố cục riêng.
 - Prototype dùng placeholder có license phù hợp; chưa sản xuất art chính thức.
 - Cần prototype độ rõ của nét và màu, camera, sprite sorting, shadows, post-processing và hiệu năng Android trước khi cam kết pipeline. Hiệu năng iOS được kiểm chứng riêng khi có bản build.
@@ -156,7 +157,7 @@ Dời ra sau Vertical Slice: Inventory, XP và Leveling, Evolution, Shop, Econom
 
 ## 14. Open design questions
 - Tên thương mại của game (nghiên cứu trước khi công bố), thế giới và sinh vật.
-- Camera cho bản chính thức (prototype đang dùng phương án B, G13).
+- Camera trong nhà, trong trận và ở khu vực lớn (ngoài trời theo G25).
 - Quy mô bộ sưu tập sinh vật, sau khi đo được công làm asset cho mỗi con.
 - Combat rules, type chart và capture formula.
 - Target Android và iOS device tier.

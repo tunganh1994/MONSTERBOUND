@@ -14,7 +14,7 @@ Bỏ dòng không áp dụng, ghi "không áp dụng". Thiếu thông tin thì g
 | Dùng ở đâu trong game | |
 | Ảnh tham chiếu đã duyệt | [đường dẫn] |
 | Phải giữ nguyên | [mặt, tóc, trang phục, bên đeo phụ kiện, tỉ lệ] |
-| Cỡ trên màn hình | [15% chiều cao, theo G13] |
+| Cỡ trên màn hình | [người: khoảng 27% chiều cao, theo G25] |
 | Thư mục giao | [`assets/art/.../review/`] |
 | Lời cho phép sản xuất của Product Owner | [nguyên văn, ngày] |
 
