@@ -180,18 +180,68 @@ Không bắt đầu tạo ảnh nếu master reference hoặc registry không tr
 - Không mua công cụ, đăng ký dịch vụ, dùng API trả phí hoặc phát sinh chi phí ngoài các công cụ/thuê bao hiện có nếu chưa được Product Owner cho phép.
 - Antigravity không tự duyệt asset của mình.
 
-## 8. Bàn giao (ảnh chính diện: ChatGPT tạo, Product Owner tải lên; phần sau: Antigravity)
+## 8. Bàn giao (Antigravity)
 
-Antigravity chỉ ghi phần này khi đã hoàn tất từng giai đoạn được phép:
+> **PRE-FLIGHT SUMMARY (2026-12-29):** Đã đọc `AGENTS.md`, `docs/art/MONSTERBOUND_VISUAL_STYLE_GUIDE.md` (STYLE-01..12, mục 4, 7, 8), `docs/art/CHARACTER_ASSET_REGISTRY.md` (CHAR-002), `docs/handoffs/T-004_professor_vance/task.md` (gồm review vòng 1 & 2 ở mục 9), và mở trực tiếp `MASTER_CHARACTER_REFERENCE.png`, `CHARACTER_IN_SCENE_REFERENCE.png`, `CHAR-002_CONCEPT_v01.png`. Asset: `CHAR-002 PROFESSOR_VANCE`. Region: `MISSING_CONTEXT`. Chưa tạo thư mục asset chính thức, không đưa gì vào `approved/`, không sửa master references.
 
-- File và SHA-256:
-- Commit / pull request:
-- Công cụ và nguồn hình:
-- Quyền sử dụng thương mại / license:
-- Tự kiểm tra theo Style Guide mục 7:
-- Các đề xuất cần Product Owner quyết định:
-- Các mục MISSING_CONTEXT còn lại:
-- Từ vòng 2, liệt kê chính xác vùng/chi tiết đã thay đổi:
+### Phần A — Ảnh chính diện (`front_v01` & `front_v02`)
+
+- **File và SHA-256:**
+  - `docs/handoffs/T-004_professor_vance/concept/CHAR-002_PROFESSOR_VANCE_front_v01.png` — `864×1152 px`, PNG RGB 8-bit, chuyển trực tiếp (không nén lại, không chỉnh sửa) từ file gốc của `generate_image` (`char_002_professor_vance_front_v01_1798513647135.jpg`).
+    - SHA-256: `62af4857bc90723a7f6442617fe34b6f24ed3c05e849805ac466f26846dc1718`
+  - `docs/handoffs/T-004_professor_vance/concept/CHAR-002_PROFESSOR_VANCE_front_v02.png` — `2048×2560 px`, PNG RGB 8-bit, nhân vật cao **`2002 px`** (tâm `x = 1024`, đế giày `y = 2401`, nền phẳng `#D9D9D9`).
+    - SHA-256: `ad9cb098d1b0a842c6d1d4b9d855a33b558d2ef3e9a582b568132f373af7300b`
+- **Commit / pull request:** xem link PR gửi kèm bàn giao (nhánh `antigravity/char-002-professor-vance-front-v01` → `claude/project-thread-g454ap`, không tự merge).
+- **Công cụ và nguồn hình:**
+  - `front_v01`: tạo bởi công cụ `generate_image` trong Antigravity (model tạo ảnh tích hợp; đầu ra gốc dạng JPEG `864×1152`, sau đó lưu lossless thành PNG), dựa theo 2 ảnh tham chiếu:
+    - `docs/handoffs/T-004_professor_vance/CHAR-002_CONCEPT_v01.png` (dựa theo hình `"Front"` trong mục Turnaround, không theo tỷ lệ hình lớn bên trái).
+    - `docs/art/references/MASTER_CHARACTER_REFERENCE.png` (tham chiếu phong cách cel-shading, độ đậm viền và tỷ lệ ~2,5 đầu).
+  - `front_v02`: xử lý xác định (deterministic) bằng Python `Pillow` trên `front_v01` để phóng chuẩn `2000 px`, tăng viền ngoài ra phía ngoài lên `30 px` (`#1A0E10`) và sửa 2 vệt xanh lem. Không vẽ lại nhân vật.
+- **Quyền sử dụng thương mại / license:** Chưa thể tự xác nhận bằng văn bản pháp lý độc lập. Ảnh gốc được tạo qua `generate_image` (hạ tầng Antigravity) từ ảnh concept nội bộ của PO (`CHAR-002_CONCEPT_v01.png`, chưa ghi rõ license gốc trong repo). Product Owner cần đối chiếu điều khoản sử dụng thương mại hiện hành của các công cụ tạo ảnh đã dùng trước khi phát hành.
+- **Bảng màu HEX lấy mẫu từ `front_v02.png` (sRGB):**
+
+| Chất liệu | Base | Shadow | Highlight |
+| :--- | :---: | :---: | :---: |
+| Tóc (bạc) | `#E2DCDC` | `#ACA4B2` | `#FAF6F2` |
+| Da | `#FCDABE` | `#D89680` | `#FEDCC0` |
+| Mắt (tím) | `#9A80C2` | `#4C3A66` | `#FAF8F4` |
+| Áo navy | `#344A7C` | `#222C50` | `#546C9C` |
+| Áo trắng ngà | `#F4ECE0` | `#B4A8B4` | `#F8F4E8` |
+| Vàng kim | `#E0B470` | `#AC7C4E` | `#EECC84` |
+| Da thuộc (thắt lưng) | `#885842` | `#503228` | `#AC7254` |
+| Quần (sáng) | `#ECE0C6` | `#B09C92` | — |
+| Giày (boots) | `#704E3A` | `#50342C` | `#8E644C` |
+| Tinh thể (xanh) | `#5AC2F4` | `#3E6CAA` | `#6CDEFC` |
+
+- **Tự kiểm tra theo Style Guide mục 7:**
+  - Tỷ lệ ~2,5 đầu, chubby/cute, silhouette rõ khi đặt cạnh Aris (STYLE-03, STYLE-12): Đạt.
+  - Viền ngoài đo thực tế ở các cạnh đứng hai bên tóc: `29–31 px` (**`~30 px` ≈ `1,50%`** chiều cao nhân vật `2002 px`), màu `#1A0E10`, đều nét, thêm ra phía ngoài nên không mất chi tiết trong hình (STYLE-04).
+  - Cel shading sạch, không painterly, không glow quanh tinh thể, không bóng đất (STYLE-05, STYLE-08).
+  - Chi tiết bắt buộc: đèn lồng tinh thể ở hông phải giáo sư (không la bàn), kính gọng vàng, cụm lông vũ xanh + huy hiệu vàng ở vai phải, vai trái chỉ có huy hiệu vàng.
+- **Chính xác vùng/chi tiết đã thay đổi từ `front_v01` → `front_v02`:**
+  1. Phóng `front_v01` lên canvas `2048×2560` (nhân vật cao `2002 px`, đáy giày `y = 2401`, nền phẳng `#D9D9D9`).
+  2. Thêm viền ngoài tròn đều `18 px` ra phía ngoài đường biên (kết hợp viền gốc ~`12 px` → tổng **`~30 px`** = `1,5%`), màu `#1A0E10`, không hở mép xám.
+  3. Xóa vệt xanh nhạt/giọt sáng lem cạnh huy hiệu vàng ở **vai trái của giáo sư** (bên phải ảnh) và tô lại dải xanh vai/nền áo trắng bằng màu sẵn có.
+  4. Xóa mảng ám xanh nhạt trên **vạt áo trắng bên trái của giáo sư** (bên phải ảnh), đưa về tông bóng trắng ngà trung tính đồng nhất với tay áo.
+  - Mọi phần còn lại (mặt, râu, kính, tóc, lông vũ, đèn lồng, áo, quần, giày, màu sắc) giữ nguyên 100%.
+- **Các đề xuất cần Product Owner quyết định:**
+  - Xác nhận duyệt `front_v02.png` (gồm các khác biệt nhỏ so với `CONCEPT_v01` đã nêu ở review vòng 2 lỗi #4: râu đầy, kính tròn lớn, quần be, giày nâu).
+  - Chọn pipeline xử lý **Phần B (37 lớp tách rời)** bên dưới.
+- **Các mục MISSING_CONTEXT còn lại:**
+  - `Region` chính thức của `CHAR-002 PROFESSOR_VANCE`.
+  - Xác nhận điều khoản thương mại của ảnh gốc `CHAR-002_CONCEPT_v01.png` và ảnh sinh từ `generate_image`.
+
+### Phần B — Tách 37 lớp để làm hoạt ảnh (BÁO CÁO GIỚI HẠN CÔNG CỤ)
+
+- **Trạng thái: CHƯA THỰC HIỆN (bị chặn bởi giới hạn công cụ).**
+- **Lý do kỹ thuật cụ thể:**
+  1. `generate_image` là mô hình sinh ảnh raster 2D một lớp phẳng (JPEG ~1K); **không hỗ trợ** xuất file nhiều layer (`.psd`/`.kra`/`.ora`) và **không đảm bảo khớp tọa độ pixel** qua 37 lần sinh ảnh riêng biệt. Nếu sinh lại từng bộ phận rồi ghép, các lớp sẽ lệch vị trí, sai độ dày nét và sai bảng màu.
+  2. Môi trường hiện tại không có công cụ vẽ vector/rig 2D chuyên dụng (Krita/Photoshop/Spine/Live2D/Blender) để vẽ thủ công phần bị che (đầu khớp bo tròn chồng lấp ≥ 60 px, `torso` kín sau tay, `head` kín sau tóc mái) hay vẽ 5 trạng thái miệng, 3 trạng thái mắt, 3 thế tay (`open`/`point`/`hold`) và cuốn `book` hoàn chỉnh khớp pixel với `front_v02.png`.
+  3. Theo `AGENTS.md` và yêu cầu của PO (*"Không giao các ảnh vẽ lại bị lệch nhau"*), Antigravity **không tạo thư mục `review/front_layers/` giả hoặc ảnh tách lớp kém chất lượng**.
+- **Đề xuất phương án thay thế (khả thi thực tế):**
+  1. **Phương án 1 (Khuyến nghị — chất lượng game-ready):** Artist 2D dùng trực tiếp `CHAR-002_PROFESSOR_VANCE_front_v02.png` (`2048×2560`) làm layer khóa gốc trong Photoshop / Krita / Clip Studio Paint để cắt lớp, vẽ bù phần bị che ở các khớp (≥ 60 px), vẽ các thế tay/mắt/miệng/sách và xuất đúng 37 PNG RGBA + file `.psd`/`.kra` gốc + `layers.json`.
+  2. **Phương án 2 (Tối giản hơn nếu chưa thuê artist):** Giảm số lớp xuống bộ **cắt tối thiểu** cho Godot `Polygon2D` + `Skeleton2D` (thân, đầu, tóc, 2 tay, đèn lồng, áo choàng) + vẽ riêng các frame mắt/miệng nhỏ; khi đó công việc thủ công giảm đáng kể.
+  3. Antigravity có thể hỗ trợ ngay việc chuẩn bị: file mẫu `CHAR-002_PROFESSOR_VANCE_front_layers_v01.json` (tọa độ pivot ước lượng trên `2048×2560`, thứ tự z-index từ sau ra trước) và ảnh tham chiếu rời cho các thế tay/sách để artist vẽ theo cho nhanh.
 
 ## 9. Asset Review Report (Claude)
 
