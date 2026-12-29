@@ -43,6 +43,11 @@ All dates and content counts are intentionally unset until effort is measured.
 - XP, leveling, abilities and evolution.
 - Trainer encounters and advanced battle AI.
 
+## Online PvP — separate project after the vertical slice (ADR-0012)
+- Start date relative to Phases 4 to 6 is not set. No server or network code before the vertical slice is accepted.
+- First opening is a private test for the Product Owner's friends (O8).
+- Needs its own plan, budget, player target, account handling and legal check before wider access.
+
 ## Phase 5 — Content production
 - Expand world regions and creature roster through repeatable pipelines.
 - Add localization, audio, animation and side content.

@@ -4,6 +4,7 @@
 **Overall status:** PRE-PRODUCTION
 
 ## Completed
+- [x] Duyệt hướng offline trước, PvP online sau (O1 đến O8, ADR-0012, 2026-12-29).
 - [x] Product direction selected: massive scope, HD-2D, Windows + Android. *(nền tảng nay gồm cả iOS, xem bên dưới)*
 - [x] Initial GDD draft prepared.
 - [x] Initial TDD draft prepared.

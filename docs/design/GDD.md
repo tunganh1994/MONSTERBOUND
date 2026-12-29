@@ -19,6 +19,7 @@ Một game nhập vai phiêu lưu thu thập sinh vật trong thế giới AETHE
 - iOS (iPhone và iPad): nền tảng phát hành chính thức, touch-first. Việc build và kiểm thử chờ môi trường macOS/Xcode. Chỉ dùng màn hình ngang (P12).
 - Single-player, offline-first.
 - Không có online PvP, trading, multiplayer, account service hoặc microtransactions trong initial scope.
+- PvP online là hướng đã duyệt cho sau Vertical Slice, mở thử cho bạn của Product Owner trước (O1, O8). Chơi cốt truyện không bao giờ cần mạng (O2).
 
 ## 4. World and narrative
 Tên thế giới AETHERIA là provisional. Tầm nhìn dài hạn gồm 4–6 vùng lớn, nhiều thị trấn, tuyến đường và khu vực khám phá. Các con số sản lượng nội dung sẽ được chốt sau khi có pipeline và ước lượng thực tế.
@@ -136,7 +137,7 @@ AI phải gọi cùng API luật chiến đấu với người chơi.
 - Hỗ trợ save slots và cảnh báo khi ghi đè.
 
 ## 12. Initial non-goals
-- Online multiplayer / PvP / trading.
+- Online multiplayer / PvP / trading. (PvP làm sau Vertical Slice, ADR-0012.)
 - Cloud account and live-service backend.
 - Microtransactions.
 - Open-world streaming quy mô lớn trước khi có benchmark.
