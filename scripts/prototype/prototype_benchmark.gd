@@ -43,6 +43,10 @@ func camera_x() -> float:
 	return PATH_WIDTH * sin(TAU * _elapsed / PATH_SECONDS)
 
 
+func elapsed() -> float:
+	return _elapsed
+
+
 func run(labels: Dictionary) -> Dictionary:
 	DisplayServer.window_set_vsync_mode(DisplayServer.VSYNC_DISABLED)
 	Engine.max_fps = fps_cap

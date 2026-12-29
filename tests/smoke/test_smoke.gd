@@ -66,6 +66,22 @@ func test_every_graphics_option_can_be_selected() -> void:
 			assert_eq(lamp.visible, mode == PrototypeLighting.Mode.NIGHT)
 
 
+func test_measured_hero_is_the_approved_sprite_at_the_official_size() -> void:
+	var path: String = ProjectSettings.get_setting("application/run/main_scene")
+	var root := (load(path) as PackedScene).instantiate()
+	add_child_autofree(root)
+	var player := root.get_node("Player") as PrototypePlayer
+	var sprite := root.get_node("Player/Sprite") as PrototypeSprite
+	assert_eq(sprite.texture.resource_path, "res://assets/characters/aris/aris_walk_sheet.png")
+	assert_eq(sprite.cell_size(), Vector2i(384, 704))
+	assert_between(root._hero_screen_share(), 0.26, 0.28)
+	var material := sprite.material_override as ShaderMaterial
+	player.walk_on_the_spot(0.0)
+	var first: Vector4 = material.get_shader_parameter("region")
+	player.walk_on_the_spot(1.5 / PrototypePlayer.WALK_FPS)
+	assert_ne(material.get_shader_parameter("region"), first, "Aris must walk while measuring")
+
+
 func test_benchmark_numbers() -> void:
 	var frames := PackedFloat64Array()
 	frames.resize(200)

@@ -1,6 +1,7 @@
 # T-001: Chọn cách làm model 3D cho Aris
 
-- Trạng thái: chờ báo cáo của Antigravity
+- Trạng thái: **DỪNG** từ 2026-12-29 (G29: không dùng nhân vật 3D). Giữ làm lịch sử
+- Trạng thái trước khi dừng: chờ báo cáo của Antigravity
 - Người ghi hiện tại: Antigravity, chỉ file `antigravity_report.md`
 - Lượt đã dùng: ChatGPT 0/2, Antigravity 0/2
 

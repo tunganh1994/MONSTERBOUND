@@ -80,7 +80,9 @@ Required work:
 7. Record visual comparison, FPS, 1% low, P95 frame time, RAM, thermal and battery observations where measurable.
 8. Recommend the Foundation engine version and renderer; Product Owner decides.
 
-**Important project-specific hold:** the current progress report says the full 12-configuration Android benchmark was deferred until the approved character/rendering direction is available, following G16. The previous partial measurements are not final evidence. The Product Owner must review the demo on the intended device and decide how to reconcile the old 3D-character benchmark condition with the later G23 Hybrid 2D-sprite-first decision. Do not silently restart or mark M0.2 complete.
+**Update 2026-12-29 (G29):** no 3D characters. The benchmark uses the approved 2D Aris, so the hold below is over.
+
+**Important project-specific hold (history):** the current progress report says the full 12-configuration Android benchmark was deferred until the approved character/rendering direction is available, following G16. The previous partial measurements are not final evidence. The Product Owner must review the demo on the intended device and decide how to reconcile the old 3D-character benchmark condition with the later G23 Hybrid 2D-sprite-first decision. Do not silently restart or mark M0.2 complete.
 
 ### M0 exit gate
 Do not begin M1 merely because the editor opens. M0 closes when:
@@ -364,7 +366,7 @@ Every chapter/task must produce a playable or testable result with acceptance cr
 
 ### Next recommended sequence
 1. Product Owner plays DEMO-001 and reports issues/acceptance.
-2. Resolve the M0.2 completion decision: confirm whether the deferred benchmark must be rerun with the current 2D sprite-first direction, or formally revise the old 3D-character condition (G16) in the Decision Register/ADR/TASKS/PROGRESS. Do not let an agent decide this implicitly.
+2. *(Resolved 2026-12-29, G29: measure with the approved 2D Aris.)* Resolve the M0.2 completion decision: confirm whether the deferred benchmark must be rerun with the current 2D sprite-first direction, or formally revise the old 3D-character condition (G16) in the Decision Register/ADR/TASKS/PROGRESS. Do not let an agent decide this implicitly.
 3. Close M0 with documented engine/renderer and device-validation results, or explicitly record remaining limitations and the Product Owner's decision.
 4. Define and approve M1 Foundation acceptance criteria (including R5) before implementation.
 5. Start M1 in small tasks, then M2 core loop, M3 vertical slice, and only then expand into Phase 4–6.

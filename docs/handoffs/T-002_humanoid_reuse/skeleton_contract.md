@@ -1,6 +1,7 @@
 # Skeleton Contract: `HUM27` v1
 
-- Trạng thái: **Approved** làm yêu cầu kỹ thuật, 2026-12-28 (Product Owner merge pull request 4)
+- **Không còn áp dụng** từ 2026-12-29 (G29: không dùng nhân vật 3D). Giữ làm lịch sử
+- Trạng thái trước đó: **Approved** làm yêu cầu kỹ thuật, 2026-12-28 (Product Owner merge pull request 4)
 - Áp dụng: nhân vật dáng người cao 4 đến 5 đầu, bắt đầu từ Aris (CHAR-001). Không áp dụng cho sinh vật.
 - Nguồn: đọc trực tiếp file GLB của bản Aris thử ngày 2026-12-28 (chỉ để tham khảo, chưa duyệt ngoại hình). Bộ xương trong tài liệu này không thay đổi gì so với bản đó.
 

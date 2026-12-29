@@ -13,6 +13,8 @@ Product Owner thấy cách làm 27 xương quá tốn công và token cho khoả
 - Outline, màu, tỉ lệ nhân vật và camera giữ theo Visual Style Guide và G13.
 - Phần 3D đã có (Aris 3D, bộ 27 xương, chuyển động G19) được giữ, không xóa và không làm tiếp nếu Product Owner chưa yêu cầu.
 
+*Cập nhật 2026-12-29 (G29): Product Owner quyết định không dùng nhân vật 3D nữa. Từ nay nhân vật và sinh vật là 2D, không còn là "ưu tiên". Phần 3D đã có chỉ giữ làm lịch sử. Nhân vật đổi hướng bằng cách chuyển giữa 4 hướng vẽ. Môi trường và đồ vật vẫn là 3D.*
+
 Hai điểm là **cách đọc của Claude**, Product Owner chưa nói nguyên văn: "Hybrid" nghĩa là môi trường 3D kết hợp nhân vật 2D (dựa trên ARIS-2D-001), và phần 3D đã có thì tạm dừng.
 
 ## Consequences

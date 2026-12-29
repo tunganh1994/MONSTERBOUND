@@ -36,7 +36,7 @@ Every task: [AGENTS.md](../AGENTS.md) and the related rows of the [Decision Regi
 | Creating or changing images | [Visual Style Guide](art/MONSTERBOUND_VISUAL_STYLE_GUIDE.md) with its pre-flight checklist, the applicable [references](art/references/), and the registry for the asset: [character](art/CHARACTER_ASSET_REGISTRY.md), [creature](art/CREATURE_ASSET_REGISTRY.md) or [environment](art/ENVIRONMENT_ASSET_REGISTRY.md) |
 | Shaders, rendering, lighting | [Visual Style Guide](art/MONSTERBOUND_VISUAL_STYLE_GUIDE.md) and its [references](art/references/), [ADR-0002](decisions/ADR/0002-renderer-selection.md), [ADR-0010](decisions/ADR/0010-3d-cel-shaded-characters.md), related [TDD](technical/TDD.md) sections |
 | 2D sprite animation | Everything for images, plus the [walk animation guide](art/WALK_ANIMATION_GUIDE.md) (Vietnamese), the asset's `task.md`, [ADR-0011](decisions/ADR/0011-hybrid-2d-sprite-first.md) and [TDD](technical/TDD.md) section 7.1 |
-| 3D model, 3D animation | Everything for images, plus [ADR-0010](decisions/ADR/0010-3d-cel-shaded-characters.md), [ADR-0011](decisions/ADR/0011-hybrid-2d-sprite-first.md) and [TDD](technical/TDD.md) section 7.1 |
+| 3D model (environment and props only, G29) | Everything for images, plus [ADR-0010](decisions/ADR/0010-3d-cel-shaded-characters.md), [ADR-0011](decisions/ADR/0011-hybrid-2d-sprite-first.md) and [TDD](technical/TDD.md) section 7.1 |
 | Reviewing a delivered asset | The asset's `task.md`, manifest and files, and sections 3 and 7 of the [Visual Style Guide](art/MONSTERBOUND_VISUAL_STYLE_GUIDE.md) |
 | Story, game design | [GDD](design/GDD.md) and [STORY_DESIGN_GUIDE](design/STORY_DESIGN_GUIDE.md) |
 | New milestone | The full list in [CLAUDE.md](../CLAUDE.md), section "Document authority" |
