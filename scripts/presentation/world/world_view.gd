@@ -7,7 +7,7 @@ signal battle_started(battle: Battle)
 signal neighbour_changed(npc_id: String)
 
 const PROFESSOR := "npc.professor"
-const PROFESSOR_RIG := "res://assets/placeholder/characters/vance/vance_rig.json"
+const PROFESSOR_RIG := "res://assets/characters/vance/vance_rig.json"
 const PROFESSOR_HEIGHT := 2.7
 const PROFESSOR_PLACE := Vector3(1.9, 0.0, 1.5)
 const TALK_DISTANCE := 2.3

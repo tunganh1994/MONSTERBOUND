@@ -1,7 +1,7 @@
 extends GutTest
 ## A person bent from one whole drawing.
 
-const RIG := "res://assets/placeholder/characters/vance/vance_rig.json"
+const RIG := "res://assets/characters/vance/vance_rig.json"
 
 
 func _make() -> StandingFigure:

@@ -38,7 +38,7 @@ func _ready() -> void:
 
 func _picture() -> TextureRect:
 	var frame_of_aris := AtlasTexture.new()
-	frame_of_aris.atlas = load(Standee.ART + "aris_placeholder_sheet_v02.png")
+	frame_of_aris.atlas = load("res://assets/characters/aris/aris_walk_sheet.png")
 	frame_of_aris.region = Rect2(0, 0, 384, 689)
 	var picture := TextureRect.new()
 	picture.texture = frame_of_aris

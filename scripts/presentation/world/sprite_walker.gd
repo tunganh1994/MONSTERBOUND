@@ -20,7 +20,7 @@ const MIN_SPEED := 0.25
 const TURN_MARGIN := 1.2
 
 @export var sprite: Sprite3D
-@export_file("*.json") var sheet_info := "res://assets/placeholder/characters/aris_placeholder_sheet_v02.json"
+@export_file("*.json") var sheet_info := "res://assets/characters/aris/aris_walk_sheet.json"
 
 var facing := Facing.DOWN
 var walking := false

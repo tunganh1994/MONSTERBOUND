@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://2qal748twhqn"
-path="res://.godot/imported/vance_figure.png-7de75993602ea01596d2daa9d7acc629.ctex"
+uid="uid://dif8pkwosnuf8"
+path="res://.godot/imported/aris_walk_sheet.png-0fc1a18f31b726e72d30d564e50ad2ce.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/placeholder/characters/vance/vance_figure.png"
-dest_files=["res://.godot/imported/vance_figure.png-7de75993602ea01596d2daa9d7acc629.ctex"]
+source_file="res://assets/characters/aris/aris_walk_sheet.png"
+dest_files=["res://.godot/imported/aris_walk_sheet.png-0fc1a18f31b726e72d30d564e50ad2ce.ctex"]
 
 [params]
 

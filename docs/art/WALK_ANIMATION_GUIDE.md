@@ -2,7 +2,7 @@
 
 Dành cho Claude, ChatGPT và Antigravity. Đọc trước khi dựng nhân vật biết đi.
 
-**Chuẩn để so:** dáng đi của Aris trong demo, sheet [`aris_placeholder_sheet_v02.png`](../../assets/placeholder/characters/aris_placeholder_sheet_v02.png). Product Owner, ngày 2026-12-29: "nhân vật chính đang di chuyển rất đẹp và tự nhiên" (dáng đi) và "bản nét hơn đẹp quá" (bản xuất nét). Các con số dưới đây lấy từ [`build_sheet.py`](../../prototypes/aris_2d_001/tools/build_sheet.py). Chúng mới được chứng minh trên **một** nhân vật; người có dáng khác hoặc mặc áo choàng dài có thể phải chỉnh.
+**Chuẩn để so:** dáng đi của Aris trong demo, sheet [`aris_walk_sheet.png`](../../assets/characters/aris/aris_walk_sheet.png). Product Owner, ngày 2026-12-29: "nhân vật chính đang di chuyển rất đẹp và tự nhiên" (dáng đi) và "bản nét hơn đẹp quá" (bản xuất nét). Các con số dưới đây lấy từ [`build_sheet.py`](../../prototypes/aris_2d_001/tools/build_sheet.py). Chúng mới được chứng minh trên **một** nhân vật; người có dáng khác hoặc mặc áo choàng dài có thể phải chỉnh.
 
 ## Chọn cách làm
 

@@ -1,6 +1,6 @@
 # T-004: CHAR-002 PROFESSOR_VANCE — Character Concept & 2D Reference Package
 
-- **Trạng thái:** REVIEW_PASSED cho ảnh chính diện `front_v02`; bộ ảnh hoạt ảnh chưa có
+- **Trạng thái:** INTEGRATED cho hoạt ảnh đứng và nói chuyện (G28); REVIEW_PASSED cho ảnh `front_v02`; bộ sáu ảnh tham chiếu chưa có
 - **Người ghi hiện tại:** Nexus (Asset Specification)
 - **Số vòng review:** 3 (vòng 3 do Product Owner yêu cầu)
 - **Asset:** CHAR-002 — PROFESSOR_VANCE
@@ -278,11 +278,12 @@ PASS không phải Product Owner approval.
 - Kết quả review vòng 1, 2026-12-29: "ok tôi đồng ý với bạn". Gồm cả đề xuất đèn lồng ở hông phải và lông vũ ở vai phải của giáo sư. Đây chưa phải lời duyệt ảnh chính diện.
 - Front concept / version:
 - Full six-sheet package / version:
-- Lời duyệt nguyên văn, ngày:
+- Hoạt ảnh đứng và nói chuyện, 2026-12-29: "cho hoạt ảnh của cả 2 vào bản chính thức luôn tôi duyệt nhé". Áp dụng cho hình mẫu trong `concept/CHAR-002_PROFESSOR_VANCE_front_layers_v01.png` và các file ở `assets/characters/vance/`.
+- Lời duyệt nguyên văn cho bộ sáu ảnh, ngày:
 
 ## 11. Tích hợp (Claude)
 
 - Chỉ thực hiện sau Product Owner approval.
-- Hình tạm trong demo từ ngày 2026-12-29: `assets/placeholder/characters/vance/`, xem [DEMO-001](../DEMO-001/report.md). Tích hợp chính thức chờ duyệt.
-- File game, pull request và kết quả test runtime:
-- Lời nghiệm thu trong game:
+- File gốc chờ chuyển vào `assets/art/characters/<region>/CHAR-002_PROFESSOR_VANCE/approved/` khi Product Owner chọn Region.
+- File game: `assets/characters/vance/`; pull request 23; GUT 53/53 trên Linux, chưa chạy trên Windows và điện thoại.
+- Lời nghiệm thu trong game, 2026-12-29, sau khi xem video quay trong game: "cho hoạt ảnh của cả 2 vào bản chính thức luôn tôi duyệt nhé".

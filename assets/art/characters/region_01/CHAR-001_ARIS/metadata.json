@@ -18,7 +18,9 @@
       "assets/art/characters/region_01/CHAR-001_ARIS/approved/CHAR-001_ARIS_side_v01.png",
       "assets/art/characters/region_01/CHAR-001_ARIS/approved/CHAR-001_ARIS_back_v01.png",
       "assets/art/characters/region_01/CHAR-001_ARIS/approved/CHAR-001_ARIS_expressions_v01.png",
-      "assets/art/characters/region_01/CHAR-001_ARIS/approved/CHAR-001_ARIS_outfit_v01.png"
+      "assets/art/characters/region_01/CHAR-001_ARIS/approved/CHAR-001_ARIS_outfit_v01.png",
+      "assets/art/characters/region_01/CHAR-001_ARIS/approved/CHAR-001_ARIS_walk_sheet_v01.png",
+      "assets/art/characters/region_01/CHAR-001_ARIS/approved/CHAR-001_ARIS_walk_sheet_v01.json"
     ],
     "rejected": []
   },
@@ -74,6 +76,16 @@
         "assets/art/characters/region_01/CHAR-001_ARIS/approved/CHAR-001_ARIS_outfit_v01.png"
       ],
       "note": "Explicit PO approval: 'ok duyệt.nice'. Moved unmodified (identical SHA-256) from review/ to approved/. Complete 2D character reference package (6 sheets) for CHAR-001 ARIS is now approved and locked; ready as reference for 3D cel-shaded model production (ADR-0010)."
+    },
+    {
+      "date": "2026-12-29",
+      "event": "approved",
+      "by": "Product Owner",
+      "files": [
+        "assets/art/characters/region_01/CHAR-001_ARIS/approved/CHAR-001_ARIS_walk_sheet_v01.png",
+        "assets/art/characters/region_01/CHAR-001_ARIS/approved/CHAR-001_ARIS_walk_sheet_v01.json"
+      ],
+      "note": "Explicit PO approval: 'cho hoạt ảnh của cả 2 vào bản chính thức luôn tôi duyệt nhé' (G28). Idle and walk, four directions, built with build_sheet.py from the approved v01 sheets; SHA-256 32c9db0950c091bfd2d5aa5342147253aad8c4757f3cf4b546f3e8cb649a8304. The approval also names CHAR-002, recorded in its task file."
     }
   ]
 }
