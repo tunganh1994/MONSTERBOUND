@@ -92,7 +92,7 @@ Do not force the environment to use character proportions, or characters to use 
 | Shape language | Rounded, chunky, simple, slightly exaggerated |
 | Detail density | A few large readable shapes. The ground behind characters stays simpler than the characters |
 
-In the game, new people and creatures are **2D sprite animations first**, shown inside the 3D cel-shaded environment (G23, [ADR-0011](../decisions/ADR/0011-hybrid-2d-sprite-first.md)). The existing 3D character work is kept but not continued unless the Product Owner asks.
+In the game, new people and creatures are **2D sprite animations**, shown inside the 3D cel-shaded environment (G23, [ADR-0011](../decisions/ADR/0011-hybrid-2d-sprite-first.md)). 3D characters are no longer made (G29); the earlier work is kept as history only.
 
 **Never:** photorealism 路 pixel art 路 low-poly minimalism 路 realistic or mature anime 路 super-deformed figures under 2 heads 路 painterly or airbrushed rendering 路 glossy plastic 3D 路 glow around figures 路 sketchy or broken lines 路 pale, greyish colour.
 
@@ -205,7 +205,7 @@ IDs are stable and never reused. Use English names and filenames. Never identify
 
 ### 4.3 From drawing to 3D model
 
-Only if the Product Owner asks for a 3D character; new characters are 2D sprites first (G23).
+For environment objects and props only. Characters and creatures are 2D (G29), so the lines below about eyes, hair and movement are history.
 
 The goal: a screenshot of the model, at the same angle, could be mistaken for the drawing.
 
@@ -268,7 +268,7 @@ These are considerations, not decisions. The visual requirements in sections 1鈥
 | Stylized materials | Matte, few textures, flat colour. Avoid realistic roughness and metal response |
 | Shadow rendering | Shadow edge and tint must match the cel style. In the prototype, the two renderers added shadowed lights with different brightness, so compare both |
 | Character readability | Test at the current camera and size (STYLE-07), by day and by night |
-| Mobile performance | Neither the new camera nor 3D characters have been measured on the phone yet (G15). If the style cannot be reached on Android, report options and trade-offs; never lower the standard silently (G10) |
+| Mobile performance | The new camera with the 2D Aris has not been measured on the phone yet (G29). If the style cannot be reached on Android, report options and trade-offs; never lower the standard silently (G10) |
 | Day/night lighting | Reference A shows daylight only. There is no approved night reference in this guide yet |
 
 ---

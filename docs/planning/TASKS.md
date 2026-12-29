@@ -7,8 +7,8 @@
 - [x] M0-02 Inspect available Godot stable versions and recommend exact pin. *(ADR-0001: 4.7.2 cho M0.2)*
 - [ ] M0-03 Prototype 3D environment + character + camera + lighting. *(cảnh đã chạy trên Windows và Redmi K100 Pro Max với nhân vật 2D tạm và camera B; nhân vật theo hướng 2D sprite trước, [ADR-0011](../decisions/ADR/0011-hybrid-2d-sprite-first.md))*
 - [x] M0-04 Verify Windows run/export. *(bản debug, 2026-12-27)*
-- [ ] M0-05 Verify Android export/install/run on a physical device. *(export APK debug đạt; chưa cài lên máy)*
-- [ ] M0-06 Benchmark renderer and document minimum target device.
+- [x] M0-05 Verify Android export/install/run on a physical device. *(hai APK debug đã cài và chạy trên Redmi K100 Pro Max, 2026-12-27; xem PROGRESS, bước 5)*
+- [ ] M0-06 Benchmark renderer and document minimum target device. *(đo bằng Aris 2D, G29; bản đo đã sẵn sàng)*
 - [ ] M0-07 Decide orientation and input baseline. *(màn hình ngang trên Android: ADR-0008, đã duyệt; input chưa làm)*
 - [ ] M0-08 Establish project folders, naming conventions and Git ignore.
 - [ ] M0-09 Add boot scene and minimal smoke test.
@@ -17,8 +17,8 @@
 
 ### AI collaboration
 - [ ] AI-04 T-003: asset pipeline and first pilot asset. *([report](../handoffs/T-003_asset_pipeline/claude_report.md); the pilot waits for the Product Owner)*
-- [ ] AI-01 T-001: choose how to make the 3D model of Aris. *([task](../handoffs/T-001_aris_3d_model/task.md))*
-- [ ] AI-03 T-002: check that the Aris skeleton and animations can be reused for other humanoids. *([task](../handoffs/T-002_humanoid_reuse/task.md); PART B waits for the Product Owner)*
+- [x] AI-01 T-001: choose how to make the 3D model of Aris. *(stopped, no 3D characters: G29; [task](../handoffs/T-001_aris_3d_model/task.md))*
+- [x] AI-03 T-002: check that the Aris skeleton and animations can be reused for other humanoids. *(stopped, no 3D characters: G29; [task](../handoffs/T-002_humanoid_reuse/task.md))*
 - [ ] ARIS-2D-001: 2D Aris in a 3D scene, experiment. *([report](../handoffs/ARIS-2D-001/report.md); look accepted, now the standard, G25; new base views not assigned yet: front by ChatGPT, the other four by Antigravity, C19)*
 - [ ] DEMO-001: first playable demo of the full loop. *([report](../handoffs/DEMO-001/report.md); waits for the Product Owner to play it)*
 - [ ] AI-02 Check Codex CLI, Claude Code and Antigravity CLI on Windows with the existing plans, on a copy of the project.

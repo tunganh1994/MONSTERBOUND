@@ -1,6 +1,6 @@
 # PROJECT PROGRESS
 
-**Last updated:** 2026-12-27  
+**Last updated:** 2026-12-29  
 **Overall status:** PRE-PRODUCTION
 
 ## Completed
@@ -25,6 +25,7 @@
 - [x] Demo: giáo sư Vance có hoạt ảnh, dùng nguyên hình mẫu của tấm ảnh (2026-12-29).
 - [x] Demo: Aris bản nét, giữ nguyên dáng đi (G27); viết hướng dẫn dựng dáng đi (2026-12-29).
 - [x] Product Owner duyệt hoạt ảnh của Aris và giáo sư Vance làm bản chính thức (G28, 2026-12-29).
+- [x] Ngừng nhân vật 3D: T-001, T-002 và bộ 27 xương dừng, giữ làm lịch sử (G29, 2026-12-29).
 
 ## In progress
 - [ ] Đưa tài liệu lên GitHub repository `tunganh1994/MONSTERBOUND` (Public, C9).
@@ -48,7 +49,7 @@
     - Product Owner chọn hình mẫu (2026-12-27): `android_mobile_day.png` cho ban ngày, `android_compatibility_night.png` cho ban đêm. Đây là lựa chọn hình ảnh, chưa phải lựa chọn renderer.
     - Còn lại: Product Owner tự cầm máy thử và nhận xét.
   - [x] Điều chỉnh camera theo yêu cầu Product Owner (2026-12-27): chọn **phương án B, 1.8x**, góc 22°, nhân vật khoảng 15% chiều cao màn hình (thay mục tiêu ban đầu 8 đến 12%). Mức cũ là 1.0x, 17°, 30%. Ảnh so sánh: `m0_2/camera/`. Test 6/6 đạt.
-  - [ ] Bước 6: **hoãn đến khi nhân vật 3D đã duyệt có trong prototype** (G16, 2026-12-28). Khi đó đo lại đủ 12 cấu hình từ đầu và cần bản release mới. Số liệu với nhân vật 2D (2/12 cấu hình, `m0_2/android_test1/`) và với camera cũ (`m0_2/android_test1_old_camera/`) chỉ để tham khảo.
+  - [ ] Bước 6: đo bằng Aris 2D đã duyệt, camera G25 (G29, thay G16). Cảnh đo đã đổi nhân vật và camera, 54/54 test đạt trên Linux; ảnh: `m0_2/hero_2d/` (GPU mô phỏng). Đo lại đủ 12 cấu hình từ đầu trên Redmi K100 Pro Max. Số liệu cũ (`m0_2/android_test1/`, `m0_2/android_test1_old_camera/`) dùng nhân vật và camera khác, chỉ để tham khảo.
   - [ ] Bước 7 và 8: chưa bắt đầu.
 
 - Thử nghiệm ARIS-2D-001 (2026-12-28): Aris 2D trong cảnh 3D, bản 2 dáng mũm mĩm và camera như ảnh mẫu, chạy riêng tại `prototypes/aris_2d_001/`. Khung hình là hình tạm; chưa chạy trên Windows hoặc điện thoại. [Báo cáo](../handoffs/ARIS-2D-001/report.md). Product Owner đồng ý dáng này cho demo (G24).
@@ -64,4 +65,4 @@
 - Project/world/creature names are provisional.
 
 ## Next action
-Product Owner chơi thử DEMO-001 và nhận xét. Product Owner chọn asset thử nghiệm cho quy trình mới ([T-003](../handoffs/T-003_asset_pipeline/claude_report.md)). Bài 1 và bài 2 trên Redmi K100 Pro Max vẫn tạm dừng theo G16; điều kiện "nhân vật chính 3D" cần Product Owner sửa lại cho khớp G23.
+Product Owner chơi thử DEMO-001 và nhận xét. Product Owner chọn asset thử nghiệm cho quy trình mới ([T-003](../handoffs/T-003_asset_pipeline/claude_report.md)). Đo bài 1 trên Redmi K100 Pro Max bằng Aris 2D (G29), sau đó bài 2 và Godot 4.8.x.
