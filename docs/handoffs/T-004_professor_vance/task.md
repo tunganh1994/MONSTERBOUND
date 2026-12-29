@@ -195,6 +195,18 @@ Antigravity chỉ ghi phần này khi đã hoàn tất từng giai đoạn đư�
 
 ## 9. Asset Review Report (Claude)
 
+### Vòng 4: tấm tách lớp
+
+Một tấm tách lớp thay cho kế hoạch 7 ảnh ở vòng 3. Product Owner đồng ý ngày 2026-12-29: "Hợp lý đó".
+
+| Tấm | Kết quả | Lý do |
+|---|---|---|
+| Vance thứ nhất, PNG 1536×1024 (`concept/CHAR-002_PROFESSOR_VANCE_front_layers_v01.png`) | **PASS** cho đứng và nói chuyện | Hình to, nét sắc, viền đậm như Aris. Lỗi nhỏ: huy hiệu lưng áo lộ giữa hai chân, được phủ tối trong game |
+| Vance thứ hai, JPG 1344×756, bốn khung | **REVISION_REQUIRED** | Các lớp chỉ bằng nửa cỡ hình ghép sẵn nên phải phóng khoảng 2 lần; viền mảnh hơn Aris; vai áo, vạt áo và ống tay bị cắt thẳng ở mép; mắt và miệng nằm trên ô hồng; JPG có nhiễu. Thiết kế gần tấm concept hơn |
+| Aris, PNG 1536×1024 | **PASS** cho góc chính diện | Ghép lại gần đúng hình mẫu, sắc hơn hình đang dùng. Lỗi nhỏ: tay và giày hai bên vẽ cùng một hướng (lật trong code), thiếu mũi, tay áo và cổ giày vẽ trùng ở hai lớp. Cần thêm ba tấm phải, sau, trái để đi bốn hướng |
+
+PASS không phải Product Owner approval.
+
 ### Vòng 2: ảnh chính diện
 
 - **Kết quả: REVISION_REQUIRED** (lỗi nhỏ, không cần vẽ lại)
@@ -271,5 +283,6 @@ PASS không phải Product Owner approval.
 ## 11. Tích hợp (Claude)
 
 - Chỉ thực hiện sau Product Owner approval.
+- Hình tạm trong demo từ ngày 2026-12-29: `assets/placeholder/characters/vance/`, xem [DEMO-001](../DEMO-001/report.md). Tích hợp chính thức chờ duyệt.
 - File game, pull request và kết quả test runtime:
 - Lời nghiệm thu trong game:

@@ -6,4 +6,5 @@
 | `placeholder/valley.scn` | Tạo bằng code: `scripts/prototype/bake_valley.gd`, chuyển từ cảnh mẫu trong cùng thư mục | Thuộc dự án, chỉ dùng cho prototype |
 | `placeholder/icon.png` | Cắt từ `characters/lynx.png` bằng `bake_valley.gd` | Icon tạm |
 | `prototypes/aris_2d_001/sprites/*.png` | Cắt ghép bằng `prototypes/aris_2d_001/tools/build_sheet.py` từ ảnh CHAR-001 đã duyệt | Hình tạm cho thử nghiệm ARIS-2D-001, chưa duyệt làm asset |
+| `placeholder/characters/vance/`, `placeholder/characters/aris/` và hai tấm gốc `*_front_layers_v01.png` | Cắt bằng `tools/characters/build_layer_atlas.py` từ hai tấm tách lớp Product Owner gửi ngày 2026-12-29, do ChatGPT tạo theo metadata của file | Hình tạm. Quyền dùng thương mại chờ Product Owner xác nhận |
 | `placeholder/characters/aris_placeholder_sheet.png` | Bản sao của sheet ở dòng trên, dùng cho demo | Hình tạm, chưa duyệt làm asset |

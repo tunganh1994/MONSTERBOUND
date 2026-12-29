@@ -36,9 +36,16 @@ Sửa theo góp ý của Product Owner: "các hoạt ảnh, hiệu ứng đi và
 - Khi nói chuyện, Aris bước sang bên để không che giáo sư. Giáo sư thở nhẹ.
 - **Hình giáo sư chưa đổi.** Hình mới thuộc phần việc của Nexus và Antigravity (C17).
 
+## Bản 3 (2026-12-29)
+- Giáo sư Vance thay hình cũ, ghép từ một tấm tách lớp: thở, tóc và áo đung đưa, đèn lồng lắc, chớp mắt, mấp máy miệng và đổi tay theo từng câu thoại. File `professor.png` cũ giữ nguyên.
+- `LayeredFigure` dùng chung cho mọi nhân vật có tấm tách lớp: thêm một file trong `tools/characters/layouts/` rồi chạy `build_layer_atlas.py`.
+- Aris mới đã dựng được đứng, chớp mắt, nói và đi về phía camera, **chưa thay Aris trong demo** vì chưa có hướng phải, sau và trái.
+- GUT: 54/54 test đạt (Linux, Godot 4.7.2). Chưa đo hiệu năng, chưa chạy trên Windows và điện thoại. Lưới của mỗi nhân vật được dựng lại mỗi khung hình, cần đo khi có nhiều NPC.
+
 ## Hình tạm, chưa phải asset chính thức
 - Aris: 40 khung hình tạm của ARIS-2D-001. Chưa có hướng trái thật.
-- Giáo sư và ba sinh vật: ảnh đứng yên có từ prototype M0.2, tỉ lệ khác Aris mũm mĩm.
+- Giáo sư Vance: tấm tách lớp, chưa được duyệt làm asset.
+- Ba sinh vật: ảnh đứng yên có từ prototype M0.2, tỉ lệ khác Aris mũm mĩm.
 - Cây, đá, nhà, nước: hình khối dựng bằng code từ ARIS-2D-001.
 - Chưa có âm thanh, hoạt ảnh sinh vật và hình cho giao diện.
 
