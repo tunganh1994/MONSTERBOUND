@@ -2,6 +2,8 @@
 
 **Trạng thái: chưa giao.** Chỉ bắt đầu khi Product Owner nói rõ. Ảnh Aris đã duyệt không bị thay thế; đây là một phiên bản thử mới.
 
+> **Cập nhật 2026-12-29 (C19):** ảnh chính diện do ChatGPT dựng trước. Antigravity chỉ làm bốn ảnh còn lại sau khi Product Owner duyệt ảnh đó.
+
 ## Việc cần làm
 Vẽ 5 ảnh gốc của CHAR-001 Aris theo dáng mũm mĩm, ngộ nghĩnh: trước, ba phần tư, sau, bên phải, bên trái. Chưa vẽ khung hoạt ảnh.
 
