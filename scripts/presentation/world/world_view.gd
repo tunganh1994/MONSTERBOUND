@@ -7,6 +7,8 @@ signal battle_started(battle: Battle)
 signal neighbour_changed(npc_id: String)
 
 const PROFESSOR := "npc.professor"
+const PROFESSOR_RIG := "res://assets/placeholder/characters/vance/vance_rig.json"
+const PROFESSOR_HEIGHT := 2.7
 const PROFESSOR_PLACE := Vector3(1.9, 0.0, 1.5)
 const TALK_DISTANCE := 2.3
 const SIDE_STEP := 1.35
@@ -14,6 +16,7 @@ const SIDE_STEP := 1.35
 var neighbour := ""
 
 var _session: GameSession
+var _professor: LayeredFigure
 
 @onready var player: Player = $Player
 @onready var _camera: AreaCamera = $Camera3D
@@ -51,12 +54,8 @@ func _add_professor() -> void:
 	var professor := StaticBody3D.new()
 	professor.name = "Professor"
 	professor.position = PROFESSOR_PLACE
-	var figure := Standee.create(PROFESSOR, AreaCamera.PITCH_DEGREES)
-	professor.add_child(figure)
-	# Slow breathing, so that the still drawing does not look like a signboard.
-	var breath := figure.create_tween().set_loops().set_trans(Tween.TRANS_SINE)
-	breath.tween_property(figure, "scale:y", figure.scale.y * 1.018, 1.1)
-	breath.tween_property(figure, "scale:y", figure.scale.y, 1.1)
+	_professor = LayeredFigure.create(PROFESSOR_RIG, PROFESSOR_HEIGHT, AreaCamera.PITCH_DEGREES)
+	professor.add_child(_professor)
 	professor.add_child(Standee.shadow(1.5))
 	var shape := CollisionShape3D.new()
 	var cylinder := CylinderShape3D.new()
@@ -113,6 +112,16 @@ func face_neighbour() -> void:
 		step.tween_callback(_look_at_neighbour)
 	else:
 		_look_at_neighbour()
+
+
+## The person moves the mouth while a line is on screen. An empty text ends the conversation.
+func speak(npc_id: String, text: String) -> void:
+	if npc_id != PROFESSOR:
+		return
+	if text == "":
+		_professor.hush()
+	else:
+		_professor.talk(text)
 
 
 func _step_to(x: float) -> void:

@@ -63,6 +63,7 @@ func _enter_world(notice: String) -> void:
 	world.battle_started.connect(_start_battle)
 	_hud.talk_requested.connect(_talk)
 	_hud.busy_changed.connect(_pause_world)
+	_hud.line_shown.connect(world.speak)
 	add_child(_hud)
 	add_child(world)
 	_hud.refresh()
