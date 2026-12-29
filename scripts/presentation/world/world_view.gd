@@ -16,7 +16,7 @@ const SIDE_STEP := 1.35
 var neighbour := ""
 
 var _session: GameSession
-var _professor: LayeredFigure
+var _professor: StandingFigure
 
 @onready var player: Player = $Player
 @onready var _camera: AreaCamera = $Camera3D
@@ -54,7 +54,7 @@ func _add_professor() -> void:
 	var professor := StaticBody3D.new()
 	professor.name = "Professor"
 	professor.position = PROFESSOR_PLACE
-	_professor = LayeredFigure.create(PROFESSOR_RIG, PROFESSOR_HEIGHT, AreaCamera.PITCH_DEGREES)
+	_professor = StandingFigure.create(PROFESSOR_RIG, PROFESSOR_HEIGHT, AreaCamera.PITCH_DEGREES)
 	professor.add_child(_professor)
 	professor.add_child(Standee.shadow(1.5))
 	var shape := CollisionShape3D.new()

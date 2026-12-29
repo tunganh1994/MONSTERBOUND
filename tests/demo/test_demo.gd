@@ -210,7 +210,7 @@ func test_the_professor_talks_while_the_world_stands_still() -> void:
 	_press("UI_NEW_GAME")
 	await wait_physics_frames(2)
 	await _walk_to(1.0, 2.6)
-	var professor: LayeredFigure = _demo.world.find_children("*", "LayeredFigure", true, false)[0]
+	var professor: StandingFigure = _demo.world.find_children("*", "StandingFigure", true, false)[0]
 	_demo.world.neighbour_changed.emit(_demo.world.neighbour)
 	_demo._talk()
 	assert_false(_demo.world.can_process())

@@ -9,7 +9,7 @@ Dành cho Claude, ChatGPT và Antigravity. Đọc trước khi dựng nhân vậ
 | Nhân vật | Cách làm |
 |---|---|
 | Đi lại | Từ ảnh nguyên người của từng hướng, cắt lớp, uốn theo bảng dáng bên dưới, xuất sprite sheet |
-| Đứng yên, nói chuyện | Một tấm tách lớp chính diện và `LayeredFigure` ([ví dụ](../../tools/characters/layouts/vance_front.py)). Không dùng cách này để đi |
+| Đứng yên, nói chuyện | Giữ **nguyên hình ghép sẵn**, chỉ uốn nhẹ và dán thêm mí mắt, miệng: `StandingFigure`, xem mục 6 |
 
 ## 1. Ảnh cần có
 
@@ -69,11 +69,20 @@ Z=1.5 SHARP=0.8 TRIM=192,16 python3 build_sheet.py <thư mục approved của Ar
 4. Kém hơn bản chuẩn ở bất kỳ câu nào thì sửa tiếp, chưa gửi.
 5. Bản đang dùng trong demo giữ nguyên cho đến khi Product Owner thích bản thay thế.
 
+## 6. Nhân vật đứng yên
+
+Mẫu: giáo sư Vance ([`vance.py`](../../tools/characters/figures/vance.py), [`build_standing_figure.py`](../../tools/characters/build_standing_figure.py)).
+
+- Cần một tấm ảnh có hình ghép sẵn chính diện, cao từ 560 px, cùng các lớp mắt (nửa nhắm, nhắm) và miệng (khép, mở nhỏ, mở to, tròn). Không cần tách tay, áo, tóc.
+- Hình ghép sẵn giữ nguyên từng nét. Shader chỉ làm thân thở, tóc và vạt áo đung đưa, đồ vật treo lắc nhẹ, đầu và tay cử động khi nói.
+- Mỗi lần xong, đặt hình trong game cạnh hình mẫu và đếm đủ: hai tay, đồ vật cầm tay, phụ kiện.
+
 ## Đã thử và hỏng
 
 | Cách làm | Kết quả | Bài học |
 |---|---|---|
 | Ghép Aris từ tấm tách lớp rồi nhấc cả chân lên xuống (2026-12-29) | Bị từ chối: "đi như robot xong lại còn như dị tật thế kia" | Không gập gối, tay gần như không vung, các khối rời ghép cứng, tỷ lệ lệch. Hình sắc không bù được dáng đi sai |
+| Ghép giáo sư Vance từ từng lớp (2026-12-29) | Product Owner: "tay bị khuất sau áo+ mất đi quyển sách rồi đó" | Tự ghép lại thì lệch so với hình mẫu. Dùng nguyên hình mẫu |
 | Gửi video khi chưa so với dáng đi đang được thích | Product Owner phải tự phát hiện lỗi | Luôn làm mục 5 trước |
 | Chỉ nhìn ảnh tĩnh để đánh giá | Ảnh tĩnh của bản hỏng trông ổn | Phải xem các khung liên tiếp của cả vòng đi |
 | Mẫu đi đầu tiên (2026-12-27) | Bị từ chối vì đầu và mắt nhìn camera | Mặt theo hướng đi |

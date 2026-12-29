@@ -37,14 +37,14 @@ Sửa theo góp ý của Product Owner: "các hoạt ảnh, hiệu ứng đi và
 - **Hình giáo sư chưa đổi.** Hình mới thuộc phần việc của Nexus và Antigravity (C17).
 
 ## Bản 3 (2026-12-29)
-- Giáo sư Vance thay hình cũ, ghép từ một tấm tách lớp: thở, tóc và áo đung đưa, đèn lồng lắc, chớp mắt, mấp máy miệng và đổi tay theo từng câu thoại. File `professor.png` cũ giữ nguyên.
-- `LayeredFigure` dùng chung cho mọi nhân vật có tấm tách lớp: thêm một file trong `tools/characters/layouts/` rồi chạy `build_layer_atlas.py`.
+- Giáo sư Vance thay hình cũ, dùng nguyên hình mẫu trên tấm ảnh ChatGPT, tay cầm sách và đèn lồng: thở, tóc và áo đung đưa, chớp mắt, mấp máy miệng, đầu và tay cử động khi nói. File `professor.png` cũ giữ nguyên.
+- `StandingFigure` dùng chung cho nhân vật đứng yên: thêm một file trong `tools/characters/figures/` rồi chạy `build_standing_figure.py`. Phần uốn hình chạy trên GPU, mỗi nhân vật một lệnh vẽ.
 - Aris dùng bản xuất nét `aris_placeholder_sheet_v02.png` (G26): cùng 40 dáng đi của bản 2, lớn 1,5 lần, bộ nhớ GPU gần bằng bản cũ (41 MB). Cách dựng và các cách đã hỏng: [WALK_ANIMATION_GUIDE](../../art/WALK_ANIMATION_GUIDE.md). Sheet cũ giữ nguyên.
-- GUT: 53/53 test đạt (Linux, Godot 4.7.2). Chưa đo hiệu năng, chưa chạy trên Windows và điện thoại. Lưới của mỗi nhân vật được dựng lại mỗi khung hình, cần đo khi có nhiều NPC.
+- GUT: 53/53 test đạt (Linux, Godot 4.7.2). Chưa đo hiệu năng, chưa chạy trên Windows và điện thoại.
 
 ## Hình tạm, chưa phải asset chính thức
 - Aris: 40 khung hình tạm của ARIS-2D-001. Chưa có hướng trái thật.
-- Giáo sư Vance: tấm tách lớp, chưa được duyệt làm asset.
+- Giáo sư Vance: hình mẫu trên tấm tách lớp, chưa được duyệt làm asset.
 - Ba sinh vật: ảnh đứng yên có từ prototype M0.2, tỉ lệ khác Aris mũm mĩm.
 - Cây, đá, nhà, nước: hình khối dựng bằng code từ ARIS-2D-001.
 - Chưa có âm thanh, hoạt ảnh sinh vật và hình cho giao diện.
