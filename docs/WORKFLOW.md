@@ -20,7 +20,7 @@ What each agent may and may not do is in [AGENTS.md](../AGENTS.md#roles-and-boun
 | Choosing a tool or method | Summarizes | If it affects architecture | Researches | 1 |
 | Before a release | Does it and tests | Reviews | If visuals changed | 1 |
 
-1. A task that needs more than one agent gets `docs/handoffs/T-xxx_<name>/task.md`, copied from [COLLAB_TASK_TEMPLATE.md](handoffs/COLLAB_TASK_TEMPLATE.md). Small tasks do not.
+1. A task that needs more than one agent gets `docs/handoffs/T-xxx_<name>/task.md`, copied from [COLLAB_TASK_TEMPLATE.md](handoffs/COLLAB_TASK_TEMPLATE.md). Small tasks do not. Take the next free number from [TASKS](planning/TASKS.md); T-004 was used twice by mistake, so name those two together with their asset ID.
 2. Each called agent writes its own `<agent>_report.md` there, at most 40 lines: proposal, reasons with decision IDs, risks, open questions.
 3. Claude summarizes in `task.md`. The Product Owner decides.
 4. Each decision becomes its own row with an ID in the Decision Register, linked to an ADR when it is architectural.
@@ -34,9 +34,9 @@ Every task: [AGENTS.md](../AGENTS.md) and the related rows of the [Decision Regi
 | Small bug, ordinary code | The [TDD](technical/TDD.md) sections it touches |
 | Architecture, data model, save format | [ARCHITECTURE](architecture/ARCHITECTURE.md), [TDD](technical/TDD.md), related [ADRs](decisions/ADR/), related [GDD](design/GDD.md) sections |
 | Creating or changing images | [Visual Style Guide](art/MONSTERBOUND_VISUAL_STYLE_GUIDE.md) with its pre-flight checklist, the applicable [references](art/references/), and the registry for the asset: [character](art/CHARACTER_ASSET_REGISTRY.md), [creature](art/CREATURE_ASSET_REGISTRY.md) or [environment](art/ENVIRONMENT_ASSET_REGISTRY.md) |
-| Shaders, rendering, lighting | [Visual Style Guide](art/MONSTERBOUND_VISUAL_STYLE_GUIDE.md) and its [references](art/references/), [ADR-0002](decisions/ADR/0002-renderer-selection.md), [ADR-0010](decisions/ADR/0010-3d-cel-shaded-characters.md), related [TDD](technical/TDD.md) sections |
+| Shaders, rendering, lighting | [Visual Style Guide](art/MONSTERBOUND_VISUAL_STYLE_GUIDE.md) and its [references](art/references/), [ADR-0002](decisions/ADR/0002-renderer-selection.md), [ADR-0009](decisions/ADR/0009-clean-line-art-direction.md), [ADR-0011](decisions/ADR/0011-hybrid-2d-sprite-first.md), related [TDD](technical/TDD.md) sections |
 | 2D sprite animation | Everything for images, plus the [walk animation guide](art/WALK_ANIMATION_GUIDE.md) (Vietnamese), the asset's `task.md`, [ADR-0011](decisions/ADR/0011-hybrid-2d-sprite-first.md) and [TDD](technical/TDD.md) section 7.1 |
-| 3D model (environment and props only, G29) | Everything for images, plus [ADR-0010](decisions/ADR/0010-3d-cel-shaded-characters.md), [ADR-0011](decisions/ADR/0011-hybrid-2d-sprite-first.md) and [TDD](technical/TDD.md) section 7.1 |
+| 3D model (environment and props only, G29) | Everything for images, plus [ADR-0009](decisions/ADR/0009-clean-line-art-direction.md), [ADR-0011](decisions/ADR/0011-hybrid-2d-sprite-first.md) and [TDD](technical/TDD.md) section 7 |
 | Reviewing a delivered asset | The asset's `task.md`, manifest and files, and sections 3 and 7 of the [Visual Style Guide](art/MONSTERBOUND_VISUAL_STYLE_GUIDE.md) |
 | Story, game design | [GDD](design/GDD.md) and [STORY_DESIGN_GUIDE](design/STORY_DESIGN_GUIDE.md) |
 | New milestone | The full list in [CLAUDE.md](../CLAUDE.md), section "Document authority" |
@@ -99,10 +99,8 @@ Starting limits, to adjust after the first asset task: ChatGPT 2 calls per task 
 8. The Product Owner merges the accepted pull request (see [Approval](#approval)).
 
 ## Git recommendation
-- `main`: stable, reviewed state.
-- `develop`: integration branch if the project benefits from it.
-- `feature/<short-name>`: isolated work.
+- `claude/project-thread-g454ap`: the shared branch. Start from it and open pull requests into it. There is no `main` or `develop` branch.
+- One short-lived branch per task, for example `claude/<name>`, `chatgpt/<name>` or `antigravity/<name>`.
 - Commit small coherent changes.
-- Do not merge unreviewed large changes directly into `main`.
 
 For a solo project, keep branching lightweight; do not add process overhead without value.

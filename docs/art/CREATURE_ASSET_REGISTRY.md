@@ -32,6 +32,8 @@ One row per asset. Visual rules are in [MONSTERBOUND_VISUAL_STYLE_GUIDE.md](MONS
 
 > **Cleanup note (2026-12-28):** Failed v01 files (`CREATURE-001_EMBERCUB_identity_v01.jpg`, `turnaround_v01.jpg`, `development_v01.jpg`) were deleted per explicit PO approval following Quality Audit; design identity and 6 HEX palette below are preserved.
 
+> **To check at the next review:** the dark outline below is navy `#1B2A4A`, while STYLE-04 asks for a warm near-black of about `#1A0E10`. The GDD calls this type "Flame", not "Fire". Both points were found on 2026-12-29 and are not decided.
+
 ### Color Palette (Preserved 6 HEX Values)
 
 | Swatch Name | HEX |

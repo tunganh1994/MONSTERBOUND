@@ -1,32 +1,30 @@
-# MONSTERBOUND — Starter Package
+# MONSTERBOUND
 
-Bộ khởi tạo dự án cho một game Monster Collecting RPG quy mô lớn, phong cách HD-2D.
+Dự án game Monster Collecting RPG quy mô lớn: nhân vật và sinh vật 2D trong môi trường 3D.
 
 ## Định hướng đã chốt
-- Engine: Godot 4.x (minor version sẽ được pin tại Milestone 0)
+- Engine: Godot 4.7.2 cho prototype; phiên bản cho Foundation chốt khi đóng Milestone 0
 - Ngôn ngữ: GDScript
 - Nền tảng phát hành chính thức: Windows, Android và iOS (build và kiểm thử iOS chờ môi trường macOS/Xcode)
-- Đồ họa: hybrid HD-2D — nhân vật và sinh vật ưu tiên 2D sprite, dáng mũm mĩm khoảng 2,5 đầu, trong môi trường 3D cel shading, outline rõ (tên gọi nội bộ)
-- Chế độ: single-player, offline trước
-- Repository: GitHub repository mới
-- Tên dự án và thuật ngữ hiện tại là provisional, có thể đổi qua ADR
+- Đồ họa: nhân vật và sinh vật là 2D sprite, không dùng nhân vật 3D (G29); người có dáng mũm mĩm khoảng 2,5 đầu; môi trường 3D cel shading, outline rõ. "HD-2D" chỉ là tên gọi nội bộ
+- Chế độ: single-player, offline trước; PvP online là dự án riêng sau Vertical Slice (ADR-0012)
+- Tên dự án và thuật ngữ hiện tại là provisional
 
 ## Bắt đầu nhanh
-1. Tạo repository GitHub mới tên `MONSTERBOUND` (hoặc tên bạn muốn).
-2. Giải nén package này vào thư mục gốc repository.
-3. Commit lần đầu: `docs: add MONSTERBOUND project starter package`.
-4. Cài Git, Godot 4.x stable và Claude Code.
-5. Mở Claude Code tại thư mục repository.
-6. Gửi prompt trong `docs/handoffs/MILESTONE_0_HANDOFF.md`.
-7. Yêu cầu Claude trình bày kế hoạch trước; chỉ triển khai sau khi bạn duyệt.
+1. Lấy nhánh dùng chung mới nhất: `claude/project-thread-g454ap`.
+2. Cài công cụ theo `docs/planning/M0.2_SETUP_GUIDE.md`.
+3. Mở `project.godot` bằng Godot 4.7.2. Cảnh mặc định là cảnh đo M0.2; bản chơi thử là `scenes/demo/demo_main.tscn`.
+4. AI đọc `AGENTS.md`, `CLAUDE.md` và Decision Register trước khi làm việc.
 
 ## Nguồn sự thật
-- `CLAUDE.md`: quy tắc làm việc dành cho Claude Code.
+- `docs/decisions/DECISION_REGISTER.md`: mọi quyết định đã duyệt và lý do. Mục đang chờ hoặc hoãn: `docs/planning/M0.1_DECISION_MATRIX.md`.
+- `AGENTS.md`: quy tắc và vai trò chung cho mọi AI. `CLAUDE.md`: phần bổ sung cho Claude Code. `docs/WORKFLOW.md`: quy trình làm việc.
+- `docs/art/MONSTERBOUND_VISUAL_STYLE_GUIDE.md`: nguồn duy nhất về phong cách hình ảnh.
 - `docs/design/GDD.md`: game cần trở thành sản phẩm gì.
 - `docs/design/STORY_DESIGN_GUIDE.md`: tài liệu định hướng cốt truyện và thiết kế do Product Owner cung cấp; khi khác với quyết định đã duyệt thì theo Decision Register.
 - `docs/technical/TDD.md`: hệ thống dự kiến được xây dựng như thế nào.
 - `docs/architecture/ARCHITECTURE.md`: ranh giới và nguyên tắc kiến trúc.
-- `docs/planning/ROADMAP.md`: các giai đoạn phát triển.
+- `docs/planning/ROADMAP.md` và `docs/planning/MILESTONES.md`: các giai đoạn phát triển. `docs/planning/MASTER_DEVELOPMENT_ROADMAP.md` là bản tổng hợp để dễ đọc.
 - `docs/planning/TASKS.md`: công việc hiện tại.
 - `docs/reports/PROGRESS.md`: trạng thái thực tế.
 - `docs/decisions/ADR/`: quyết định kiến trúc đã được chấp thuận.

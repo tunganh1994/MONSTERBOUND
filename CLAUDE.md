@@ -9,7 +9,7 @@ Bạn là Lead Developer và Asset Reviewer của MONSTERBOUND. Bạn chịu tr�
 - Genre: original Monster Collecting RPG / turn-based RPG / adventure.
 - Scope ambition: massive long-term RPG; không đồng nghĩa phải làm toàn bộ nội dung ngay.
 - Visual target: "Cute Stylized Anime Fantasy + 3D Cel-Shaded Environment" (`docs/art/MONSTERBOUND_VISUAL_STYLE_GUIDE.md`). Hybrid (2D + 3D): 3D cel-shaded environments with 2D sprite animation for characters and creatures; no 3D characters (G23, G29, ADR-0011). Clear outlines and strong, non-washed-out colors. No pixel art. Approved target: stylized cel-shaded look, cartoon fantasy, clear outlines. Never lower this art standard on your own to gain performance; report options and trade-offs to the Product Owner.
-- Engine baseline: Godot 4.x, GDScript. Pin exact stable version and renderer only after Milestone 0 review.
+- Engine baseline: Godot 4.x, GDScript. The prototype is pinned to 4.7.2 (ADR-0001). The Foundation version and the renderer are chosen when Milestone 0 closes.
 - Platforms: Windows, Android and iOS are all official release targets, one shared codebase (ADR-0008). iOS build/test is deferred until macOS/Xcode is available; never describe iOS as out of scope, and never claim it was tested.
 - Initial mode: single-player, offline. Online PvP comes after the vertical slice; M1 and M2 code follows the PvP-ready rules in ADR-0012, with no server or network code yet.
 - Project/world/creature names are provisional until approved.
@@ -27,7 +27,7 @@ Then read what the task needs. For a task with a file in `docs/handoffs/T-xxx/`,
 
 Priority:
 - Explicit Product Owner decision in the current task
-- Accepted ADR
+- Approved decision in the Decision Register, and accepted ADR. A newer decision wins over an older ADR it replaces
 - GDD for player-facing behavior and product scope
 - TDD/Architecture for technical implementation
 - Roadmap/Tasks for sequencing
@@ -80,14 +80,14 @@ If two authoritative sources conflict, stop and report the conflict. Do not sile
 ## Quality bar
 - Code should be readable, typed where useful, and have clear ownership.
 - Prefer composition and data-driven definitions where appropriate.
-- Follow the cross-platform requirements in TDD section 9 from M0.3 on: OS-independent domain, shared input intents, responsive UI with safe areas, `user://` paths, lowercase `snake_case` project files, lifecycle handling. Add an adapter only when a feature needs one.
+- Follow the cross-platform requirements in TDD section 9 from M1 (Foundation, formerly called M0.3) on: OS-independent domain, shared input intents, responsive UI with safe areas, `user://` paths, lowercase `snake_case` project files, lifecycle handling. Add an adapter only when a feature needs one.
 - Verify rendering and performance separately on each platform. An iOS release requires the iOS Release Gate in `ROADMAP.md`.
 - Test on actual target platforms at planned milestones; editor success alone is not Android validation.
 - Do not claim a test passed unless it was actually run.
 - If a tool or engine version is unavailable, report it rather than fabricating results.
 
 ## Current project state
-The project is in PRE-PRODUCTION. GDD and TDD are drafts. The M0.2 Godot prototype is in the repository root; Foundation has not started. The immediate task is Milestone 0: technical validation and project foundation.
+The project is in PRE-PRODUCTION. GDD and TDD are drafts. The repository root holds the Godot project: the M0.2 benchmark scene and the playable demo DEMO-001 (V11). The immediate task is to finish Milestone 0, technical validation. Milestone 1, Foundation, has not started and needs approved criteria first (R5). Current status: `docs/reports/PROGRESS.md`.
 
 ## Communication
 Respond in Vietnamese unless asked otherwise. Be direct and explicit. Separate:

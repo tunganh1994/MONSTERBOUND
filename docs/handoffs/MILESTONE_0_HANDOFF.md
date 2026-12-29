@@ -1,5 +1,7 @@
 # CLAUDE CODE HANDOFF — MILESTONE 0
 
+> **Đã dùng xong, giữ làm lịch sử.** Bước này hoàn thành khi M0.1 đóng ngày 2026-12-27. Không gửi lại prompt này. Trạng thái hiện tại: [PROGRESS](../reports/PROGRESS.md).
+
 Bạn là Lead Developer của MONSTERBOUND. Hãy đọc `CLAUDE.md` và toàn bộ tài liệu liên quan trước khi đề xuất công việc.
 
 ## Goal

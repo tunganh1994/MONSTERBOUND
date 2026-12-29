@@ -1,6 +1,6 @@
 # ARIS-2D-001: Aris 2D trong cảnh 3D (thử nghiệm)
 
-Không phải hướng đồ hoạ chính thức. Aris 3D, bộ 27 xương và prototype M0.2 được giữ nguyên.
+Thử nghiệm đã xong và thành hướng chính thức (G25, G28, G29). Bản game dùng nằm ở `assets/characters/aris/`; thư mục này giữ công cụ và cảnh thử gốc.
 
 - **Chạy trong Godot 4.7.2:** mở `prototypes/aris_2d_001/aris_2d_001.tscn` rồi nhấn F6. Đi bằng mũi tên hoặc WASD, hoặc chạm giữ màn hình.
 - **`aris_2d.tscn`:** nhân vật (CharacterBody3D, CollisionShape3D, Sprite3D, Shadow, AnimationController).

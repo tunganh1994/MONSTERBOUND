@@ -23,6 +23,7 @@ Chọn phương án 1.
 | Nằm ở đâu | Nội dung đóng gói cùng game | File save JSON |
 
 - CreatureInstance tham chiếu loài bằng stable ID, không chép chỉ số.
+- *Bổ sung 2026-12-29 (O7, ADR-0012):* ID cá thể là duy nhất toàn cục, không phải số đếm theo từng save.
 - Level, XP, nature và evolution chưa có trong Vertical Slice.
 - ID đã phát hành không được đổi nghĩa hoặc dùng lại.
 

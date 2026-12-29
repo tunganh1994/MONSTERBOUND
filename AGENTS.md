@@ -1,6 +1,6 @@
 # AGENTS.md — MONSTERBOUND
 
-For Antigravity and any other AI agent working in this repository.
+For ChatGPT, Claude, Antigravity and any other AI agent working in this repository. Work from the shared branch `claude/project-thread-g454ap`; other branches may hold outdated rules.
 
 ## Mandatory rule for all visual assets
 

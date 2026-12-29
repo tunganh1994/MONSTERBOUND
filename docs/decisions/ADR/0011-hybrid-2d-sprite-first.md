@@ -1,6 +1,6 @@
 # ADR-0011: Đồ họa Hybrid, ưu tiên 2D Sprite Animation
 
-- Status: Accepted khi Product Owner merge pull request chứa file này. Hiệu năng và chất lượng chuyển động: Prototype Required
+- Status: Accepted (2026-12-28, Product Owner merge PR 10). Hiệu năng và chất lượng chuyển động: Prototype Required
 - Date: 2026-12-28
 - Decision owners: Product Owner
 - Thay thế: phần "model 3D" của nhân vật và sinh vật trong [ADR-0010](0010-3d-cel-shaded-characters.md), với asset làm mới.

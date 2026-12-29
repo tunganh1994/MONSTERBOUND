@@ -19,7 +19,7 @@ This directory stores original, PO-approved visual reference assets used for art
 
 ## Non-Negotiable Reference Image Rules
 
-> Rules 1 and 4 protect the files here. For new images, rules 2 and 3 apply to the current [`MASTER_CHARACTER_REFERENCE.png`](../../art/references/MASTER_CHARACTER_REFERENCE.png) instead of the JPEG.
+> Rules 1 and 4 protect the files here. For new images, rules 2 and 3 apply to the current [`MASTER_CHARACTER_REFERENCE.png`](../../art/references/MASTER_CHARACTER_REFERENCE.png) instead of the JPEG. It gives Aris's style and body shape only; his identity comes from the approved sheets ([guide, section 1.4](../../art/MONSTERBOUND_VISUAL_STYLE_GUIDE.md#14-reference-b-and-the-approved-aris-sheets)).
 
 1. **Preserve the original asset:** Do not re-encode, overwrite, replace, or search for an alternative image to substitute for `characters/aris_primary_style_reference.jpg`.
 2. **Never substitute text for the image:** Generic text descriptions must not replace passing the actual uploaded image file as the visual reference.

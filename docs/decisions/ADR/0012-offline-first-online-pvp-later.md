@@ -15,7 +15,7 @@ Product Owner trả lời ngày 2026-12-29: "tôi đồng ý cả 6 ý kiến tr
 3. **Chỉ offline.** Rẻ nhất, nhưng thêm PvP về sau sẽ khó.
 
 ## Decision
-Chọn phương án 1. Các điểm đã duyệt (O1 đến O7 trong Decision Register):
+Chọn phương án 1. Các điểm đã duyệt (O1 đến O8 trong Decision Register):
 
 - Bản đầu chơi đơn, offline. PvP online là dự án riêng, bắt đầu sau Vertical Slice.
 - Chơi cốt truyện không bao giờ cần mạng. Save trên máy vẫn là bản chính của tiến trình offline (ADR-0005).

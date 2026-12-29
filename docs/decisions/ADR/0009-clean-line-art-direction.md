@@ -1,11 +1,11 @@
 # ADR-0009: Phong cách vẽ 2D nét rõ trong môi trường 3D
 
-- Status: Accepted (2026-12-27), **thay một phần bởi [ADR-0010](0010-3d-cel-shaded-characters.md)**: nhân vật và sinh vật là model 3D, không còn là sprite 2D. Art Direction mục tiêu: Approved (2026-12-27). Cách vẽ sprite và chi phí trên máy thật: Prototype Required
+- Status: Accepted (2026-12-27). Phần sprite 2D **có hiệu lực lại** từ 2026-12-29: [ADR-0010](0010-3d-cel-shaded-characters.md) từng đổi sang model 3D, nhưng đã bị [ADR-0011](0011-hybrid-2d-sprite-first.md) thay (G29). Art Direction mục tiêu: Approved (2026-12-27). Cách vẽ sprite và chi phí trên máy thật: Prototype Required
 - Date: 2026-12-27
 - Decision owners: Product Owner
 - Thay thế: phần pixel art trong quyết định G1 cũ
 
-> Từ 2026-12-28, mọi chỗ bên dưới nói nhân vật hoặc sinh vật là sprite 2D chỉ để tra cứu. Outline, màu, cel shading, phạm vi phê duyệt và các quy định đi kèm vẫn có hiệu lực. Riêng cụm "DOF nổi bật" được thay bằng DOF nhẹ (G17, [Visual Style Guide](../../art/MONSTERBOUND_VISUAL_STYLE_GUIDE.md)).
+> Nhân vật và sinh vật là sprite 2D trong môi trường 3D. Tỷ lệ, cỡ trên màn hình và camera theo G25. Cụm "DOF nổi bật" được thay bằng DOF nhẹ (G17, [Visual Style Guide](../../art/MONSTERBOUND_VISUAL_STYLE_GUIDE.md)).
 
 ## Context
 G1 cũ chọn sprite pixel art. Sau khi xem các ảnh tham khảo, Product Owner muốn đường nét rõ, màu đậm và không nhợt nhạt. Môi trường 3D, ánh sáng và DOF vẫn giữ nguyên.

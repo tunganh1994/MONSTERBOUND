@@ -1,6 +1,6 @@
 # ARIS-2D-001: Báo cáo kỹ thuật
 
-- Trạng thái: chờ Product Owner đánh giá. Chưa asset nào được duyệt.
+- Trạng thái: **xong.** Dáng và camera thành chuẩn chung (G25), 40 khung hình được duyệt (G28), không dùng nhân vật 3D (G29). Nội dung bên dưới là báo cáo lúc 2026-12-28; các câu "chưa duyệt", "hình tạm" và "cần quyết định" không còn đúng.
 - Người làm: Claude, 2026-12-28. Nguồn yêu cầu: đặc tả ARIS-2D-001 của Product Owner.
 - Bản 2 (2026-12-28): theo phản hồi "nhân vật phải béo béo ngộ nghĩnh như ảnh này, góc camera cũng tầm ấy", Aris đổi sang dáng khoảng 2,5 đầu và camera đặt lại theo ảnh mẫu.
 - Không đổi: G1, ADR-0010, Aris 3D, Skeleton Contract, hệ gameplay. Không mua gì.
