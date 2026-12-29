@@ -13,8 +13,10 @@ Thiết kế nhân vật Professor Vance thành một nhân vật nguyên bản 
 
 Đây là nhân vật 2D sprite-first theo G23. Không tạo model 3D, rig hoặc animation trong task này.
 
+> **Cập nhật 2026-12-29:** ChatGPT tạo ảnh chính diện, theo lời Product Owner ở mục 10. Ở những chỗ bên dưới nói về ảnh concept hoặc ảnh chính diện, "Antigravity" được hiểu là ChatGPT. Phần sản xuất sau khi ảnh chính diện được duyệt vẫn thuộc Antigravity (cách đọc của Claude).
+
 **Quy trình sản xuất có cổng duyệt:**
-1. Antigravity tạo **một front-view concept toàn thân** trước.
+1. ChatGPT tạo **một front-view concept toàn thân** trước.
 2. Gửi front view vào review để Product Owner duyệt nhận diện, tỷ lệ, outfit, màu sắc và phụ kiện.
 3. Chỉ sau khi front view được Product Owner duyệt mới tiếp tục ba góc còn lại và hai sheets.
 4. Bàn giao đủ sáu deliverables theo Visual Style Guide 4.1; không tự chuyển bất kỳ file nào vào `approved/`.
@@ -178,7 +180,7 @@ Không bắt đầu tạo ảnh nếu master reference hoặc registry không tr
 - Không mua công cụ, đăng ký dịch vụ, dùng API trả phí hoặc phát sinh chi phí ngoài các công cụ/thuê bao hiện có nếu chưa được Product Owner cho phép.
 - Antigravity không tự duyệt asset của mình.
 
-## 8. Bàn giao (Antigravity)
+## 8. Bàn giao (ảnh chính diện: ChatGPT tạo, Product Owner tải lên; phần sau: Antigravity)
 
 Antigravity chỉ ghi phần này khi đã hoàn tất từng giai đoạn được phép:
 
@@ -229,6 +231,8 @@ PASS không phải Product Owner approval.
 - Outfit direction: approved qua ảnh tham chiếu và xác nhận trong cuộc trò chuyện ngày 2026-12-29.
 - Hair direction: long silver/white hair — approved ngày 2026-12-29.
 - Overall concept direction: middle-aged, energetic researcher/explorer, secret related to ancient energy sources — approved as direction; exact story details remain MISSING_CONTEXT.
+- Người tạo ảnh ban đầu, 2026-12-29: "tôi thấy chatgpt dựng khung hình ảnh rất đẹp nên từ giờ dựng ảnh ban đầu cứ để nó làm nhé".
+- Kết quả review vòng 1, 2026-12-29: "ok tôi đồng ý với bạn". Gồm cả đề xuất đèn lồng ở hông phải và lông vũ ở vai phải của giáo sư. Đây chưa phải lời duyệt ảnh chính diện.
 - Front concept / version:
 - Full six-sheet package / version:
 - Lời duyệt nguyên văn, ngày:
