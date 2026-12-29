@@ -3,7 +3,7 @@
 [ext_resource type="Script" path="res://scripts/presentation/battle/battle_view.gd" id="1"]
 [ext_resource type="Script" path="res://scripts/presentation/battle/battle_stage.gd" id="2"]
 [ext_resource type="Script" path="res://scripts/presentation/ui/safe_area.gd" id="3"]
-[ext_resource type="Texture2D" path="res://assets/placeholder/characters/aris_placeholder_sheet.png" id="4"]
+[ext_resource type="Texture2D" path="res://assets/placeholder/characters/aris_placeholder_sheet_v02.png" id="4"]
 
 [sub_resource type="Environment" id="env"]
 background_mode = 1
@@ -17,9 +17,9 @@ script = ExtResource("1")
 script = ExtResource("2")
 
 [node name="Aris" type="Sprite3D" parent="Stage"]
-transform = Transform3D(1, 0, 0, 0, 1.0263, 0, 0, 0, 1, 0, 1.26, 0)
+transform = Transform3D(1, 0, 0, 0, 1.0263, 0, 0, 0, 1, 0, 1.2242, 0)
 cast_shadow = 0
-pixel_size = 0.00654
+pixel_size = 0.00436
 alpha_cut = 2
 texture_filter = 5
 texture = ExtResource("4")

@@ -2,7 +2,7 @@
 
 [ext_resource type="Script" path="res://scripts/presentation/world/player.gd" id="1"]
 [ext_resource type="Script" path="res://scripts/presentation/world/sprite_walker.gd" id="2"]
-[ext_resource type="Texture2D" path="res://assets/placeholder/characters/aris_placeholder_sheet.png" id="3"]
+[ext_resource type="Texture2D" path="res://assets/placeholder/characters/aris_placeholder_sheet_v02.png" id="3"]
 
 [sub_resource type="CapsuleShape3D" id="shape"]
 radius = 0.38

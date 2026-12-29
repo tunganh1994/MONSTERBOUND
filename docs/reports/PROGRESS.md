@@ -23,6 +23,7 @@
 - [x] ChatGPT dựng ảnh ban đầu, Antigravity làm asset sản xuất từ ảnh đã duyệt (C19, 2026-12-29).
 - [x] Sao lưu dự án và khôi phục thử: 552 file khớp, test 6/6 đạt. Vị trí ảnh và tài liệu: [DATA_LOCATIONS_AND_BACKUP.md](DATA_LOCATIONS_AND_BACKUP.md) (2026-12-28).
 - [x] Demo: giáo sư Vance có hoạt ảnh, dựng từ một tấm tách lớp (2026-12-29). Hình tạm, chưa duyệt.
+- [x] Demo: Aris bản nét, giữ nguyên dáng đi (G26); viết hướng dẫn dựng dáng đi (2026-12-29).
 
 ## In progress
 - [ ] Đưa tài liệu lên GitHub repository `tunganh1994/MONSTERBOUND` (Public, C9).

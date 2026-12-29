@@ -39,8 +39,7 @@ Sửa theo góp ý của Product Owner: "các hoạt ảnh, hiệu ứng đi và
 ## Bản 3 (2026-12-29)
 - Giáo sư Vance thay hình cũ, ghép từ một tấm tách lớp: thở, tóc và áo đung đưa, đèn lồng lắc, chớp mắt, mấp máy miệng và đổi tay theo từng câu thoại. File `professor.png` cũ giữ nguyên.
 - `LayeredFigure` dùng chung cho mọi nhân vật có tấm tách lớp: thêm một file trong `tools/characters/layouts/` rồi chạy `build_layer_atlas.py`.
-- Aris trong demo **không đổi**. Bản ghép Aris từ tấm tách lớp bị Product Owner từ chối ngày 2026-12-29 ("đi như robot") và đã bỏ: các khớp cứng, không gập gối, không vung tay theo bước.
-- Bản nét hơn của Aris hiện tại nằm ở `aris_placeholder_sheet_v02.png`, chưa bật: cùng 40 dáng, lớn 1,5 lần, dung lượng GPU gần bằng bản cũ (41 MB). Tạo lại bằng `Z=1.5 SHARP=0.8 TRIM=192,16 build_sheet.py`.
+- Aris dùng bản xuất nét `aris_placeholder_sheet_v02.png` (G26): cùng 40 dáng đi của bản 2, lớn 1,5 lần, bộ nhớ GPU gần bằng bản cũ (41 MB). Cách dựng và các cách đã hỏng: [WALK_ANIMATION_GUIDE](../../art/WALK_ANIMATION_GUIDE.md). Sheet cũ giữ nguyên.
 - GUT: 53/53 test đạt (Linux, Godot 4.7.2). Chưa đo hiệu năng, chưa chạy trên Windows và điện thoại. Lưới của mỗi nhân vật được dựng lại mỗi khung hình, cần đo khi có nhiều NPC.
 
 ## Hình tạm, chưa phải asset chính thức
