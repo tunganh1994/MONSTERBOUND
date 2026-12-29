@@ -2,7 +2,7 @@ class_name LayeredFigure
 extends MeshInstance3D
 ## A person assembled from the parts of one drawing and moved like a paper puppet: breathing,
 ## wind in hair and clothes, blinking and talking. All parts share one atlas and one draw call.
-## The rig file is written by tools/characters/. Origin between the feet.
+## For people who stand still: it cannot walk. The rig file is written by tools/characters/. Origin between the feet.
 
 const SCHEMA_VERSION := 1
 ## Distance between two parts, so that the depth test keeps their order. In metres.
@@ -10,8 +10,6 @@ const LAYER_GAP := 0.002
 const BREATH_TIME := 3.0
 const BLINK_TIME := 0.2
 const MOUTHS: Array[String] = ["mouth_open_small", "mouth_open_wide", "mouth_closed", "mouth_round", "mouth_open_small", "mouth_closed"]
-## Time of two steps while walking.
-const WALK_TIME := 0.6
 const MOUTH_RATE := 8.0
 const LETTERS_PER_SECOND := 18.0
 ## One is chosen per line of a conversation, in this order.
@@ -27,11 +25,6 @@ var _time := 0.0
 var _next_blink := 2.0
 var _talk_left := 0.0
 var _lines := 0
-## Steps on the spot, towards the camera. The caller moves the node.
-var walking := false
-## 0 to 1: how far the figure has got into its walk.
-var _stride := 0.0
-var _step := 0.0
 var _names := {}
 ## 0 to 1: how far the talking hand is raised.
 var _lift := 0.0
@@ -112,8 +105,6 @@ func _process(delta: float) -> void:
 	_show("mouth", MOUTHS[int(_time * MOUTH_RATE) % MOUTHS.size()] if is_talking() else "mouth_smile")
 	_show("brows", "brows_raised" if is_talking() and fmod(_time, 2.6) < 0.9 else "brows_neutral")
 	_show("eyes", _eyes())
-	_stride = move_toward(_stride, 1.0 if walking else 0.0, delta * 8.0)
-	_step = fmod(_step + delta / WALK_TIME, 1.0) if _stride > 0.0 else 0.0
 	_draw_parts()
 
 
@@ -130,15 +121,7 @@ func _eyes() -> String:
 func _draw_parts() -> void:
 	var breath := sin(_time * TAU / BREATH_TIME)
 	var nod := sin(_time * 5.0) * 2.0 * _lift
-	var step := sin(_step * TAU) * _stride
-	# The body is highest while one foot passes the other.
-	var bounce := -10.0 * absf(step)
-	var rise := {
-		"": 0.0, "body": -2.2 * breath + bounce, "head": -3.0 * breath + nod + bounce * 0.8,
-		"leg_l": -34.0 * maxf(0.0, step), "leg_r": -34.0 * maxf(0.0, -step),
-		"arm_l": bounce + 10.0 * step, "arm_r": bounce - 10.0 * step,
-	}
-	var swing := {"arm_l": -9.0 * step, "arm_r": -9.0 * step}
+	var rise := {"": 0.0, "body": -2.2 * breath, "head": -3.0 * breath + nod}
 	var points := PackedVector3Array()
 	var uvs := PackedVector2Array()
 	var colors := PackedColorArray()
@@ -154,7 +137,7 @@ func _draw_parts() -> void:
 		var shift := Vector2(0.0, rise[part["follow"]])
 		# The rig counts angles against the clock, the drawing has y downwards.
 		var angle := -deg_to_rad(part["rotation"] + part["sway"] * 1.6 * sin(_time * 1.9 + centre.x * 0.01)
-				+ part["swing"] * (5.0 + 4.0 * _stride) * sin(_time * TAU / 1.5) + swing.get(part["follow"], 0.0))
+				+ part["swing"] * 5.0 * sin(_time * TAU / 1.5))
 		if part["slot"] == "hand_r" and part["name"] != "hand_r_relaxed":
 			angle += deg_to_rad(6.0 * sin(_time * 4.0)) * _lift
 			shift.y -= 14.0 * _lift

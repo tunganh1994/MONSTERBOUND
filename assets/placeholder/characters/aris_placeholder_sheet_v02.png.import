@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dpypp4gntjy7b"
-path="res://.godot/imported/aris_layers.png-fea0055280f72b9a33e75f1b931608a8.ctex"
+uid="uid://dif8pkwosnuf8"
+path="res://.godot/imported/aris_placeholder_sheet_v02.png-ce3c6859e2bd17fb9b0ec89cf4e5396c.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/placeholder/characters/aris/aris_layers.png"
-dest_files=["res://.godot/imported/aris_layers.png-fea0055280f72b9a33e75f1b931608a8.ctex"]
+source_file="res://assets/placeholder/characters/aris_placeholder_sheet_v02.png"
+dest_files=["res://.godot/imported/aris_placeholder_sheet_v02.png-ce3c6859e2bd17fb9b0ec89cf4e5396c.ctex"]
 
 [params]
 

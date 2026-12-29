@@ -203,7 +203,7 @@ Một tấm tách lớp thay cho kế hoạch 7 ảnh ở vòng 3. Product Owner
 |---|---|---|
 | Vance thứ nhất, PNG 1536×1024 (`concept/CHAR-002_PROFESSOR_VANCE_front_layers_v01.png`) | **PASS** cho đứng và nói chuyện | Hình to, nét sắc, viền đậm như Aris. Lỗi nhỏ: huy hiệu lưng áo lộ giữa hai chân, được phủ tối trong game |
 | Vance thứ hai, JPG 1344×756, bốn khung | **REVISION_REQUIRED** | Các lớp chỉ bằng nửa cỡ hình ghép sẵn nên phải phóng khoảng 2 lần; viền mảnh hơn Aris; vai áo, vạt áo và ống tay bị cắt thẳng ở mép; mắt và miệng nằm trên ô hồng; JPG có nhiễu. Thiết kế gần tấm concept hơn |
-| Aris, PNG 1536×1024 | **PASS** cho góc chính diện | Ghép lại gần đúng hình mẫu, sắc hơn hình đang dùng. Lỗi nhỏ: tay và giày hai bên vẽ cùng một hướng (lật trong code), thiếu mũi, tay áo và cổ giày vẽ trùng ở hai lớp. Cần thêm ba tấm phải, sau, trái để đi bốn hướng |
+| Aris, PNG 1536×1024 | **Không dùng cho Aris đi lại** | Hình sắc, nhưng Product Owner từ chối dáng đi ghép từ tấm này. Aris giữ bộ 40 khung hiện có |
 
 PASS không phải Product Owner approval.
 

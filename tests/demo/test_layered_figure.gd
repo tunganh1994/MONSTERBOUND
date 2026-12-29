@@ -2,7 +2,7 @@ extends GutTest
 ## People assembled from one layer sheet.
 
 const FOLDER := "res://assets/placeholder/characters/"
-const RIGS: Array[String] = ["vance/vance_rig.json", "aris/aris_rig.json"]
+const RIGS: Array[String] = ["vance/vance_rig.json"]
 
 
 func _make(rig: String) -> LayeredFigure:
@@ -41,14 +41,6 @@ func test_blinks_and_opens_the_eyes_again() -> void:
 			eyes.append(figure.shown("eyes"))
 	assert_has(eyes, "eyes_closed")
 	assert_eq(eyes[0], "eyes_open")
-
-
-func test_walking_keeps_one_foot_on_the_ground() -> void:
-	var figure := _make(RIGS[1])
-	figure.walking = true
-	for i in 40:
-		figure._process(0.03)
-		assert_almost_eq(figure.mesh.get_aabb().position.y, 0.0, 0.03)
 
 
 func test_a_broken_rig_is_refused() -> void:
