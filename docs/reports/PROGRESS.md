@@ -20,6 +20,7 @@
 - [x] Đổi phong cách đồ họa: người, NPC và sinh vật vẽ 2D nét rõ, thay pixel art (ADR-0009, 2026-12-27). *(phần hình vẽ 2D đã được thay bằng model 3D cel shading ngày 2026-12-28, ADR-0010; outline và màu giữ nguyên)*
 - [x] Quy trình cộng tác ba AI bằng Markdown và chính sách không phá hủy (C1 đến C9, 2026-12-28). Bổ sung duyệt bằng pull request và bảng tài liệu bắt buộc đọc (C10 đến C13), và phân lại vai trò Claude, Antigravity (C14 đến C16).
 - [x] Chốt vai trò và trạng thái asset pipeline (C17, C18), đồ họa Hybrid ưu tiên 2D Sprite Animation (G23, ADR-0011, 2026-12-28). Chưa có asset nào đi qua quy trình này.
+- [x] ChatGPT dựng ảnh ban đầu, Antigravity làm asset sản xuất từ ảnh đã duyệt (C19, 2026-12-29).
 - [x] Sao lưu dự án và khôi phục thử: 552 file khớp, test 6/6 đạt. Vị trí ảnh và tài liệu: [DATA_LOCATIONS_AND_BACKUP.md](DATA_LOCATIONS_AND_BACKUP.md) (2026-12-28).
 
 ## In progress

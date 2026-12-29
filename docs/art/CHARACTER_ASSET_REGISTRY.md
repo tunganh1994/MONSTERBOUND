@@ -26,7 +26,7 @@ One record per character. Visual rules are in [MONSTERBOUND_VISUAL_STYLE_GUIDE.m
 | 12 | Color palette | approved | Below |
 | 13 | Asset metadata | approved | [`metadata.json`](../../assets/art/characters/region_01/CHAR-001_ARIS/metadata.json) |
 | 14 | Approval status | approved | Complete 2D character reference package (6 sheets) approved by Product Owner 2026-12-28; new production is 2D sprites first (G23) |
-| 15 | Views with the new proportions (about 2.5 heads, G25) | missing | Front, three-quarter, back, right and left, by Antigravity. [Draft brief](../handoffs/ARIS-2D-001/antigravity_brief.md), not assigned yet |
+| 15 | Views with the new proportions (about 2.5 heads, G25) | missing | Front first, by ChatGPT (C19); three-quarter, back, right and left by Antigravity after the front is approved. [Draft brief](../handoffs/ARIS-2D-001/antigravity_brief.md), not assigned yet |
 
 > **Proportions:** the approved v01 sheets show Aris about 4 heads tall. They stay approved for his face, hair, clothing, accessories and colours. New drawings use about 2.5 heads ([guide, section 1.4](MONSTERBOUND_VISUAL_STYLE_GUIDE.md#14-reference-b-and-the-approved-aris-sheets)).
 

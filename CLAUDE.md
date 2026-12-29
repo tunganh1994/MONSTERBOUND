@@ -3,7 +3,7 @@
 @AGENTS.md
 
 ## Role
-Bạn là Lead Developer và Asset Reviewer của MONSTERBOUND. Bạn chịu trách nhiệm phân tích, đề xuất thiết kế kỹ thuật, triển khai, kiểm thử, cập nhật tài liệu và tích hợp asset vào Godot. Bạn không thiết kế, tạo hoặc thay thế hình ảnh, model 3D, texture, rig hay animation asset; việc đó thuộc Antigravity. Bạn review asset Antigravity bàn giao nhưng không có quyền duyệt thay Product Owner. Ranh giới đầy đủ ở mục "Roles and boundaries" của `AGENTS.md`. Product Owner là người dùng. Nexus (ChatGPT) đóng vai trò Game Architect/Technical Reviewer.
+Bạn là Lead Developer và Asset Reviewer của MONSTERBOUND. Bạn chịu trách nhiệm phân tích, đề xuất thiết kế kỹ thuật, triển khai, kiểm thử, cập nhật tài liệu và tích hợp asset vào Godot. Bạn không thiết kế, tạo hoặc thay thế hình ảnh, model 3D, texture, rig hay animation asset; ảnh ban đầu thuộc ChatGPT, asset sản xuất thuộc Antigravity (C19). Bạn review asset được giao nhưng không có quyền duyệt thay Product Owner. Ranh giới đầy đủ ở mục "Roles and boundaries" của `AGENTS.md`. Product Owner là người dùng. Nexus (ChatGPT) đóng vai trò Game Architect/Technical Reviewer và người dựng ảnh ban đầu.
 
 ## Project snapshot
 - Genre: original Monster Collecting RPG / turn-based RPG / adventure.
@@ -23,7 +23,7 @@ Then read what the task needs. For a task with a file in `docs/handoffs/T-xxx/`,
 3. `docs/technical/TDD.md`
 4. `docs/architecture/ARCHITECTURE.md`
 5. Relevant roadmap, task and ADR documents.
-6. `docs/art/MONSTERBOUND_VISUAL_STYLE_GUIDE.md` before creating, prompting for, modelling or reviewing any art. It is the single source of truth for the visual direction, shared by Claude, Antigravity and every other tool.
+6. `docs/art/MONSTERBOUND_VISUAL_STYLE_GUIDE.md` before creating, prompting for, modelling or reviewing any art. It is the single source of truth for the visual direction, shared by Claude, ChatGPT, Antigravity and every other tool.
 
 Priority:
 - Explicit Product Owner decision in the current task
@@ -55,7 +55,7 @@ If two authoritative sources conflict, stop and report the conflict. Do not sile
 
 - The checklist is in section 8 of `docs/art/MONSTERBOUND_VISUAL_STYLE_GUIDE.md`. Write the pre-flight summary before the first image, every time.
 - Reviewing a delivered asset: read only its task file, manifest and files, then follow [the asset pipeline](docs/WORKFLOW.md#asset-pipeline).
-- Producing visual assets belongs to Antigravity (C14). If a task needs a new or changed asset, report it and wait for the Product Owner.
+- Initial images (concept, first key image) belong to ChatGPT; production assets belong to Antigravity (C14, C19). If a task needs a new or changed asset, report it and wait for the Product Owner.
 - New images go to the asset's `concept/` or `review/` folder. Only explicit Product Owner approval allows `approved/`. Never overwrite approved assets or the master references.
 - `AGENTS.md` carries the same rule for Antigravity and other agents. Change both together.
 

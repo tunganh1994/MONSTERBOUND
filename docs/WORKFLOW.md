@@ -2,20 +2,20 @@
 
 ## Roles
 - Product Owner (you): approves scope, priorities and major decisions.
-- Nexus: product/game/technical architecture, planning, Asset Specifications, and review when needed. Nexus is ChatGPT in the Architect role.
+- Nexus: product/game/technical architecture, planning, Asset Specifications, initial images, and review when needed. Nexus is ChatGPT.
 - Claude Code: Lead Developer and Asset Reviewer. Repository inspection, implementation, Godot integration, tests and documentation updates.
-- Antigravity: Art Production (Asset Producer).
+- Antigravity: Art Production (Asset Producer), from approved initial images.
 
 ## AI collaboration
 
-What Claude and Antigravity may and may not do is in [AGENTS.md](../AGENTS.md#roles-and-boundaries-c14-to-c18). ChatGPT is the Architect: it writes Asset Specifications and is otherwise called only when needed. No agent accepts its own work.
+What each agent may and may not do is in [AGENTS.md](../AGENTS.md#roles-and-boundaries-c14-to-c19). ChatGPT writes Asset Specifications and makes the initial images; it is otherwise called only when needed. No agent accepts its own work.
 
 | Work | Claude | ChatGPT | Antigravity | Review rounds |
 |---|---|---|---|---|
 | Small bug, ordinary code, documentation | Does it | No | No | 0 |
 | Architecture, data model, save format | Proposes and does it | Reviews | No | 1, at most 2 |
-| Game-ready assets: sprites, textures, 3D models, rigs, animation assets | Reviews it (see [Asset pipeline](#asset-pipeline)); integrates it after approval | Writes the specification; reviews only on escalation | Does it | 1, at most 2 |
-| Concept art and pure image making | No | Writes the brief if needed | Does it; the Product Owner judges it directly | 0 |
+| Game-ready assets: sprites, textures, 3D models, rigs, animation assets | Reviews it (see [Asset pipeline](#asset-pipeline)); integrates it after approval | Writes the specification; reviews only on escalation | Does it, from the approved initial image | 1, at most 2 |
+| Initial images: concept and first key image (C19) | Reviews it when it is submitted for review | Does it | No | 1, at most 2 |
 | Shaders (outline, cel shading), rendering, lighting, materials in Godot | Does it | Reviews the visual result with the Product Owner | Supplies material inputs and asset parameters | 1 |
 | Choosing a tool or method | Summarizes | If it affects architecture | Researches | 1 |
 | Before a release | Does it and tests | Reviews | If visuals changed | 1 |
@@ -53,7 +53,7 @@ Known limit: branch protection blocks direct pushes. It cannot stop an agent tha
 
 ### Asset pipeline
 
-Roles and states come from the Product Owner (C17, C18). The working rules below them are Claude's proposals and take effect when the Product Owner merges them.
+Roles and states come from the Product Owner (C17, C18, C19). The working rules below them are Claude's proposals and take effect when the Product Owner merges them.
 
 ```text
 PROPOSED → IN_PRODUCTION → READY_FOR_REVIEW → REVIEW_PASSED → APPROVED → INTEGRATED
@@ -63,8 +63,8 @@ PROPOSED → IN_PRODUCTION → READY_FOR_REVIEW → REVIEW_PASSED → APPROVED �
 | State | Set by | Meaning |
 |---|---|---|
 | `PROPOSED` | Nexus | The specification is written |
-| `IN_PRODUCTION` | Antigravity | The Product Owner has given the go-ahead for this specification |
-| `READY_FOR_REVIEW` | Antigravity | Files, manifest and self-check are delivered in `review/` |
+| `IN_PRODUCTION` | The producer: ChatGPT for the initial image, Antigravity for the rest | The Product Owner has given the go-ahead for this specification |
+| `READY_FOR_REVIEW` | The producer | Files, self-check and, for game assets, the manifest are delivered in `review/` |
 | `REVISION_REQUIRED` | Claude | Specific faults are listed; only those are redone |
 | `REVIEW_PASSED` | Claude | The review result is `PASS`; waits for the Product Owner |
 | `APPROVED` or `REJECTED` | Product Owner only | An agent only records the decision, with its words and date |
@@ -79,12 +79,14 @@ PROPOSED → IN_PRODUCTION → READY_FOR_REVIEW → REVIEW_PASSED → APPROVED �
 5. After two `REVISION_REQUIRED` rounds, stop and tell the Product Owner. Call Nexus if the cause is the specification.
 6. After `REVIEW_PASSED` the Product Owner may also ask for changes: the state goes back to `REVISION_REQUIRED`. A fault found after `APPROVED` starts a new version; the approved file is never overwritten.
 7. Merging a pull request whose files are in `review/` only puts them in the repository. It is not art approval. Art approval is an explicit statement naming the asset and version, or merging a pull request that states it moves that version to `approved/`.
-8. Only one agent writes the task file at a time (C4): Nexus's text is placed there by the agent that opens the task, Antigravity writes the delivery section, Claude writes the review section.
+8. Only one agent writes the task file at a time (C4): Nexus's text is placed there by the agent that opens the task, the producer writes the delivery section, Claude writes the review section.
 9. Each review records the round number and Claude's tokens if the tool shows them. Otherwise write `not available`; never estimate.
+10. The initial image goes through the states first. Antigravity starts only after the Product Owner has approved that image, and the approval covers only that image (C15). Trial import and the manifest do not apply to it.
+11. If ChatGPT cannot place a file in the repository, the Product Owner uploads it to the asset's folder, or gives it to Claude to put in a pull request unchanged.
 
 ### Limits
 
-Starting limits, to adjust after the first asset task: ChatGPT 2 calls per task (one specification, one escalation), Antigravity 2 review calls per task (image generation not counted). At a limit, stop, record the state in `task.md` and tell the Product Owner. Never switch to a paid API without approval.
+Starting limits, to adjust after the first asset task: ChatGPT 2 calls per task (one specification, one escalation), Antigravity 2 review calls per task. Image generation is not counted for either. At a limit, stop, record the state in `task.md` and tell the Product Owner. Never switch to a paid API without approval.
 
 ## Change loop
 1. Product Owner describes desired outcome.

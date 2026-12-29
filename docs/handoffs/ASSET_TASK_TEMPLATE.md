@@ -1,6 +1,7 @@
 # T-XXX: [ID và tên asset, phần cần làm]
 
 - Trạng thái: PROPOSED
+- Giai đoạn: [ảnh ban đầu, ChatGPT làm | asset sản xuất, Antigravity làm]
 - Người ghi hiện tại: [Nexus | Antigravity | Claude]
 - Số vòng review: 0/2
 
@@ -13,6 +14,7 @@ Bỏ dòng không áp dụng, ghi "không áp dụng". Thiếu thông tin thì g
 | Asset ID, tên, phiên bản | [CHAR-001 ARIS, walk sheet, v01] |
 | Dùng ở đâu trong game | |
 | Ảnh tham chiếu đã duyệt | [đường dẫn] |
+| Ảnh ban đầu do ChatGPT dựng, đã được Product Owner duyệt | [đường dẫn, phiên bản; bắt buộc trước khi Antigravity bắt đầu] |
 | Phải giữ nguyên | [mặt, tóc, trang phục, bên đeo phụ kiện, tỉ lệ] |
 | Cỡ trên màn hình | [người: khoảng 27% chiều cao, theo G25] |
 | Thư mục giao | [`assets/art/.../review/`] |
@@ -27,7 +29,7 @@ Bỏ dòng không áp dụng, ghi "không áp dụng". Thiếu thông tin thì g
 - Độ trong suốt: [cạnh cứng | bán trong suốt].
 - Tiêu chí riêng của asset này:
 
-**Tiêu chí kỹ thuật chung** (đề xuất của Claude)
+**Tiêu chí kỹ thuật chung** (đề xuất của Claude). Ảnh ban đầu chỉ áp dụng K9 (trừ manifest) và K10, cùng quy cách ở Style Guide mục 4.2.
 
 | # | Tiêu chí |
 |---|---|
@@ -62,7 +64,7 @@ Bỏ dòng không áp dụng, ghi "không áp dụng". Thiếu thông tin thì g
 
 Các số là ví dụ. Với animation đi lại, thêm `cycle_length`: quãng đường một vòng bước, tính theo chiều cao hình.
 
-## 2. Bàn giao (Antigravity)
+## 2. Bàn giao (ChatGPT với ảnh ban đầu, Antigravity với asset sản xuất)
 
 - File và SHA-256:
 - Commit:
