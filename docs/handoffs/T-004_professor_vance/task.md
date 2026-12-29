@@ -1,8 +1,8 @@
 # T-004: CHAR-002 PROFESSOR_VANCE — Character Concept & 2D Reference Package
 
-- **Trạng thái:** PROPOSED
+- **Trạng thái:** REVISION_REQUIRED
 - **Người ghi hiện tại:** Nexus (Asset Specification)
-- **Số vòng review:** 0/2
+- **Số vòng review:** 1/2
 - **Asset:** CHAR-002 — PROFESSOR_VANCE
 - **Version:** v01
 - **Ngày lập:** 2026-12-29
@@ -193,11 +193,34 @@ Antigravity chỉ ghi phần này khi đã hoàn tất từng giai đoạn đư�
 
 ## 9. Asset Review Report (Claude)
 
-- Kết quả: PASS | REVISION_REQUIRED
-- Vòng, ngày, commit đã xem:
-- Kết quả kiểm tra kỹ thuật và trial import (nếu có):
-- Kết quả theo Visual Style Guide mục 7:
-- Lỗi cụ thể, vùng cần sửa và tiêu chí tương ứng:
+- **Kết quả: REVISION_REQUIRED**
+- Vòng 1, 2026-12-29, commit `8d0b79b`, file `CHAR-002_CONCEPT_v01.png` (1536×1024, RGB, SHA-256 `dddeafc6…d15386`).
+- Trial import: không áp dụng, vì đây là tấm concept tổng hợp chứ không phải asset game.
+- Token của Claude: not available
+
+| Mục | Kết quả |
+|---|---|
+| Tỷ lệ | Đạt. Hình chính diện cao khoảng 2,4 đầu; bốn góc gần cùng chiều cao và cùng đường chân |
+| Silhouette | Đạt. Đặt cạnh Aris ở cỡ 27% vẫn nhận ra ngay nhờ tóc bạc và áo choàng |
+| Outfit | Đúng hướng học giả và nhà thám hiểm, nhưng chưa nhất quán: lỗi 1 đến 4 |
+| Palette | Đúng hướng navy, trắng ngà, vàng kim. Thiếu mã màu: lỗi 6 |
+| Linework | Đạt ở bốn góc nhỏ: viền ngoài đậm, đều, gần đen |
+| Cel shading | Khối chính rõ. Họa tiết áo ở bốn góc bị nhòe do hình quá nhỏ: lỗi 5 |
+| Naming, metadata | Chưa đạt: lỗi 7. Chưa tạo `metadata.json` là đúng, vì Region còn MISSING_CONTEXT |
+| Nguyên bản | Không giống Aris, không có vật giống Poké Ball. Không so được với ảnh outfit gốc vì ảnh đó không có trong repo |
+
+| # | Lỗi | Tiêu chí | Cần sửa thành | Mức |
+|---|---|---|---|---|
+| 1 | Đèn lồng tinh thể có ở hình lớn nhưng không có ở cả bốn góc; bộ phụ kiện lại vẽ la bàn đeo ở thắt lưng | 2.4 | Đèn lồng đeo hông phải của ông, thấy rõ ở ảnh chính diện | Bắt buộc |
+| 2 | Không có kính ở góc nghiêng và ở biểu cảm Happy, Thinking, Worried, Laughing | STYLE-09 | Luôn đeo kính gọng vàng | Bắt buộc |
+| 3 | Lông vũ xanh ở vai phải chỉ có ở hình lớn và ô chi tiết; bốn góc không có rõ | 3.2 | Một cụm lông vũ gọn ở vai phải của ông, giống nhau ở mọi hình | Bắt buộc |
+| 4 | Biểu tượng lưng áo ở ô chi tiết khác biểu tượng ở góc sau | 3.2 | Một mẫu duy nhất, khi vẽ góc sau | Bắt buộc, làm sau khi duyệt chính diện |
+| 5 | Nhân vật ở bốn góc chỉ cao khoảng 260 px, nằm chung với chữ và khung | 3.1 | Ảnh chính diện riêng, cao ít nhất 2000 px, nền xám sáng phẳng; họa tiết áo ít và rõ hơn | Bắt buộc |
+| 6 | Bảng màu thiếu tóc, da, mắt, giày và các màu shadow, highlight | 2.5 | Bổ sung mã HEX base, shadow, highlight | Bắt buộc |
+| 7 | Tên và thư mục sai quy ước; mục 8 chưa ghi công cụ, nguồn hình, quyền sử dụng | 3.3, 4 | `concept/CHAR-002_PROFESSOR_VANCE_front_v01.png`; điền mục 8 | Bắt buộc |
+| 8 | Hình lớn bên trái cao hơn 2,5 đầu và tô mềm hơn chuẩn game | STYLE-03, STYLE-05 | Chỉ dùng để tham khảo chi tiết, không dùng làm chuẩn tỷ lệ | Góp ý |
+
+Giữ nguyên: khuôn mặt, râu, mắt tím, kiểu tóc, nơ sau tóc, cấu trúc áo và bảng màu chính. Vị trí đèn lồng và lông vũ ở lỗi 1 và 3 là đề xuất của Claude theo hình lớn; Product Owner quyết định khi duyệt ảnh chính diện.
 
 PASS không phải Product Owner approval.
 
