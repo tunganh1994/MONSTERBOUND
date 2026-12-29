@@ -23,7 +23,7 @@ Follow [CLAUDE.md](CLAUDE.md). Its project rules apply to every agent, not only 
 
 **Antigravity, Art Production (Asset Producer)**
 
-- Owns: turning approved initial images into production assets (further views and sheets, layers, sprite sheets, manifests), props, UI art, 3D models (mesh and UV), textures, rigs and animation assets where its tools allow, material inputs and the visual parameters that belong to an asset, asset metadata and registries, managing the review and approved folders, uploading assets to GitHub through pull requests.
+- Owns: turning approved initial images into production assets (further views and sheets, layers, sprite sheets, manifests), props, UI art, 3D models for the environment and props (mesh and UV; no 3D characters, G29), textures, rigs and animation assets where its tools allow, material inputs and the visual parameters that belong to an asset, asset metadata and registries, managing the review and approved folders, uploading assets to GitHub through pull requests.
 - If its tools cannot do an item well, it reports the limit and proposes another pipeline. It does not deliver a low-quality substitute.
 - Keeps the approved design. If it cannot be produced as drawn, it reports the problem instead of redesigning it.
 - Does not accept its own assets.

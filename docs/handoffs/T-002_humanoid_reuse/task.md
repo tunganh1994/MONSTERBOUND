@@ -1,6 +1,7 @@
 # T-002: Tái sử dụng nhân vật humanoid (Hybrid)
 
-- Trạng thái: chờ Product Owner
+- Trạng thái: **DỪNG** từ 2026-12-29 (G29: không dùng nhân vật 3D). Giữ làm lịch sử
+- Trạng thái trước khi dừng: chờ Product Owner
 - Người ghi hiện tại: Claude (PART B)
 - Lượt đã dùng: ChatGPT 0/2, Antigravity 1/2
 

@@ -13,11 +13,13 @@ extends Node3D
 ##   --runs=, --warmup=, --measure=   runs per pair, and seconds
 ##   --output=<folder>        where the CSV files go
 
-## Framing B, chosen by the Product Owner on 2026-12-27: 1.8 times the first distance.
-const CAMERA_NAME := "1.8x"
-const CAMERA_DISTANCE := 43.3
-const CAMERA_PITCH_DEGREES := 22.0
-const CAMERA_LOOK_HEIGHT := 4.0
+## Official framing (G25): 28 degrees down, the hero fills about 27% of the screen height.
+## Replaces framing B (1.8x, 22 degrees, 15%), so older measurements cannot be compared.
+const CAMERA_NAME := "g25"
+const HERO_NAME := "aris_2d"
+const CAMERA_DISTANCE := 33.4
+const CAMERA_PITCH_DEGREES := 28.0
+const CAMERA_LOOK_HEIGHT := 2.0
 ## Blur, fog and shadows were tuned at this distance and move back with the camera.
 const TUNED_DISTANCE := 24.07
 const CAMERA_SIDE_LIMIT := 4.0
@@ -89,6 +91,7 @@ func _ready() -> void:
 func _process(delta: float) -> void:
 	if _benchmark.is_running():
 		_camera.position = _camera_offset + Vector3(_benchmark.camera_x(), 0.0, 0.0)
+		_player.walk_on_the_spot(_benchmark.elapsed())
 		return
 	_follow_player(1.0 - exp(-6.0 * delta))
 
@@ -142,6 +145,7 @@ func _measure_current(button := _measure_button) -> void:
 		var summary := await _benchmark.run({
 			"lighting": LIGHTING_NAMES[_lighting.mode],
 			"camera": CAMERA_NAME,
+			"hero": HERO_NAME,
 			"dof": DOF_NAMES[_dof.level],
 			"sprites": SPRITE_NAMES[_sprite_method],
 			"run": run,
@@ -222,8 +226,9 @@ func _hero_screen_share() -> float:
 	var picture := sprite.texture.get_image()
 	if picture.is_compressed():
 		picture.decompress()
-	var drawn := picture.get_used_rect()
+	var cell := sprite.cell_size()
+	var drawn := picture.get_region(Rect2i(Vector2i.ZERO, cell)).get_used_rect()
 	var feet := sprite.global_position
-	var head := feet + Vector3.UP * sprite.height * drawn.size.y / picture.get_height()
+	var head := feet + Vector3.UP * sprite.height * sprite.stretch * drawn.size.y / cell.y
 	var pixels := _camera.unproject_position(feet).y - _camera.unproject_position(head).y
 	return pixels / get_viewport().get_visible_rect().size.y

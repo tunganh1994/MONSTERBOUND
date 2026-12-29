@@ -115,6 +115,32 @@ Hai lỗi này sửa trong shader, không yêu cầu artist bù bằng model ho�
 - Đây là máy cao cấp. Cần thêm một máy tầm trung trước khi chốt ngân sách.
 - B3 và B5 cần các bản lưới và nhân vật được duyệt để thử. Không tạo chúng trong T-002.
 
+## 9. Kết quả sửa hai lỗi (2026-12-28)
+Product Owner cho phép sửa lỗi chân (mục 5) và lỗi sáng ban đêm (mục 6): "2. có cho phêp". File đã sửa nằm ở thư mục chung của dự án, `code_fixes/2026-12-28_leg_and_night_shader/`; file gốc giữ nguyên. **Chưa đưa vào prototype, chưa thử trên điện thoại.** Mọi số dưới đây đo trong container, GPU mô phỏng.
+
+**Chân (`hero_walker.gd`):** đặt lại tư thế xương trước mỗi lần cập nhật animation.
+
+| Bài thử | Trước | Sau |
+|---|---|---|
+| Đi thẳng liên tục 10 phút, sai số chiều dài và scale xương chân | Quá 1% ở giây 23 | Tối đa 0,0001% |
+| Lặp 7 tình huống 10 phút | Quá 1% ở giây 47 đến 103 tùy lượt, sau đó vỡ hẳn | Tối đa 0,0001% |
+| Trượt chân trụ trong 7 tình huống | 0,000% | 0,000% |
+
+Lần đo ở mục 5 chỉ xét chiều dài xương nên ra 123 giây; lần này xét cả scale. Trong 27 giây đầu của bài 7 tình huống, chuyển động giống bản đã duyệt (G19), trừ khoảng 1 giây ở đoạn đổi hướng liên tục, khi chân chọn bước sửa khác đi.
+
+**Ánh sáng (`hero.gdshader`):** nhân vật nhận màu và cường độ của mặt trời hoặc mặt trăng; đèn chỉ chiếu phần nó với tới; tổng ánh sáng trong một lượt vẽ không vượt màu gốc. Độ tối ban đêm lấy theo nhân vật trong ảnh prototype chụp trên điện thoại.
+
+| Điểm ảnh bị cháy sáng | Mobile trước | Mobile sau | Compatibility trước | Compatibility sau |
+|---|---|---|---|---|
+| Ban ngày | 11,7% | 11,7% | 11,3% | 11,3% |
+| Trăng và 4 đèn yếu ở xa | 51,2% | 0% | 86,5% | 0% |
+| Trăng và 4 đèn gần, 2 đèn có bóng | 51,3% | 0% | 96,7% | 13,8% |
+| Như trên, đèn mạnh gấp 3 | 51,3% | 7,5% | 96,7% | 26,0% |
+
+- Ban ngày không đổi: Mobile lệch tối đa 1/255; Compatibility có 2 điểm ảnh lệch nhiều hơn 2/255.
+- **Giới hạn còn lại:** Compatibility cộng từng đèn có bóng thành lượt vẽ riêng, nên nhiều đèn mạnh ở sát vẫn có thể làm nhân vật quá sáng. Kiểm tra lại bằng B7 với đèn thật của prototype.
+- Chưa sửa: viền bị vẽ vào bóng đổ (mục 6), vì nằm ngoài phạm vi được cho phép.
+
 ## Nguồn
 - [Godot: Retargeting 3D Skeletons](https://docs.godotengine.org/en/4.7/tutorials/assets_pipeline/retargeting_3d_skeletons.html); danh sách xương bắt buộc đọc trực tiếp từ Godot 4.7.2.
 - [Blender: glTF 2.0](https://docs.blender.org/manual/nb/4.0/addons/import_export/scene_gltf2.html); kết quả ở mục 1 là do chạy thử trên Blender 5.3.1.
