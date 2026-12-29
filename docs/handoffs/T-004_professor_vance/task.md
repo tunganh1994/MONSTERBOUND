@@ -1,8 +1,8 @@
 # T-004: CHAR-002 PROFESSOR_VANCE — Character Concept & 2D Reference Package
 
-- **Trạng thái:** REVISION_REQUIRED
+- **Trạng thái:** REVIEW_PASSED cho ảnh chính diện `front_v02`; bộ ảnh hoạt ảnh chưa có
 - **Người ghi hiện tại:** Nexus (Asset Specification)
-- **Số vòng review:** 2/2
+- **Số vòng review:** 3 (vòng 3 do Product Owner yêu cầu)
 - **Asset:** CHAR-002 — PROFESSOR_VANCE
 - **Version:** v01
 - **Ngày lập:** 2026-12-29
@@ -210,6 +210,19 @@ Antigravity chỉ ghi phần này khi đã hoàn tất từng giai đoạn đư�
 | 4 | Khác concept v01: râu quai nón đầy thay vì râu ngắn, kính tròn to hơn, quần màu be, giày nâu | STYLE-09 | Product Owner chọn giữ hay đổi | Chờ quyết định |
 
 Đã hết hai vòng review. Theo WORKFLOW, vòng tiếp theo cần Product Owner cho phép.
+
+### Vòng 3: PR 22
+
+- **Kết quả: PASS** cho `CHAR-002_PROFESSOR_VANCE_front_v02.png`, dùng làm ảnh gốc. PASS không phải lời duyệt của Product Owner.
+- 2026-12-29, commit `2a73354`. SHA-256 của hai ảnh khớp với phần bàn giao. Token của Claude: not available.
+- Đo lại: canvas 2048×2560, nhân vật cao 2002 px, đế giày y = 2400, viền ngoài khoảng 30 px (1,5%). Đặt cạnh Aris ở cỡ trong game thì nét viền khớp.
+- Phần thân không đổi ngoài hai chỗ được yêu cầu sửa. Đã có mã HEX.
+- Góp ý, sửa khi bỏ nền: mép ngoài của viền hơi lồi lõm; còn chấm xám và trắng li ti trong viền; mép dải xanh ở vai trái chưa gọn. Ở cỡ trong game không thấy.
+- Còn mở: quyền dùng thương mại của tấm concept (ChatGPT) và của `generate_image` chưa được xác nhận; Region.
+
+**Bộ 37 lớp: chưa giao.** Antigravity báo công cụ không làm được các lớp khớp vị trí. Đây là báo cáo đúng quy định, không phải lỗi.
+
+Đề xuất của Claude thay cho 37 lớp, chờ Product Owner: một ảnh đã bỏ nền, bốn miếng dán mắt và miệng, hai ảnh tư thế. Thở, tóc, áo choàng và đèn lồng do Godot làm bằng cách biến dạng một ảnh. Đã thử cách biến dạng này bằng Python trên `front_v02`, chưa làm trong Godot.
 
 ### Vòng 1: tấm concept
 
