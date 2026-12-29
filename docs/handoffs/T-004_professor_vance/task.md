@@ -2,7 +2,7 @@
 
 - **Trạng thái:** REVISION_REQUIRED
 - **Người ghi hiện tại:** Nexus (Asset Specification)
-- **Số vòng review:** 1/2
+- **Số vòng review:** 2/2
 - **Asset:** CHAR-002 — PROFESSOR_VANCE
 - **Version:** v01
 - **Ngày lập:** 2026-12-29
@@ -194,6 +194,24 @@ Antigravity chỉ ghi phần này khi đã hoàn tất từng giai đoạn đư�
 - Từ vòng 2, liệt kê chính xác vùng/chi tiết đã thay đổi:
 
 ## 9. Asset Review Report (Claude)
+
+### Vòng 2: ảnh chính diện
+
+- **Kết quả: REVISION_REQUIRED** (lỗi nhỏ, không cần vẽ lại)
+- 2026-12-29. Ảnh do Product Owner gửi, cho biết Antigravity làm: JPG 864×1152, nhân vật cao khoảng 1020 px. Bản gốc chưa có trên GitHub, nên chưa kiểm tra được file, nguồn hình và quyền sử dụng.
+- Token của Claude: not available
+- Đạt: tỷ lệ khoảng 2,5 đầu, silhouette, tư thế, nền, đèn lồng ở hông phải, kính, lông vũ ở vai phải, họa tiết sạch, đọc rõ ở cỡ 27% cạnh Aris.
+
+| # | Lỗi | Tiêu chí | Cần sửa thành | Mức |
+|---|---|---|---|---|
+| 1 | Viền ngoài khoảng 0,6% chiều cao nhân vật; Aris trong ảnh mẫu cảnh khoảng 1,5%. Đặt cạnh nhau thấy rõ khác nét | STYLE-04 | Khoảng 1,5%, đều, `#1A0E10` | Bắt buộc |
+| 2 | Hai vệt xanh nhạt bị lem ở vai trái cạnh huy hiệu và ở vạt áo trắng bên trái | STYLE-05 | Mảng màu sạch | Bắt buộc |
+| 3 | Chưa có PNG gốc, mã HEX và phần bàn giao ở mục 8 | 3.3, 4 | Bổ sung | Bắt buộc |
+| 4 | Khác concept v01: râu quai nón đầy thay vì râu ngắn, kính tròn to hơn, quần màu be, giày nâu | STYLE-09 | Product Owner chọn giữ hay đổi | Chờ quyết định |
+
+Đã hết hai vòng review. Theo WORKFLOW, vòng tiếp theo cần Product Owner cho phép.
+
+### Vòng 1: tấm concept
 
 - **Kết quả: REVISION_REQUIRED**
 - Vòng 1, 2026-12-29, commit `8d0b79b`, file `CHAR-002_CONCEPT_v01.png` (1536×1024, RGB, SHA-256 `dddeafc6…d15386`).
