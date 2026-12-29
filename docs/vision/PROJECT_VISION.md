@@ -10,7 +10,7 @@ MONSTERBOUND là một game nhập vai phiêu lưu thu thập sinh vật nguyên
 4. **Progress** — hoàn thành nhiệm vụ, thử thách vùng, giải đấu và nội dung hậu truyện.
 
 ## Product boundaries
-- Game đơn, offline trong giai đoạn đầu.
+- Game đơn, offline trong giai đoạn đầu. PvP online đến sau Vertical Slice (ADR-0012).
 - Windows, Android và iOS là ba nền tảng phát hành chính thức, dùng chung một codebase.
 - HD-2D là định hướng hình ảnh: nhân vật và sinh vật cel shading, ưu tiên 2D Sprite Animation, outline rõ, màu đậm trong môi trường 3D (ADR-0009, ADR-0011), cần prototype sớm để kiểm chứng hiệu năng và khả năng đọc hình.
 - Massive là tầm nhìn dài hạn; nội dung được phát triển theo vùng và milestone.

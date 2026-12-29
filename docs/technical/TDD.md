@@ -86,6 +86,8 @@ Runtime data is mutable per save:
 - QuestProgress
 - PlayerProgress
 
+Each creature instance ID is globally unique, not a per-save counter (O7, ADR-0012).
+
 Use stable string IDs. Never persist array indexes or scene node references. Instances reference definitions by ID and do not copy species stats (ADR-0006).
 
 Vertical slice: combat stats are fixed per definition. Inventory, XP, leveling and evolution are deferred.
@@ -125,6 +127,8 @@ Suggested components:
 
 UI submits player intent; application validates it; domain resolves it; presentation renders events/results. AI must use the same action validation and resolution pathway. The vertical slice includes basic wild-battle AI. Capture is a battle action with success and failure outcomes, and a full party must be handled.
 
+PvP-ready rules (O7, ADR-0012): a turn is resolved from the actions of both sides, and the AI supplies its action from outside; each battle owns its random generator; battle state converts to plain data and back; the screen is built from events.
+
 Use deterministic/random-seed injection where practical so battle logic can be tested reproducibly.
 
 ## 7. World
@@ -157,7 +161,7 @@ Video nghiệm thu phải có đủ 7 tình huống:
 
 ## 8. Save system
 - Store in Godot `user://` as JSON (ADR-0005). Do not use Godot Resources as the main save format.
-- Include `save_version` and game/content compatibility metadata.
+- Include `save_version` and `content_version` (O7), plus other compatibility metadata when needed.
 - Write to temporary file, validate, then replace active save.
 - Keep backup/recovery path.
 - Implement migrations explicitly.
@@ -202,6 +206,8 @@ Video nghiệm thu phải có đủ 7 tình huống:
 - Plugin native phải hỗ trợ cả Android và iOS, hoặc có cách thay thế, trước khi được đề xuất.
 
 ### 9.7 Vòng đời ứng dụng
+
+Bảng này áp dụng cho chơi offline. Trong trận PvP sau này, máy chủ không dừng theo máy người chơi (O5, ADR-0012).
 
 | Sự kiện | Thông báo của Godot | Nền tảng | Cách xử lý |
 |---|---|---|---|

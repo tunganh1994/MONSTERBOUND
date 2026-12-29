@@ -2,7 +2,7 @@
 
 - Người viết: Claude Code, 2026-12-29
 - Tài liệu được đánh giá: [ONLINE_BACKEND_AND_PERSISTENCE_PROPOSAL](../../architecture/ONLINE_BACKEND_AND_PERSISTENCE_PROPOSAL.md) (PR #27)
-- Trạng thái: **ý kiến kỹ thuật, chờ Product Owner quyết định.** Merge file này chỉ là lưu lại, không phải duyệt bất kỳ đề xuất nào trong đây hoặc trong PR #27.
+- Trạng thái: **Product Owner đã quyết ngày 2026-12-29**: offline trước, PvP online sau, đồng ý 6 điểm tóm tắt. Phần được duyệt nằm ở [ADR-0012](../../decisions/ADR/0012-offline-first-online-pvp-later.md) và Decision Register O1 đến O8. Mọi chi tiết khác trong báo cáo này vẫn là đề xuất. Nội dung bên dưới giữ nguyên như lúc viết, trước khi có quyết định.
 - Báo cáo dài hơn mức 40 dòng của WORKFLOW vì PR #27 yêu cầu trả lời 9 nhóm.
 
 ## Tóm tắt

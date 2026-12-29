@@ -36,6 +36,14 @@
 - [ ] XP-03 Keyboard, mouse and touch mapped to shared intents (TDD 9.2).
 - [ ] XP-04 Pause, resume, focus loss and kill-while-saving tested on Android (TDD 9.7).
 
+### PvP-ready design (ADR-0012, O7) — no server or network code
+- [ ] ON-01 (M1) Globally unique creature instance IDs in saves.
+- [ ] ON-02 (M1) `content_version` in saves.
+- [ ] ON-03 (M1) Pause and resume handled in one place in Application.
+- [ ] ON-04 (M2) Battle Engine resolves a turn from both sides' actions; the AI acts from outside.
+- [ ] ON-05 (M2) Own random generator per battle; battle state to plain data and back.
+- [ ] ON-06 (M2) Battle screen built from events and able to wait for a late result.
+
 ## Definition of Done
 - Acceptance criteria are met.
 - Relevant tests/checks actually ran and results are reported.

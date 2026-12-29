@@ -99,6 +99,21 @@ Sổ ghi các quyết định **đã được Product Owner duyệt**, kèm lý 
 | A8 | Không lưu Node reference, array index hoặc absolute path | Các giá trị này thay đổi khi scene, dữ liệu hoặc máy thay đổi, làm hỏng save | Không dự kiến | 2026-12-27 | 0005 |
 | A9 | Có test cho save hỏng, ghi bị ngắt và migration | Đây là những lỗi gây mất dữ liệu | Không dự kiến | 2026-12-27 | 0005 |
 
+## Online
+
+Nguồn: Product Owner, 2026-12-29: "tôi đồng ý cả 6 ý kiến trên", và "mình trực tiếp duyệt làm online nhé. dù cho có làm off từ đầu thì cũng phải thiết kế trước để sau khớp pvp online". Chi tiết ở ADR-0012.
+
+| ID | Quyết định | Vì sao | Xem lại khi | Ngày duyệt | ADR |
+|---|---|---|---|---|---|
+| O1 | Duyệt hướng làm online: bản đầu chơi đơn, offline; PvP online là dự án riêng sau Vertical Slice. **Chưa bắt đầu dựng máy chủ.** Thứ tự và thời điểm này là cách đọc của Claude, có hiệu lực khi Product Owner merge | Vòng chơi cần được chứng minh trước khi trả chi phí máy chủ và vận hành | Vertical Slice hoàn thành | 2026-12-29 | 0012 |
+| O2 | Chơi cốt truyện không cần mạng | Mất mạng hoặc máy chủ tắt thì vẫn chơi được | Product Owner yêu cầu | 2026-12-29 | 0012 |
+| O3 | Trong PvP, máy chủ quyết định kết quả | Người chơi không tự sửa được máu hoặc sát thương | Không dự kiến | 2026-12-29 | 0012 |
+| O4 | Lưu trận PvP sau mỗi lượt, thay đề xuất 45 giây | Máy chủ sập không làm mất đòn đã đánh | Có số đo cho thấy quá chậm | 2026-12-29 | 0012 |
+| O5 | Mất kết nối trong PvP: chờ 30 giây mỗi lần, tối đa 60 giây cả trận, quá hạn thì thua | Đủ để vào lại, nhưng không ai câu giờ được | Sau đợt bạn bè chơi thử | 2026-12-29 | 0012 |
+| O6 | Bắt đầu với một máy chủ và PostgreSQL. Không so sánh cả 12 công nghệ | Một người khó vận hành nhiều hệ thống, và quy mô chưa có | Số đo cho thấy không đủ | 2026-12-29 | 0012 |
+| O7 | Thiết kế bản offline sẵn cho PvP theo bảng quy tắc M1 và M2 trong ADR-0012. M1 thêm vào save ID sinh vật toàn cục và `content_version` | Sửa sau khi đã phát hành sẽ tốn công và phải chuyển đổi save của người chơi. Các quy tắc M2 là cách Claude cụ thể hóa yêu cầu "thiết kế trước", có hiệu lực khi Product Owner merge | Khi lập kế hoạch M1 và M2 | 2026-12-29 | 0012 |
+| O8 | Lần mở online đầu tiên chỉ cho bạn của Product Owner chơi thử: "game online mình tạm chỉ mở cho bạn mình chơi thử". Trước khi mở rộng sẽ hỏi ý kiến ChatGPT và Claude | Thử ở quy mô nhỏ trước | Trước khi mở rộng hoặc phát hành | 2026-12-29 | 0012 |
+
 ## Vertical Slice
 
 | ID | Quyết định | Vì sao | Xem lại khi | Ngày duyệt | ADR |

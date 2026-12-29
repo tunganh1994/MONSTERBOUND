@@ -1,6 +1,6 @@
 # ONLINE BACKEND, SESSION RECOVERY & PERSISTENCE — REVIEW PROPOSAL
 
-**Status:** Product Owner-approved direction; technical design review requested  
+**Status:** Reference proposal, partly superseded (2026-12-29). The Product Owner approved offline first with online PvP later, on the terms in [ADR-0012](../decisions/ADR/0012-offline-first-online-pvp-later.md) and Decision Register O1 to O8. Where this file differs (online PvE, the 45-second battle checkpoint, the client checkpoint, the broad technology comparison, network ports in M1), the ADR wins. "PO approved" below is not a decision record. Review: [T-005](../handoffs/T-005_online_architecture/claude_report.md)  
 **Audience:** Claude Code — Technical Lead / Architect  
 **Target branch for review:** `claude/project-thread-g454ap`  
 **Scope:** Record decisions and questions from the PO discussion. This document does not authorize immediate implementation of the full online infrastructure.
