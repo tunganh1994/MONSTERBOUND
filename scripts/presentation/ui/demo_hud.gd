@@ -5,6 +5,8 @@ extends CanvasLayer
 signal talk_requested
 ## True while a window is open and the world must stand still.
 signal busy_changed(busy: bool)
+## A new line of the conversation is on screen; an empty text ends it.
+signal line_shown(npc_id: String, text: String)
 
 const NOTICE_TIME := 3.0
 
@@ -16,6 +18,7 @@ var _notice: PanelContainer
 var _notice_text: Label
 var _dialogue: PanelContainer
 var _speaker: Label
+var _speaker_id := ""
 var _line: Label
 var _next: Button
 var _team: PanelContainer
@@ -158,6 +161,7 @@ func say(npc_id: String, lines: PackedStringArray) -> void:
 	if lines.is_empty():
 		return
 	_lines = lines
+	_speaker_id = npc_id
 	_speaker.text = tr(npc_id.to_upper().replace(".", "_"))
 	_dialogue.show()
 	_bar.hide()
@@ -169,9 +173,11 @@ func say(npc_id: String, lines: PackedStringArray) -> void:
 func _advance() -> void:
 	if _lines.is_empty():
 		_close(_dialogue)
+		line_shown.emit(_speaker_id, "")
 		return
 	_line.text = tr(_lines[0])
 	_lines = _lines.slice(1)
+	line_shown.emit(_speaker_id, _line.text)
 
 
 func _close(window: Control) -> void:

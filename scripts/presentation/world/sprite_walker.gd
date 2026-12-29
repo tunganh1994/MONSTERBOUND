@@ -10,7 +10,6 @@ const FIGURE_HEIGHT := 2.55
 
 enum Facing { DOWN, UP, LEFT, RIGHT }
 
-const SHEET_INFO := "res://assets/placeholder/characters/aris_placeholder_sheet.json"
 const IDLE_FPS := 5.0
 const STRIDE := 1.3
 ## Small hop on every step, in metres.
@@ -21,6 +20,7 @@ const MIN_SPEED := 0.25
 const TURN_MARGIN := 1.2
 
 @export var sprite: Sprite3D
+@export_file("*.json") var sheet_info := "res://assets/characters/aris/aris_walk_sheet.json"
 
 var facing := Facing.DOWN
 var walking := false
@@ -38,7 +38,7 @@ var _cycle_vertical := 1.0
 
 
 func _ready() -> void:
-	var info: Dictionary = JSON.parse_string(FileAccess.get_file_as_string(SHEET_INFO))
+	var info: Dictionary = JSON.parse_string(FileAccess.get_file_as_string(sheet_info))
 	_idle_frames = int(info["idle_columns"])
 	_walk_frames = int(info["walk_columns"])
 	# The sheet gives the lengths in figure heights.

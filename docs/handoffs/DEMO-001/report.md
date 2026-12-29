@@ -36,9 +36,17 @@ Sửa theo góp ý của Product Owner: "các hoạt ảnh, hiệu ứng đi và
 - Khi nói chuyện, Aris bước sang bên để không che giáo sư. Giáo sư thở nhẹ.
 - **Hình giáo sư chưa đổi.** Hình mới thuộc phần việc của Nexus và Antigravity (C17).
 
+## Bản 3 (2026-12-29)
+- Giáo sư Vance thay hình cũ, dùng nguyên hình mẫu trên tấm ảnh ChatGPT, tay cầm sách và đèn lồng: thở, tóc và áo đung đưa, chớp mắt, mấp máy miệng, đầu và tay cử động khi nói. File `professor.png` cũ giữ nguyên.
+- `StandingFigure` dùng chung cho nhân vật đứng yên: thêm một file trong `tools/characters/figures/` rồi chạy `build_standing_figure.py`. Phần uốn hình chạy trên GPU, mỗi nhân vật một lệnh vẽ.
+- Aris dùng bản xuất nét `aris_walk_sheet.png` (G27): cùng 40 dáng đi của bản 2, lớn 1,5 lần, bộ nhớ GPU gần bằng bản cũ (41 MB). Cách dựng và các cách đã hỏng: [WALK_ANIMATION_GUIDE](../../art/WALK_ANIMATION_GUIDE.md). Sheet cũ giữ nguyên.
+- GUT: 53/53 test đạt (Linux, Godot 4.7.2). Chưa đo hiệu năng, chưa chạy trên Windows và điện thoại.
+
+## Hình chính thức
+Hoạt ảnh của Aris và giáo sư Vance được Product Owner duyệt ngày 2026-12-29 (G28), nằm ở `assets/characters/`.
+
 ## Hình tạm, chưa phải asset chính thức
-- Aris: 40 khung hình tạm của ARIS-2D-001. Chưa có hướng trái thật.
-- Giáo sư và ba sinh vật: ảnh đứng yên có từ prototype M0.2, tỉ lệ khác Aris mũm mĩm.
+- Ba sinh vật: ảnh đứng yên có từ prototype M0.2, tỉ lệ khác Aris mũm mĩm.
 - Cây, đá, nhà, nước: hình khối dựng bằng code từ ARIS-2D-001.
 - Chưa có âm thanh, hoạt ảnh sinh vật và hình cho giao diện.
 

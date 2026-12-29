@@ -206,6 +206,21 @@ func test_aris_steps_aside_so_that_the_speaker_stays_visible() -> void:
 	assert_eq(_demo.world.neighbour, "npc.professor", "still close enough to talk")
 
 
+func test_the_professor_talks_while_the_world_stands_still() -> void:
+	_press("UI_NEW_GAME")
+	await wait_physics_frames(2)
+	await _walk_to(1.0, 2.6)
+	var professor: StandingFigure = _demo.world.find_children("*", "StandingFigure", true, false)[0]
+	_demo.world.neighbour_changed.emit(_demo.world.neighbour)
+	_demo._talk()
+	assert_false(_demo.world.can_process())
+	assert_true(professor.can_process())
+	assert_true(professor.is_talking())
+	for i in 20:
+		_press("UI_NEXT")
+	assert_false(professor.is_talking(), "quiet when the box is closed")
+
+
 func test_nothing_moves_between_the_encounter_and_the_battle() -> void:
 	_press("UI_NEW_GAME")
 	await wait_physics_frames(2)

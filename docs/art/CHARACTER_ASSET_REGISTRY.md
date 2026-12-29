@@ -9,7 +9,7 @@ One record per character. Visual rules are in [MONSTERBOUND_VISUAL_STYLE_GUIDE.m
 | ID | Name | Category | Region | Description | Status | Folder |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | CHAR-001 | ARIS (provisional name) | character | region_01 | Main character, a young adventurer | approved | [`assets/art/characters/region_01/CHAR-001_ARIS/`](../../assets/art/characters/region_01/CHAR-001_ARIS/metadata.json) |
-| CHAR-002 | PROFESSOR_VANCE | character | — | Named as an example by the Product Owner; no design supplied | reserved ID, not started | — |
+| CHAR-002 | PROFESSOR_VANCE | character | not decided | Professor, a researcher and explorer | approved for the standing and talking animation only (G28) | waits for the region; see [below](#char-002--professor_vance) |
 
 ## CHAR-001 — ARIS
 
@@ -27,6 +27,7 @@ One record per character. Visual rules are in [MONSTERBOUND_VISUAL_STYLE_GUIDE.m
 | 13 | Asset metadata | approved | [`metadata.json`](../../assets/art/characters/region_01/CHAR-001_ARIS/metadata.json) |
 | 14 | Approval status | approved | Complete 2D character reference package (6 sheets) approved by Product Owner 2026-12-28; new production is 2D sprites first (G23) |
 | 15 | Views with the new proportions (about 2.5 heads, G25) | missing | Front first, by ChatGPT (C19); three-quarter, back, right and left by Antigravity after the front is approved. [Draft brief](../handoffs/ARIS-2D-001/antigravity_brief.md), not assigned yet |
+| 16 | Idle and walk sheet, four directions | approved | [`CHAR-001_ARIS_walk_sheet_v01.png`](../../assets/art/characters/region_01/CHAR-001_ARIS/approved/CHAR-001_ARIS_walk_sheet_v01.png) with its JSON (40 cells of `384×704`; approved by Product Owner 2026-12-29, G28). The game loads the same file from `assets/characters/aris/` |
 
 > **Proportions:** the approved v01 sheets show Aris about 4 heads tall. They stay approved for his face, hair, clothing, accessories and colours. New drawings use about 2.5 heads ([guide, section 1.4](MONSTERBOUND_VISUAL_STYLE_GUIDE.md#14-reference-b-and-the-approved-aris-sheets)).
 
@@ -55,6 +56,16 @@ sRGB, sampled from the archived v01 reference, which is stored in Display P3 and
 | Boots | `#A66434` | `#573220` |
 | Satchel | `#8F5321` | `#4A332D` |
 | Buckle | `#EEB02B` | — |
+
+## CHAR-002 — PROFESSOR_VANCE
+
+Specification and reviews: [T-004](../handoffs/T-004_professor_vance/task.md). The region is not decided, so there is no folder in `assets/art/` and no `metadata.json` yet.
+
+| Item | Status | File or note |
+| :--- | :--- | :--- |
+| Front figure with book and lantern, eyes and mouths | approved | [`CHAR-002_PROFESSOR_VANCE_front_layers_v01.png`](../handoffs/T-004_professor_vance/concept/CHAR-002_PROFESSOR_VANCE_front_layers_v01.png) (`1536×1024` PNG by ChatGPT; approved as animated in the game by Product Owner 2026-12-29, G28) |
+| Standing and talking animation | approved | Game files in `assets/characters/vance/` |
+| Six reference sheets, palette, `metadata.json` | missing | Not covered by this approval |
 
 ## Not registered
 

@@ -1,16 +1,20 @@
 """Pose the ARIS puppet and write the placeholder sprite sheet (ARIS-2D-001).
 The approved sheets are about 4 heads tall. The Product Owner asked for the chubby figure of the
 reference picture, so every part is resized first (about 2.5 heads); see chibi_front and chibi_side.
-usage: build_sheet.py APPROVED_DIR OUT_DIR"""
+usage: build_sheet.py APPROVED_DIR OUT_DIR
+The settings Z (size), SHARP and TRIM leave the poses unchanged; without them the first sheet comes out."""
 import sys, os, json, math, cv2, numpy as np
 from PIL import Image
 from scipy.interpolate import griddata
 import cut_parts as parts
 from cut_parts import over, tint
 
-CELL_W, CELL_H, BASE_Y, FIG_H = 400, 480, 428, 390
+Z = float(os.environ.get('Z', '1'))
+SHARP = float(os.environ.get('SHARP', '0'))
+CELL_W, CELL_H, BASE_Y, FIG_H = [int(v*Z) for v in (400, 480, 428, 390)]
 SRC_FOOT, SRC_H = 1178.0, 1083.0
 K, SS = FIG_H/SRC_H, 2
+TRIM = os.environ.get('TRIM')               # 'half width,top' in final pixels: cut the empty border of every cell
 PITCH = math.radians(float(os.environ.get('PITCH', '28')))
 A_SIDE, A_VERT = 140.0, 125.0           # half step in source pixels; the foot travels 2A in 3 frames
 GROUND = math.sin(PITCH)
@@ -41,7 +45,7 @@ PRE = {}
 def premul(img):
     p = img.astype(np.float32)/255
     p[..., :3] *= p[..., 3:]
-    return cv2.GaussianBlur(p, (0, 0), .55)   # limits aliasing at the 0.77 working scale
+    return p if Z > 1 else cv2.GaussianBlur(p, (0, 0), .55)   # limits aliasing at the 0.77 working scale
 
 def remesh(img, f):
     """Resize a part through the forward mapping f, on the same canvas."""
@@ -118,15 +122,17 @@ BOB = [8, 0, -8, 8, 0, -8]
 def new(): return np.zeros((CELL_H*SS, CELL_W*SS, 4), np.float32)
 def done(c):
     # The reference picture has a heavy outer contour, so ink is added behind the finished figure.
-    a = c[..., 3]; fat = cv2.GaussianBlur(cv2.dilate(a, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (15, 15))), (0, 0), 3)
+    a = c[..., 3]; fat = cv2.GaussianBlur(cv2.dilate(a, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (int(15*Z)|1, int(15*Z)|1))), (0, 0), 3*Z)
     fat = np.clip((fat-.5)*4+.5, 0, 1)                       # blur and sharpen: irons out the little bumps of the cut edges
     _, hole, stat, _ = cv2.connectedComponentsWithStats((fat < .5).astype(np.uint8))
-    fat[(stat[:, cv2.CC_STAT_AREA] < 700)[hole]] = 1         # pinholes between the parts are inked shut
+    fat[(stat[:, cv2.CC_STAT_AREA] < 700*Z*Z)[hole]] = 1         # pinholes between the parts are inked shut
     # the outermost pixels of the parts are half transparent and pale: ink them too, or they show as a light seam
-    core = cv2.GaussianBlur(cv2.erode((a > .98).astype(np.float32), np.ones((5, 5))), (0, 0), 1.0)
+    core = cv2.GaussianBlur(cv2.erode((a > .98).astype(np.float32), np.ones((int(5*Z)|1,)*2)), (0, 0), 1.0*Z)
     c = c.copy(); c[..., :3] = c[..., :3]*core[..., None]+np.array([.075, .05, .085])*(a*(1-core))[..., None]
     c[..., :3] += np.array([.075, .05, .085])*(fat*(1-a))[..., None]; c[..., 3] = a+fat*(1-a)
     c = cv2.resize(c, (CELL_W, CELL_H), interpolation=cv2.INTER_AREA)
+    if SHARP:                                                # colours only: the outline and the shape stay as they are
+        c[..., :3] = np.clip(c[..., :3]+SHARP*(c[..., :3]-cv2.GaussianBlur(c[..., :3], (0, 0), 1.1*Z)), 0, c[..., 3:])
     rgb = np.where(c[..., 3:] > 0, c[..., :3]/np.maximum(c[..., 3:], 1e-6), 0)
     return (np.clip(np.dstack([rgb, c[..., 3]]), 0, 1)*255+.5).astype(np.uint8)
 
@@ -318,6 +324,12 @@ if __name__ == '__main__':
             f = draw[d](i, 4, False) if i < 4 else draw[d](i-4, 6, True)
             e = f[..., 3]; assert e[0].max() == e[-1].max() == e[:, 0].max() == e[:, -1].max() == 0, (d, i, 'touches the cell edge')
             sheet[r*CELL_H:(r+1)*CELL_H, i*CELL_W:(i+1)*CELL_W] = f
+    if TRIM:
+        half, top = map(int, TRIM.split(','))
+        cells = sheet.reshape(4, CELL_H, 10, CELL_W, 4)
+        assert cells[:, :top].max() == cells[:, :, :, :CELL_W//2-half].max() == cells[:, :, :, CELL_W//2+half:].max() == 0
+        sheet = cells[:, top:, :, CELL_W//2-half:CELL_W//2+half].reshape(4*(CELL_H-top), 20*half, 4)
+        CELL_W, CELL_H, BASE_Y = 2*half, CELL_H-top, BASE_Y-top
     # colour bleed under transparent pixels so that filtering has no dark fringe
     Image.fromarray(sheet, 'RGBA').save(f'{out}/aris_placeholder_sheet.png')
     u = 1/SRC_H

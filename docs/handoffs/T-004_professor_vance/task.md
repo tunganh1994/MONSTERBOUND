@@ -1,8 +1,8 @@
 # T-004: CHAR-002 PROFESSOR_VANCE — Character Concept & 2D Reference Package
 
-- **Trạng thái:** REVISION_REQUIRED
+- **Trạng thái:** INTEGRATED cho hoạt ảnh đứng và nói chuyện (G28); REVIEW_PASSED cho ảnh `front_v02`; bộ sáu ảnh tham chiếu chưa có
 - **Người ghi hiện tại:** Nexus (Asset Specification)
-- **Số vòng review:** 2/2
+- **Số vòng review:** 3 (vòng 3 do Product Owner yêu cầu)
 - **Asset:** CHAR-002 — PROFESSOR_VANCE
 - **Version:** v01
 - **Ngày lập:** 2026-12-29
@@ -195,6 +195,18 @@ Antigravity chỉ ghi phần này khi đã hoàn tất từng giai đoạn đư�
 
 ## 9. Asset Review Report (Claude)
 
+### Vòng 4: tấm tách lớp
+
+Một tấm tách lớp thay cho kế hoạch 7 ảnh ở vòng 3. Product Owner đồng ý ngày 2026-12-29: "Hợp lý đó".
+
+| Tấm | Kết quả | Lý do |
+|---|---|---|
+| Vance thứ nhất, PNG 1536×1024 (`concept/CHAR-002_PROFESSOR_VANCE_front_layers_v01.png`) | **PASS** cho đứng và nói chuyện | Hình to, nét sắc, viền đậm như Aris. Trong game dùng nguyên hình mẫu bên trái tấm, chỉ lấy thêm lớp mắt và miệng |
+| Vance thứ hai, JPG 1344×756, bốn khung | **REVISION_REQUIRED** | Các lớp chỉ bằng nửa cỡ hình ghép sẵn nên phải phóng khoảng 2 lần; viền mảnh hơn Aris; vai áo, vạt áo và ống tay bị cắt thẳng ở mép; mắt và miệng nằm trên ô hồng; JPG có nhiễu. Thiết kế gần tấm concept hơn |
+| Aris, PNG 1536×1024 | **Không dùng cho Aris đi lại** | Hình sắc, nhưng Product Owner từ chối dáng đi ghép từ tấm này. Aris giữ bộ 40 khung hiện có |
+
+PASS không phải Product Owner approval.
+
 ### Vòng 2: ảnh chính diện
 
 - **Kết quả: REVISION_REQUIRED** (lỗi nhỏ, không cần vẽ lại)
@@ -210,6 +222,19 @@ Antigravity chỉ ghi phần này khi đã hoàn tất từng giai đoạn đư�
 | 4 | Khác concept v01: râu quai nón đầy thay vì râu ngắn, kính tròn to hơn, quần màu be, giày nâu | STYLE-09 | Product Owner chọn giữ hay đổi | Chờ quyết định |
 
 Đã hết hai vòng review. Theo WORKFLOW, vòng tiếp theo cần Product Owner cho phép.
+
+### Vòng 3: PR 22
+
+- **Kết quả: PASS** cho `CHAR-002_PROFESSOR_VANCE_front_v02.png`, dùng làm ảnh gốc. PASS không phải lời duyệt của Product Owner.
+- 2026-12-29, commit `2a73354`. SHA-256 của hai ảnh khớp với phần bàn giao. Token của Claude: not available.
+- Đo lại: canvas 2048×2560, nhân vật cao 2002 px, đế giày y = 2400, viền ngoài khoảng 30 px (1,5%). Đặt cạnh Aris ở cỡ trong game thì nét viền khớp.
+- Phần thân không đổi ngoài hai chỗ được yêu cầu sửa. Đã có mã HEX.
+- Góp ý, sửa khi bỏ nền: mép ngoài của viền hơi lồi lõm; còn chấm xám và trắng li ti trong viền; mép dải xanh ở vai trái chưa gọn. Ở cỡ trong game không thấy.
+- Còn mở: quyền dùng thương mại của tấm concept (ChatGPT) và của `generate_image` chưa được xác nhận; Region.
+
+**Bộ 37 lớp: chưa giao.** Antigravity báo công cụ không làm được các lớp khớp vị trí. Đây là báo cáo đúng quy định, không phải lỗi.
+
+Đề xuất của Claude thay cho 37 lớp, chờ Product Owner: một ảnh đã bỏ nền, bốn miếng dán mắt và miệng, hai ảnh tư thế. Thở, tóc, áo choàng và đèn lồng do Godot làm bằng cách biến dạng một ảnh. Đã thử cách biến dạng này bằng Python trên `front_v02`, chưa làm trong Godot.
 
 ### Vòng 1: tấm concept
 
@@ -253,10 +278,12 @@ PASS không phải Product Owner approval.
 - Kết quả review vòng 1, 2026-12-29: "ok tôi đồng ý với bạn". Gồm cả đề xuất đèn lồng ở hông phải và lông vũ ở vai phải của giáo sư. Đây chưa phải lời duyệt ảnh chính diện.
 - Front concept / version:
 - Full six-sheet package / version:
-- Lời duyệt nguyên văn, ngày:
+- Hoạt ảnh đứng và nói chuyện, 2026-12-29: "cho hoạt ảnh của cả 2 vào bản chính thức luôn tôi duyệt nhé". Áp dụng cho hình mẫu trong `concept/CHAR-002_PROFESSOR_VANCE_front_layers_v01.png` và các file ở `assets/characters/vance/`.
+- Lời duyệt nguyên văn cho bộ sáu ảnh, ngày:
 
 ## 11. Tích hợp (Claude)
 
 - Chỉ thực hiện sau Product Owner approval.
-- File game, pull request và kết quả test runtime:
-- Lời nghiệm thu trong game:
+- File gốc chờ chuyển vào `assets/art/characters/<region>/CHAR-002_PROFESSOR_VANCE/approved/` khi Product Owner chọn Region.
+- File game: `assets/characters/vance/`; pull request 23; GUT 53/53 trên Linux, chưa chạy trên Windows và điện thoại.
+- Lời nghiệm thu trong game, 2026-12-29, sau khi xem video quay trong game: "cho hoạt ảnh của cả 2 vào bản chính thức luôn tôi duyệt nhé".
