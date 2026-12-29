@@ -6,6 +6,8 @@ needs_approval: true
 reviewed_commit: 17a9306
 ---
 
+> **Cập nhật 2026-12-29:** các mục "chưa sửa", "cần quyết định sau" và `MISSING_CONTEXT` bên dưới đã được trả lời: dáng 2,5 đầu và cỡ 27% (G25), ảnh ban đầu do ChatGPT dựng (C19), ngừng nhân vật 3D và dừng T-001, T-002 (G29).
+
 ## Đã được Product Owner chốt (2026-12-28)
 Vai trò (C17), trạng thái (C18), Hybrid (2D + 3D) và ưu tiên 2D Sprite Animation (G23), giữ nguyên Visual Style Guide.
 

@@ -18,7 +18,7 @@ Chọn phương án 1.
 
 - Windows, Android và iOS đều là **nền tảng phát hành chính thức**, dùng chung một codebase Godot 4.x và GDScript.
 - Chỉ việc build và kiểm thử iOS được hoãn, cho tới khi có macOS và Xcode. Trước lúc đó không được ghi là iOS đã được kiểm thử.
-- Từ M0.3, mọi tính năng tuân theo các yêu cầu đa nền tảng ở mục 9 của [TDD](../../technical/TDD.md). M0.2 giữ nguyên phạm vi Windows và Android.
+- Từ M0.3 (nay là milestone M1, Foundation), mọi tính năng tuân theo các yêu cầu đa nền tảng ở mục 9 của [TDD](../../technical/TDD.md). M0.2 giữ nguyên phạm vi Windows và Android.
 - Chất lượng hình ảnh và hiệu năng được kiểm chứng riêng trên từng nền tảng. Kết quả của Android không dùng để kết luận cho iOS.
 - Không phát hành iOS khi chưa qua **iOS Release Gate** trong [ROADMAP](../../planning/ROADMAP.md).
 - Chỉ tạo adapter khi có tính năng thật sự cần API riêng của một nền tảng.

@@ -26,12 +26,15 @@ Dependency direction: Presentation → Application → Domain; Infrastructure im
 ## 3. Suggested repository structure
 ```text
 MONSTERBOUND/
+├── AGENTS.md
 ├── CLAUDE.md
 ├── README.md
-├── project.godot                 # created at Milestone 0
+├── project.godot
 ├── addons/
 ├── assets/
 │   ├── art/                      # concept, review, approved art by asset ID (G18)
+│   ├── characters/               # approved character sprites the game loads (G28)
+│   ├── placeholder/              # temporary art
 │   ├── audio/
 │   ├── fonts/
 │   ├── materials/
@@ -40,12 +43,16 @@ MONSTERBOUND/
 │   └── models/
 ├── content/
 │   ├── creatures/
+│   ├── encounters/
+│   ├── types/
 │   ├── moves/
 │   ├── abilities/
 │   ├── items/
 │   ├── quests/
 │   └── localization/
 ├── scenes/
+│   ├── prototype/                # M0.2 benchmark only
+│   ├── demo/                     # DEMO-001
 │   ├── boot/
 │   ├── world/
 │   ├── battle/
@@ -55,11 +62,16 @@ MONSTERBOUND/
 │   ├── domain/
 │   ├── application/
 │   ├── infrastructure/
-│   └── presentation/
+│   ├── presentation/
+│   └── prototype/                # M0.2 benchmark only
+├── shaders/
+├── prototypes/                   # separate experiments
 ├── tests/
 ├── tools/
 └── docs/
 ```
+
+Not every folder exists yet; create one when it is needed.
 
 ## 4. Core services
 Candidate services, not a mandate to create all of them immediately:
@@ -172,7 +184,7 @@ Video nghiệm thu phải có đủ 7 tình huống:
 - Test interrupted writes, corrupted saves and migration.
 
 ## 9. Cross-platform requirements
-Áp dụng từ M0.3 cho Windows, Android và iOS (ADR-0008). M0.2 giữ nguyên phạm vi đã duyệt.
+Áp dụng từ M1 (Foundation, trước đây gọi là M0.3) cho Windows, Android và iOS (ADR-0008). M0.2 giữ nguyên phạm vi đã duyệt.
 
 ### 9.1 Gameplay logic
 - Domain và luật chơi không kiểm tra hệ điều hành, không đọc file, input hoặc kích thước màn hình.
@@ -255,8 +267,8 @@ Do not promise performance until tested on a defined device matrix.
 ## 13. Milestone 0 decisions to validate
 1. Exact Godot stable version for Foundation (4.7.2 or 4.8.x).
 2. Renderer choice after Windows/Android prototype.
-3. GDScript-only baseline vs any C# requirement.
+3. GDScript-only baseline: đã chốt, chưa cần C# (E1).
 4. Android minimum OS/device tier.
 5. Landscape vs portrait: đã chốt màn hình ngang cho Android và iOS (ADR-0008).
 6. CI feasibility.
-7. HD-2D camera/sprite pipeline proof of concept.
+7. Camera and 2D sprite pipeline in the 3D scene, proof of concept.

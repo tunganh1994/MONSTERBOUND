@@ -115,17 +115,18 @@ AI phải gọi cùng API luật chiến đấu với người chơi.
 - Không dùng index mảng làm ID nhiệm vụ hoặc hội thoại.
 
 ## 10. Visual and audio direction
-Đồ họa Hybrid (2D + 3D): nhân vật và sinh vật ưu tiên 2D Sprite Animation, cel shading, outline rõ, màu đậm, trong môi trường 3D có ánh sáng nổi bật và depth of field nhẹ (ADR-0009, ADR-0011). Luật hình ảnh chính thức: [Visual Style Guide](../art/MONSTERBOUND_VISUAL_STYLE_GUIDE.md). Chỉ tham khảo phong cách của game khác, không dùng lại tài sản. "HD-2D" là cách gọi nội bộ, không dùng khi quảng bá.
+Đồ họa Hybrid (2D + 3D): nhân vật và sinh vật là 2D sprite (G29), cel shading, outline rõ, màu đậm, trong môi trường 3D có ánh sáng nổi bật và depth of field nhẹ (ADR-0009, ADR-0011). Luật hình ảnh chính thức: [Visual Style Guide](../art/MONSTERBOUND_VISUAL_STYLE_GUIDE.md). Chỉ tham khảo phong cách của game khác, không dùng lại tài sản. "HD-2D" là cách gọi nội bộ, không dùng khi quảng bá.
 - Người, NPC và sinh vật: cùng một phong cách, viền rõ, bóng đổ thành mảng.
 - Màu nhân vật không bị nhợt nhạt dưới ánh sáng và sương của cảnh.
 - Môi trường: 3D Stylized với cel shading, outline rõ và nhiều lớp chiều sâu.
 - Ánh sáng và bóng đổ mang phong cách hoạt hình; nhân vật và sinh vật theo hướng Cartoon Fantasy.
 - Lighting, shadow, particles, weather và depth effects có kiểm soát.
+- Nhân vật có bốn hướng vẽ; đổi hướng là chuyển hình, không xoay mượt (G29).
 - Khi đi, đầu, thân và mắt của nhân vật cùng hướng theo hướng di chuyển; khi dừng, giữ hướng cuối cùng và không tự nhìn về camera.
 - Nhân vật: dáng mũm mĩm, ngộ nghĩnh, cao khoảng 2,5 đầu (G25).
 - Camera: nhìn từ trên xuống khoảng 28°, nhân vật chính khoảng 27% chiều cao màn hình (G25).
 - Battle presentation có thể dùng bố cục riêng.
-- Prototype dùng placeholder có license phù hợp; chưa sản xuất art chính thức.
+- Hình chính thức hiện có: hoạt ảnh đứng và đi của Aris, hoạt ảnh đứng và nói chuyện của giáo sư Vance (G28). Hình còn lại trong game là placeholder có license phù hợp.
 - Cần prototype độ rõ của nét và màu, camera, sprite sorting, shadows, post-processing và hiệu năng Android trước khi cam kết pipeline. Hiệu năng iOS được kiểm chứng riêng khi có bản build.
 
 Âm nhạc, hiệu ứng âm thanh và hình ảnh phải nguyên bản hoặc có license phù hợp.
@@ -160,7 +161,9 @@ Dời ra sau Vertical Slice: Inventory, XP và Leveling, Evolution, Shop, Econom
 - Tên thương mại của game (nghiên cứu trước khi công bố), thế giới và sinh vật.
 - Camera trong nhà, trong trận và ở khu vực lớn (ngoài trời theo G25).
 - Quy mô bộ sưu tập sinh vật, sau khi đo được công làm asset cho mỗi con.
-- Combat rules, type chart và capture formula.
+- Combat rules, type chart và capture formula (V6). Bản demo dùng tạm bốn hệ và công thức trong [COMBAT_SPEC](COMBAT_SPEC.md), chưa được duyệt.
+- Nhân vật chính là Aris cố định, hay người chơi tự chọn tên và ngoại hình như STORY_DESIGN_GUIDE mục 3.2 (S1).
+- Ngôn ngữ phát hành đầu tiên (S2).
 - Target Android và iOS device tier.
 - Controller support.
 - Mức độ tuyến tính/tự do của thế giới.

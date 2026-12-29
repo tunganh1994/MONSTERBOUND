@@ -1,9 +1,9 @@
 # MONSTERBOUND — Visual Style Guide
 
-- **Status:** Authoritative. Written from the Product Owner's tasks of 2026-12-28, updated 2026-12-29 with the new proportions, size on screen and master images (G25); awaiting Product Owner review.
+- **Status:** Authoritative. Written from the Product Owner's tasks of 2026-12-28, updated 2026-12-29 with the new proportions, size on screen and master images (G25, in force since the Product Owner merged PR 14) and with 2D-only characters (G29).
 - **Owner:** Product Owner. Only the Product Owner may change the visual direction.
-- **Applies to:** Claude, Antigravity, every other AI tool, and every human contributor.
-- **Related decisions:** [ADR-0009](../decisions/ADR/0009-clean-line-art-direction.md), [ADR-0010](../decisions/ADR/0010-3d-cel-shaded-characters.md), Decision Register G1, G9–G15, G17, G18, G23, G25.
+- **Applies to:** Claude, ChatGPT, Antigravity, every other AI tool, and every human contributor.
+- **Related decisions:** [ADR-0009](../decisions/ADR/0009-clean-line-art-direction.md), [ADR-0011](../decisions/ADR/0011-hybrid-2d-sprite-first.md), Decision Register G1, G9–G12, G17, G18, G20, G23, G25, G27–G29.
 
 > **This document is the SINGLE SOURCE OF TRUTH for the visual direction of MONSTERBOUND.**
 > Read it before creating, prompting for, modelling or reviewing any art. Other documents link here and must not redefine the style. If another document disagrees with this one, follow this one and report the conflict to the Product Owner.
@@ -146,7 +146,7 @@ Character palettes are kept per character in the [registry](CHARACTER_ASSET_REGI
 **Required.** A relatively wide gameplay view. Characters must not occupy an excessively large part of the screen and must remain recognizable at gameplay distance.
 - **Current size (G25):** the main character is about **27% of screen height** (26 to 28%), as in Reference C. This replaces 15%.
 - **Current camera (G25):** about 28° downward angle, 20° vertical field of view, visible height about 11.3 m at the character. Landscape orientation.
-- The older M0.2 benchmark scene still uses 22° and 15% (G13). Do not use those values for new art.
+- The old values of 22° and 15% (G13) are no longer used anywhere, including the M0.2 benchmark scene (G29).
 
 ### STYLE-08: Lighting Consistency
 **Required.** Character lighting visually matches environmental lighting. Shadows are readable and stylized. Avoid excessive depth of field.
@@ -157,8 +157,8 @@ Character palettes are kept per character in the [registry](CHARACTER_ASSET_REGI
 **Required.** Once a character is approved, preserve their face, hair, eye colour, clothing, accessories, body proportions and signature colours. Do not redesign an approved character without explicit Product Owner approval.
 
 ### STYLE-10: Cross-Tool Consistency
-**Required.** Claude, Antigravity and any future art-generation tool must follow this document. No tool may independently redefine the visual direction.
-- Claude is pointed here by `CLAUDE.md`, Antigravity by `AGENTS.md`, both in the repository root.
+**Required.** Claude, ChatGPT, Antigravity and any future art-generation tool must follow this document. No tool may independently redefine the visual direction.
+- Claude is pointed here by `CLAUDE.md`, ChatGPT and Antigravity by `AGENTS.md`, both in the repository root.
 - Tools that cannot read the repository receive both reference images and the block in [PROMPT_TEMPLATES.md](PROMPT_TEMPLATES.md).
 
 ### STYLE-11: Original Intellectual Property
@@ -344,7 +344,7 @@ assets/art/
 
 Example: `assets/art/characters/region_01/CHAR-001_ARIS/`. Every character and major asset has its own folder. Assets used in every region go in `shared/` instead of a region folder.
 
-`assets/art/.gdignore` makes Godot skip this whole folder, so drafts never enter the game build (Product Owner decision, 2026-12-28). Do not remove it. When the game needs an approved asset, copy it to the matching game folder such as `assets/models/` or `assets/textures/`.
+`assets/art/.gdignore` makes Godot skip this whole folder, so drafts never enter the game build (Product Owner decision, 2026-12-28). Do not remove it. When the game needs an approved asset, copy it to the matching game folder such as `assets/characters/`, `assets/models/` or `assets/textures/`.
 
 ### 9.2 Approval
 

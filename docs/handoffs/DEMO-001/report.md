@@ -1,6 +1,6 @@
 # DEMO-001: Bản demo đầu tiên
 
-- Trạng thái: chờ Product Owner chơi thử.
+- Trạng thái: bản 3, chờ chạy và chơi thử trên Windows và điện thoại.
 - Nguồn yêu cầu: Product Owner, 2026-12-28: "bắt tay vào làm demo được rồi đó", rồi chọn "Trọn vòng chơi, nội dung nhỏ".
 - Người làm: Claude.
 
@@ -25,7 +25,7 @@ Một khu ven hồ, một giáo sư, một nhiệm vụ, ba bãi cỏ cao, ba lo
 | Chạy trên Windows, Android, iOS | **Chưa thử** |
 | Hiệu năng | **Chưa đo** |
 
-GUT: 48/48 test đạt (Linux, Godot 4.7.2).
+GUT: 48/48 test đạt với bản 2; bản 3 ở mục bên dưới (Linux, Godot 4.7.2).
 
 ## Bản 2 (2026-12-29)
 Sửa theo góp ý của Product Owner: "các hoạt ảnh, hiệu ứng đi vào bụi xấu", "di chuyển còn hơi chậm và nặng nề", "NPC xấu quá".
@@ -34,7 +34,7 @@ Sửa theo góp ý của Product Owner: "các hoạt ảnh, hiệu ứng đi và
 - Cỏ cao mới: lay theo gió, rẽ ra khi Aris đi qua rồi bật lại, che chân, rơi lá.
 - Vào trận: cỏ rung mạnh, rồi màn hình chuyển bằng các vạt chéo.
 - Khi nói chuyện, Aris bước sang bên để không che giáo sư. Giáo sư thở nhẹ.
-- **Hình giáo sư chưa đổi.** Hình mới thuộc phần việc của Nexus và Antigravity (C17).
+- Hình giáo sư chưa đổi ở bản này; đã đổi ở bản 3.
 
 ## Bản 3 (2026-12-29)
 - Giáo sư Vance thay hình cũ, dùng nguyên hình mẫu trên tấm ảnh ChatGPT, tay cầm sách và đèn lồng: thở, tóc và áo đung đưa, chớp mắt, mấp máy miệng, đầu và tay cử động khi nói. File `professor.png` cũ giữ nguyên.
@@ -50,8 +50,8 @@ Hoạt ảnh của Aris và giáo sư Vance được Product Owner duyệt ngày
 - Cây, đá, nhà, nước: hình khối dựng bằng code từ ARIS-2D-001.
 - Chưa có âm thanh, hoạt ảnh sinh vật và hình cho giao diện.
 
-Hình thật thuộc quy trình C18: Nexus viết đặc tả, Antigravity làm.
+Hình thật thuộc quy trình C18: ChatGPT viết đặc tả và dựng ảnh ban đầu, Antigravity làm asset (C19).
 
 ## Còn chờ Product Owner
 - Công thức chiến đấu và cách xử lý khi đội đầy: [COMBAT_SPEC](../../design/COMBAT_SPEC.md) đang là bản tạm (V6, V7).
-- Style Guide còn ghi 4–5 đầu (STYLE-03) và G13 còn ghi 15%, khác với G24.
+- Dáng 2,5 đầu và cỡ 27% đã thành chuẩn chung (G25), Style Guide đã khớp.

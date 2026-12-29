@@ -18,7 +18,7 @@ Product pillars:
 3. **Strategize** — party composition, moves, types and turn-based combat.
 4. **Progress** — quests, regional challenges, tournaments and post-game.
 
-Official release targets: Windows, Android and iOS, using one Godot codebase. iOS build/test execution waits for macOS and Xcode; iOS remains an official target and must pass the iOS Release Gate before release. The initial game is single-player and offline. Online PvP, trading, multiplayer, account services, cloud backend and microtransactions are not in initial scope.
+Official release targets: Windows, Android and iOS, using one Godot codebase. iOS build/test execution waits for macOS and Xcode; iOS remains an official target and must pass the iOS Release Gate before release. The initial game is single-player and offline. Online PvP, trading, multiplayer, account services, cloud backend and microtransactions are not in initial scope. Online PvP is an approved separate project after the vertical slice (ADR-0012).
 
 Long-term ambition may be a large RPG, but content volume is not committed until the production pipeline and cost per asset/area/creature have been measured.
 
@@ -36,9 +36,9 @@ The repository later decomposed this into the current canonical milestones:
 - **M2 — Core gameplay loop**.
 - **M3 — Vertical slice integration and polish**.
 
-Use M0–M3 from `docs/planning/MILESTONES.md) as the canonical IDs. The old M0.1–M0.4 labels are historical planning shorthand; do not create a second competing milestone numbering system.
+Use M0–M3 from `docs/planning/MILESTONES.md` as the canonical IDs. The old M0.1–M0.4 labels are historical planning shorthand; do not create a second competing milestone numbering system.
 
-After M3, the current `docs/planning/ROADMAP.md) defines:
+After M3, the current `docs/planning/ROADMAP.md` defines:
 - Phase 4 — RPG systems.
 - Phase 5 — Content production.
 - Phase 6 — Release preparation.
@@ -80,9 +80,7 @@ Required work:
 7. Record visual comparison, FPS, 1% low, P95 frame time, RAM, thermal and battery observations where measurable.
 8. Recommend the Foundation engine version and renderer; Product Owner decides.
 
-**Update 2026-12-29 (G29):** no 3D characters. The benchmark uses the approved 2D Aris, so the hold below is over.
-
-**Important project-specific hold (history):** the current progress report says the full 12-configuration Android benchmark was deferred until the approved character/rendering direction is available, following G16. The previous partial measurements are not final evidence. The Product Owner must review the demo on the intended device and decide how to reconcile the old 3D-character benchmark condition with the later G23 Hybrid 2D-sprite-first decision. Do not silently restart or mark M0.2 complete.
+**Current state (G29, 2026-12-29):** no 3D characters. The full 12-configuration Android benchmark runs from the start with the approved 2D Aris and the G25 camera. It has not been run yet. Earlier partial measurements used another character and camera and are not final evidence. Do not mark M0.2 complete without the results.
 
 ### M0 exit gate
 Do not begin M1 merely because the editor opens. M0 closes when:
@@ -125,6 +123,7 @@ Do not begin M1 merely because the editor opens. M0 closes when:
 - JSON save format with save_version.
 - Stable IDs; no array indexes, Node references or absolute machine paths.
 - Atomic write, backup/recovery and migration strategy.
+- `content_version` next to `save_version`, and globally unique creature instance IDs (O7, ADR-0012).
 - Tests for corrupted save, interrupted write, newer save version and migration.
 
 **4.5 Test foundation**
@@ -184,13 +183,14 @@ Canonical loop:
 - Battle state, legal actions, turn order, damage/effect resolution and battle end.
 - Player and AI use the same legal-action and battle-resolution interfaces.
 - Basic wild-battle AI only.
+- PvP-ready rules from ADR-0012 (O7), without server or network code.
 - Keep combat rules in Domain, not UI scripts.
 - Final damage formula, type chart, tie-breaking and status-effect rules require a separate Product Owner-approved combat specification before balancing. The current COMBAT_SPEC is explicitly proposed, not approved.
 
 **5.7 Capture**
 - Capture is a battle action with success and failure outcomes.
 - Capture chance must be data-driven/testable and approved before balancing.
-- Define party-full behavior before implementing capture. Storage/Box is a future direction, not part of the first slice unless separately approved.
+- Define party-full behavior before implementing capture (V7). The demo only blocks capture, as a temporary rule. Storage/Box is a future direction, not part of the first slice unless separately approved.
 
 **5.8 Party and save**
 - Party view and party limit as currently specified.
@@ -246,7 +246,7 @@ Only start after M3 is accepted. Add systems in dependency order:
 3. XP and leveling.
 4. Abilities, learnsets and move progression.
 5. Evolution rules and evolution flow.
-6. Storage/Box and party-full handling.
+6. Storage/Box. The party-full rule itself is decided earlier, before Capture in M2 (V7).
 7. Trainer battles and advanced AI.
 8. Regional challenge/gym-like progression and reward flow.
 
@@ -275,7 +275,7 @@ Scale only after the vertical slice proves the production pipeline.
 - Keep lore, factions, names and creature designs original.
 
 **Presentation**
-- Character and creature art: Hybrid 2D + 3D environments, prioritizing 2D Sprite Animation (G23/ADR-0011).
+- Character and creature art: 2D sprites in 3D environments, no 3D characters (G23, G29, ADR-0011).
 - Follow Visual Style Guide and asset pipeline; only Product Owner approves visual assets.
 - Add animation, VFX, audio, localization and accessibility incrementally.
 - Record licenses and sources for every third-party item.
@@ -350,23 +350,25 @@ Every chapter/task must produce a playable or testable result with acceptance cr
 - Windows prototype and debug export recorded.
 - Android APK export and install/run on Redmi K100 Pro Max recorded in PROGRESS; full formal benchmark is still not complete.
 - M0.2 Day/Night scene, DOF and sprite method experiments recorded.
-- G23 Hybrid 2D + 3D, prioritizing 2D Sprite Animation.
+- G23 and G29: 2D characters and creatures in a 3D world, no 3D characters.
 - G25 chubby 2.5-head proportions and updated screen/camera target.
-- DEMO-001 full-loop demo report exists, but it is waiting for Product Owner playtest; report says Windows/Android/iOS execution and performance are not yet validated.
-- Asset pipeline and agent roles are documented; first production assets still need to pass the formal workflow.
+- DEMO-001 full-loop demo, version 3. Not yet validated on Windows, Android or iOS; performance not measured.
+- G28: the animations of Aris and Professor Vance are approved and in the demo.
+- ADR-0012: offline first, online PvP later.
+- Asset pipeline and agent roles are documented (C14 to C19).
 
 ### Current work / blockers
-1. **M0.2 is not safely marked complete:** final benchmark steps 6–8 are pending/deferred in `PROGRESS.md`; the engine/renderer Foundation decision remains open.
-2. **Product Owner playtest:** DEMO-001 report says the demo is waiting for the Product Owner to play and accept it.
-3. **M0.3 / Foundation criteria:** the Decision Matrix records R5 as Proposed because M0.3 content was not yet defined. This roadmap gives a proposed work breakdown, but it does not silently approve that milestone.
+1. **M0.2 is not safely marked complete:** benchmark steps 6–8 in `PROGRESS.md` are not done; the engine/renderer Foundation decision remains open.
+2. **Demo on real machines:** DEMO-001 has not been checked on Windows or a phone.
+3. **M1 / Foundation criteria:** the Decision Matrix records R5 as Proposed. This roadmap gives a proposed work breakdown, but it does not silently approve that milestone.
 4. **Cross-platform:** iOS is an official target, but no iOS build/test is recorded; macOS/Xcode is still required.
 5. **Android device tier:** only a high-end device is recorded; minimum Android tier is not settled.
 6. **Combat:** `docs/design/COMBAT_SPEC.md` is Proposed. Formula, type chart, capture formula and party-full handling need approval before final balancing/implementation.
-7. **Art pipeline:** the workflow exists, but approved concept and game-ready production assets must pass their individual review gates.
+7. **Art:** creatures, environment and UI still use temporary art; each asset must pass its own review. The region of Professor Vance is not decided.
 
 ### Next recommended sequence
-1. Product Owner plays DEMO-001 and reports issues/acceptance.
-2. *(Resolved 2026-12-29, G29: measure with the approved 2D Aris.)* Resolve the M0.2 completion decision: confirm whether the deferred benchmark must be rerun with the current 2D sprite-first direction, or formally revise the old 3D-character condition (G16) in the Decision Register/ADR/TASKS/PROGRESS. Do not let an agent decide this implicitly.
+1. Measure on the Redmi K100 Pro Max with the approved 2D Aris (test 1, then test 2), then re-run the reduced test on Godot 4.8.x.
+2. Product Owner plays the demo on Windows and the phone, then chooses the renderer and the Godot version.
 3. Close M0 with documented engine/renderer and device-validation results, or explicitly record remaining limitations and the Product Owner's decision.
 4. Define and approve M1 Foundation acceptance criteria (including R5) before implementation.
 5. Start M1 in small tasks, then M2 core loop, M3 vertical slice, and only then expand into Phase 4–6.

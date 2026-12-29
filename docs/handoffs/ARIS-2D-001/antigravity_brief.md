@@ -1,6 +1,6 @@
 # ARIS-2D-001: Phiếu cho Antigravity (nháp)
 
-**Trạng thái: chưa giao.** Chỉ bắt đầu khi Product Owner nói rõ. Ảnh Aris đã duyệt không bị thay thế; đây là một phiên bản thử mới.
+**Trạng thái: chưa giao, hiện chưa cần.** Hoạt ảnh đứng và đi đã duyệt (G28) không cần bộ ảnh này. Chỉ bắt đầu khi Product Owner nói rõ. Ảnh Aris đã duyệt không bị thay thế; đây là một phiên bản thử mới.
 
 > **Cập nhật 2026-12-29 (C19):** ảnh chính diện do ChatGPT dựng trước. Antigravity chỉ làm bốn ảnh còn lại sau khi Product Owner duyệt ảnh đó.
 
