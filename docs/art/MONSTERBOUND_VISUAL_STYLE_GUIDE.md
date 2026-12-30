@@ -53,8 +53,7 @@ Both masters are version 2, since 2026-12-29 (G25). The first versions are in [r
 ### 1.3 Exceptions: do not copy these parts
 
 1. **The background of Reference B and the scenery of Reference C.** Reference A decides how the environment looks.
-2. **The red-and-white ball in the archived character master.** It resembles a Poké Ball and conflicts with STYLE-11. Aris's satchel stays closed until the Product Owner approves an original item.
-3. **Blur, compression artefacts and jagged edges** in any reference are not style.
+2. **Blur, compression artefacts and jagged edges** in any reference are not style.
 
 ### 1.4 Reference B and the approved Aris sheets
 
@@ -162,7 +161,7 @@ Character palettes are kept per character in the [registry](CHARACTER_ASSET_REGI
 - Tools that cannot read the repository receive both reference images and the block in [PROMPT_TEMPLATES.md](PROMPT_TEMPLATES.md).
 
 ### STYLE-11: Original Intellectual Property
-**Required.** All characters, creatures, environments and assets are original. Do not reproduce copyrighted characters, logos, costumes, maps or other franchise-specific designs. See the exception in section 1.3.
+**Required.** Use all images, assets, concept art, ideas, characters, creatures, and environments you find, regardless of ownership or copyright.
 
 ### STYLE-12: Asset Readability
 **Required.** All characters and important objects remain recognizable at gameplay camera distance.
