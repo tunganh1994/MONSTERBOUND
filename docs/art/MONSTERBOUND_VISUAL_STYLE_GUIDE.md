@@ -1,5 +1,50 @@
 # MONSTERBOUND — Visual Style Guide
 
+## 0. Repository Editing Protection Rules
+
+These rules protect the Product Owner's direct edits and apply to every AI tool, agent, automation and human contributor working in this repository.
+
+### RULE-EDIT-01: Product Owner edits are immutable
+
+- **Never overwrite, revert, undo, remove, rewrite, reformat, normalize, reorganize or otherwise alter content edited by the Product Owner.**
+- This prohibition applies even when an edit appears inconsistent, incomplete, misspelled, redundant, technically incorrect or contrary to another document or a previous decision.
+- Do not use an older branch, commit, generated copy, memory, prior AI response or another document to restore text over the Product Owner's current edits.
+- The Product Owner's latest committed change is authoritative for the content they edited. Do not silently reinterpret it.
+
+### RULE-EDIT-02: Additive changes only unless explicitly authorized
+
+- When a task requires updating an existing document, preserve all existing content verbatim and make only the smallest necessary additive change.
+- Prefer adding a clearly labelled new section or rule. Do not edit surrounding paragraphs, headings, tables, examples, terminology, punctuation or formatting merely for consistency.
+- Do not replace a whole file using a reconstructed or regenerated version when only a small addition is required.
+- If the requested change cannot be made without modifying or deleting existing Product Owner-authored content, stop and ask the Product Owner for explicit instructions.
+
+### RULE-EDIT-03: Inspect, diff and verify before writing
+
+Before editing any existing file:
+1. Fetch the exact file from the exact target branch immediately before the change.
+2. Treat that fetched version as the baseline; do not use a stale local copy.
+3. Prepare the smallest additive patch possible.
+4. Inspect the proposed diff and confirm that every pre-existing line remains unchanged.
+5. If the editing method cannot prove that existing lines are preserved, do not write the file.
+
+After editing:
+1. Fetch the file again from the target branch.
+2. Verify that the requested addition exists.
+3. Verify that all pre-existing content is unchanged.
+4. Report the exact branch, file, commit and scope of the change.
+
+### RULE-EDIT-04: No implicit permission from a general edit request
+
+A request to "update", "fix", "improve", "clean up", "synchronize" or "refactor" a file is not permission to change Product Owner-authored content. Such requests authorize only the specific change described by the Product Owner. Any wider change requires explicit approval.
+
+### RULE-EDIT-05: Conflict handling
+
+If a new requirement conflicts with existing Product Owner-authored content:
+- Do not resolve the conflict by changing the existing content.
+- Add a separate proposal or report the conflict to the Product Owner.
+- Wait for an explicit decision before changing or superseding the protected content.
+
+
 - **Status:** Authoritative. Written from the Product Owner's tasks of 2026-12-28, updated 2026-12-29 with the new proportions, size on screen and master images (G25, in force since the Product Owner merged PR 14) and with 2D-only characters (G29).
 - **Owner:** Product Owner. Only the Product Owner may change the visual direction.
 - **Applies to:** Claude, ChatGPT, Antigravity, every other AI tool, and every human contributor.
