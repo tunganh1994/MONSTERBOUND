@@ -104,6 +104,8 @@ Use stable string IDs. Never persist array indexes or scene node references. Ins
 
 Vertical slice: combat stats are fixed per definition. Inventory, XP, leveling and evolution are deferred.
 
+Fields used only by one rule set, such as types, sit in a section owned by that rule set, which validates it (A10, ADR-0013).
+
 Example (illustrative JSON, not yet a final schema):
 ```json
 {

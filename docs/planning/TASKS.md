@@ -50,6 +50,12 @@ Two different tasks carry the number T-004; name them with their asset ID. The n
 - [ ] ON-05 (M2) Own random generator per battle; battle state to plain data and back.
 - [ ] ON-06 (M2) Battle screen built from events and able to wait for a late result.
 
+### Replaceable feature rules (ADR-0013, A10)
+- [ ] MOD-01 (M1) A save with unknown content IDs is reported as "missing content" and kept, not treated as broken.
+- [ ] MOD-02 (M2) `BattleRules`, `CaptureRules` and `BattleAi` chosen in one place, each with a shared contract test and one test replacement with original content.
+- [ ] MOD-03 (M2) Creature pictures and battle labels (name, colour) come from data, with a fallback for unknown labels.
+- [ ] MOD-04 (after the Vertical Slice) Items and `GrowthRules`.
+
 ## Definition of Done
 - Acceptance criteria are met.
 - Relevant tests/checks actually ran and results are reported.

@@ -31,6 +31,7 @@ The detailed content and criteria still need Product Owner approval (R5).
 - Movement → NPC interaction → basic quest → wild encounter → battle → capture → party management → save/load works end-to-end.
 - The battle engine meets the M2 rules in ADR-0012 (O7).
 - Combat formulas and the full-party rule are approved before they are built (V6, V7).
+- Battle rules, capture rules and wild AI can each be replaced without changing the core, proven by tests (A10, ADR-0013).
 
 ## M3 — Vertical slice
 **Exit criteria**
