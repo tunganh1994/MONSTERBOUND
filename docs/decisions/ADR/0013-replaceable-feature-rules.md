@@ -1,6 +1,6 @@
 # ADR-0013: Luật tính năng thay được
 
-- Status: Proposed (2026-12-31)
+- Status: Accepted (2026-12-31)
 - Date: 2026-12-31
 - Decision owners: Product Owner
 
@@ -23,7 +23,7 @@ ADR-0004 và ADR-0006 đã đi theo hướng này. Bản demo DEMO-001 đạt m�
 3. **Giữ như demo.** Ít việc nhất, nhưng mỗi lần đổi ý phải sửa nhiều nơi.
 
 ## Decision
-Đề xuất phương án 1.
+Chọn phương án 1.
 
 ### Phần nào thay được, và bằng cách nào
 
@@ -94,7 +94,7 @@ Các điểm thay thế nằm đúng chỗ thiết kế còn thay đổi nhiều
 - Positive: Thử thiết kế mới mà không sửa màn hình, save hoặc phần xử lý lượt. Người hay agent viết bản thay chỉ cần đọc giao diện và chạy test.
 - Negative: M2 có thêm vài file. Đổi luật vẫn cần viết code, chỉ đổi nội dung mới không cần.
 - Risks: Giao diện chưa đủ cho một ý tưởng rất khác. Khi đó mở rộng giao diện, không đi đường tắt. Đổi luật cũng có thể làm game mất cân bằng dù test đều đạt.
-- Follow-up work: Khi được duyệt, thêm A10 vào Decision Register, đưa các việc trên vào TASKS, và cập nhật TDD, ARCHITECTURE và MILESTONES.
+- Follow-up work: Các việc MOD-01 đến MOD-04 trong [TASKS](../../planning/TASKS.md).
 
 ## Validation
 - **Bộ test chung cho mỗi giao diện:** mọi bản thay phải qua cùng bộ test. Ví dụ: sát thương không âm, tỉ lệ từ 0 đến 100, cùng đầu vào và cùng hạt ngẫu nhiên cho cùng kết quả, dữ liệu riêng của trận chuyển thành JSON và ngược lại được.

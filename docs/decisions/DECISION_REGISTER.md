@@ -92,6 +92,7 @@ Sổ ghi các quyết định **đã được Product Owner duyệt**, kèm lý 
 | A1 | 4 lớp: Presentation, Application, Domain, Infrastructure. Domain độc lập với UI và Scene Tree | Luật chơi kiểm thử được mà không cần mở scene. Đổi giao diện không làm hỏng luật chơi. AI và người chơi dùng chung luật | Kiến trúc cản trở việc làm tính năng, có ví dụ cụ thể | 2026-12-27 | 0004 |
 | A7 | Không over-engineering, không tạo abstraction chưa cần | Giữ dự án một người có thể bảo trì | Không dự kiến | 2026-12-27 | 0004 |
 | A5 | Sinh vật theo Definition/Instance, data-driven | Thêm loài bằng dữ liệu. Cân bằng một loài áp dụng cho mọi cá thể. Save gọn hơn | Không dự kiến | 2026-12-26 | 0006 |
+| A10 | Luật chiến đấu (gồm hệ), thu phục, AI và tiến hóa là các phần thay được, chọn ở một chỗ, không gắn vào phần lõi. Loài, chiêu, vật phẩm là dữ liệu. Save, ID, thứ tự xử lý lượt và đội hình giữ cố định. Nội dung thay thế cũng phải là bản gốc hoặc có giấy phép. Không cho phép làm sớm tính năng đang hoãn (V2) | Product Owner: "tôi ko muốn những phần đó gắn chặt vào code toàn cục, tôi muốn nó linh hoạt để thoải mái sáng tạo theo ý muốn". Duyệt bằng cách chọn "Duyệt" trên thẻ quyết định | Giao diện không đủ cho một thiết kế mới | 2026-12-31 | 0013 |
 
 ## Save
 

@@ -34,6 +34,9 @@ Infrastructure may implement interfaces required by Application/Domain; domain c
 - Dialogue: nodes, conditions, choices and localization.
 - Save: serialization, validation, migration and recovery.
 
+## Replaceable feature rules
+Battle rules (including creature types), capture, wild AI and, later, growth are classes behind fixed interfaces, chosen in one place in Application. The core does not know what a type is. Details and save rules: [ADR-0013](../decisions/ADR/0013-replaceable-feature-rules.md).
+
 ## Cross-platform boundaries
 Details and test requirements are in TDD section 9.
 
