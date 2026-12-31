@@ -1,6 +1,6 @@
 # ADR-0010: Nhân vật và sinh vật là model 3D cel shading
 
-- Status: Accepted (2026-12-28). Hiệu năng và cách vẽ outline trên điện thoại: Prototype Required
+- Status: **Superseded** bởi [ADR-0011](0011-hybrid-2d-sprite-first.md) từ 2026-12-29 (G29: không dùng nhân vật 3D). Nội dung bên dưới giữ làm lịch sử. Trước đó: Accepted (2026-12-28). Hiệu năng và cách vẽ outline trên điện thoại: Prototype Required. Với nhân vật và sinh vật làm mới, phần "model 3D" được thay bởi [ADR-0011](0011-hybrid-2d-sprite-first.md)
 - Date: 2026-12-28
 - Decision owners: Product Owner
 - Thay thế: phần "sprite 2D" trong [ADR-0009](0009-clean-line-art-direction.md). Art Direction trong ADR-0009 vẫn giữ nguyên.

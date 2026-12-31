@@ -6,6 +6,23 @@
 - **Khi khác với quyết định đã duyệt:** theo [Decision Register](../decisions/DECISION_REGISTER.md) và ADR cho tới khi Product Owner quyết định khác.
 - **Cách lưu:** nội dung bên dưới giữ nguyên văn, không sửa ý. Chỉ dàn lại dòng cho cây thư mục, sơ đồ và JSON vì trang gốc dồn chúng thành một dòng, và bỏ các nhãn giao diện của trang. Các câu như "mình", "Claude cần làm" là lời trong bản gốc.
 
+### Những chỗ trong bản gốc không còn đúng (cập nhật 2026-12-29)
+
+Phần này do Claude thêm, không thuộc bản gốc. Khi đọc, dùng cột bên phải.
+
+| Bản gốc viết | Đang áp dụng |
+|---|---|
+| Nhân vật và sinh vật pixel art, consistent pixel scale | 2D nét rõ, cel shading, không pixel art; người khoảng 2,5 đầu (G25, G29) |
+| Nền tảng Windows và Android | Windows, Android và iOS (P1-W, P1-A, P1-I) |
+| Không có PvP trong bản đầu | Vẫn đúng. PvP online làm sau Vertical Slice, và bản offline phải thiết kế sẵn (O1, O7) |
+| Milestone 0 là Foundation, 1 là prototype, 5 là Vertical Slice | M0 kiểm chứng kỹ thuật, M1 Foundation, M2 vòng chơi, M3 Vertical Slice ([MILESTONES](../planning/MILESTONES.md)) |
+| Vertical Slice có hai tuyến đường, dungeon, Gym, 15–25 sinh vật, 10–20 trainer | Một khu vực nhỏ, trọn vòng chơi (V1) |
+| Inventory, tiến hóa, kinh nghiệm trước hoặc trong Vertical Slice | Sau Vertical Slice (V2, V5, V9) |
+| Domain phụ thuộc Infrastructure; thư mục `autoload/`, `core/`, `features/` | Infrastructure phục vụ Application và Domain; thư mục theo bốn lớp (A1, ADR-0004, TDD mục 3) |
+| Nhánh Git `main`, `develop`, `feature/*` | Theo [WORKFLOW](../WORKFLOW.md#git-recommendation) |
+| Người chơi tự chọn tên, giới tính, ngoại hình | Chưa quyết định: nhân vật chính hiện là Aris (G20), xem S1 |
+| Tiếng Anh trước | Chưa quyết định, xem S2 |
+
 ---
 
 Chốt định hướng: chúng ta sẽ xây dựng một dự án Massive HD-2D Monster RPG, phát triển bằng Godot 4, hỗ trợ Windows và Android, lấy quy mô nội dung và chiều sâu gameplay của Pokémon Boundless Black 2 làm chuẩn tham chiếu.

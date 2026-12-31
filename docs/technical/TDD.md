@@ -26,12 +26,15 @@ Dependency direction: Presentation → Application → Domain; Infrastructure im
 ## 3. Suggested repository structure
 ```text
 MONSTERBOUND/
+├── AGENTS.md
 ├── CLAUDE.md
 ├── README.md
-├── project.godot                 # created at Milestone 0
+├── project.godot
 ├── addons/
 ├── assets/
 │   ├── art/                      # concept, review, approved art by asset ID (G18)
+│   ├── characters/               # approved character sprites the game loads (G28)
+│   ├── placeholder/              # temporary art
 │   ├── audio/
 │   ├── fonts/
 │   ├── materials/
@@ -40,12 +43,16 @@ MONSTERBOUND/
 │   └── models/
 ├── content/
 │   ├── creatures/
+│   ├── encounters/
+│   ├── types/
 │   ├── moves/
 │   ├── abilities/
 │   ├── items/
 │   ├── quests/
 │   └── localization/
 ├── scenes/
+│   ├── prototype/                # M0.2 benchmark only
+│   ├── demo/                     # DEMO-001
 │   ├── boot/
 │   ├── world/
 │   ├── battle/
@@ -55,11 +62,16 @@ MONSTERBOUND/
 │   ├── domain/
 │   ├── application/
 │   ├── infrastructure/
-│   └── presentation/
+│   ├── presentation/
+│   └── prototype/                # M0.2 benchmark only
+├── shaders/
+├── prototypes/                   # separate experiments
 ├── tests/
 ├── tools/
 └── docs/
 ```
+
+Not every folder exists yet; create one when it is needed.
 
 ## 4. Core services
 Candidate services, not a mandate to create all of them immediately:
@@ -86,9 +98,13 @@ Runtime data is mutable per save:
 - QuestProgress
 - PlayerProgress
 
+Each creature instance ID is globally unique, not a per-save counter (O7, ADR-0012).
+
 Use stable string IDs. Never persist array indexes or scene node references. Instances reference definitions by ID and do not copy species stats (ADR-0006).
 
 Vertical slice: combat stats are fixed per definition. Inventory, XP, leveling and evolution are deferred.
+
+Fields used only by one rule set, such as types, sit in a section owned by that rule set, which validates it (A10, ADR-0013).
 
 Example (illustrative JSON, not yet a final schema):
 ```json
@@ -125,19 +141,24 @@ Suggested components:
 
 UI submits player intent; application validates it; domain resolves it; presentation renders events/results. AI must use the same action validation and resolution pathway. The vertical slice includes basic wild-battle AI. Capture is a battle action with success and failure outcomes, and a full party must be handled.
 
+PvP-ready rules (O7, ADR-0012): a turn is resolved from the actions of both sides, and the AI supplies its action from outside; each battle owns its random generator; battle state converts to plain data and back; the screen is built from events.
+
 Use deterministic/random-seed injection where practical so battle logic can be tested reproducibly.
 
 ## 7. World
 - 3D world root.
 - CharacterBody3D for collision/movement if appropriate.
-- 3D cel-shaded models with skeletons for player, NPCs and creatures (ADR-0010).
-- Outline method, anti-aliasing, polygon and bone budgets are chosen from prototype measurements. Character colors must not wash out under scene light, fog or tonemapping.
+- 2D sprite animation for player, NPCs and creatures, shown with Sprite3D in the 3D world (ADR-0011). No 3D character models (G29).
+- Outline method, anti-aliasing, and polygon budgets for the environment are chosen from prototype measurements. Character colors must not wash out under scene light, fog or tonemapping.
+- Outdoor camera (G25): about 28° down, 20° vertical field of view, 11.33 m visible height at the target, main character about 27% of screen height. Values live in `AreaCamera`.
 - Camera and sprite sorting need an early technical prototype.
 - Use area/scene streaming only when profiling justifies it.
 - Keep map/interaction IDs stable.
 
 ### 7.1 Character movement and animation
 Yêu cầu của Product Owner (G14, 2026-12-27), áp dụng cho prototype M0.2.
+
+> **Cập nhật 2026-12-29 (G29):** nhân vật là 2D, bốn hướng vẽ. Đổi hướng là chuyển sang hình của hướng mới, không xoay mượt; các dòng về nội suy góc xoay và AnimationTree cho khung xương không còn áp dụng. Chuẩn dáng đi là G27, xem [WALK_ANIMATION_GUIDE](../art/WALK_ANIMATION_GUIDE.md).
 
 - **Hướng:** toàn bộ cơ thể quay theo hướng di chuyển; đầu, thân và mắt thống nhất. Không nhìn về camera, đầu không xoay độc lập. Tối thiểu 4 hướng, ánh xạ nhất quán theo camera hoặc thế giới.
 - **Đi bộ:** chân luân phiên, tay ngược nhịp chân, trọng tâm chuyển động nhẹ, đầu tương đối ổn định, không trượt chân, không lơ lửng hoặc nảy quá mức. Khăn, túi và phụ kiện chuyển động phụ nhẹ.
@@ -156,7 +177,7 @@ Video nghiệm thu phải có đủ 7 tình huống:
 
 ## 8. Save system
 - Store in Godot `user://` as JSON (ADR-0005). Do not use Godot Resources as the main save format.
-- Include `save_version` and game/content compatibility metadata.
+- Include `save_version` and `content_version` (O7), plus other compatibility metadata when needed.
 - Write to temporary file, validate, then replace active save.
 - Keep backup/recovery path.
 - Implement migrations explicitly.
@@ -165,7 +186,7 @@ Video nghiệm thu phải có đủ 7 tình huống:
 - Test interrupted writes, corrupted saves and migration.
 
 ## 9. Cross-platform requirements
-Áp dụng từ M0.3 cho Windows, Android và iOS (ADR-0008). M0.2 giữ nguyên phạm vi đã duyệt.
+Áp dụng từ M1 (Foundation, trước đây gọi là M0.3) cho Windows, Android và iOS (ADR-0008). M0.2 giữ nguyên phạm vi đã duyệt.
 
 ### 9.1 Gameplay logic
 - Domain và luật chơi không kiểm tra hệ điều hành, không đọc file, input hoặc kích thước màn hình.
@@ -201,6 +222,8 @@ Video nghiệm thu phải có đủ 7 tình huống:
 - Plugin native phải hỗ trợ cả Android và iOS, hoặc có cách thay thế, trước khi được đề xuất.
 
 ### 9.7 Vòng đời ứng dụng
+
+Bảng này áp dụng cho chơi offline. Trong trận PvP sau này, máy chủ không dừng theo máy người chơi (O5, ADR-0012).
 
 | Sự kiện | Thông báo của Godot | Nền tảng | Cách xử lý |
 |---|---|---|---|
@@ -246,8 +269,8 @@ Do not promise performance until tested on a defined device matrix.
 ## 13. Milestone 0 decisions to validate
 1. Exact Godot stable version for Foundation (4.7.2 or 4.8.x).
 2. Renderer choice after Windows/Android prototype.
-3. GDScript-only baseline vs any C# requirement.
+3. GDScript-only baseline: đã chốt, chưa cần C# (E1).
 4. Android minimum OS/device tier.
 5. Landscape vs portrait: đã chốt màn hình ngang cho Android và iOS (ADR-0008).
 6. CI feasibility.
-7. HD-2D camera/sprite pipeline proof of concept.
+7. Camera and 2D sprite pipeline in the 3D scene, proof of concept.

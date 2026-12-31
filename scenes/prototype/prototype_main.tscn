@@ -1,0 +1,113 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/prototype/prototype_main.gd" id="1"]
+[ext_resource type="Script" path="res://scripts/prototype/prototype_lighting.gd" id="2"]
+[ext_resource type="Script" path="res://scripts/prototype/prototype_player.gd" id="3"]
+[ext_resource type="Script" path="res://scripts/prototype/prototype_sprite.gd" id="4"]
+[ext_resource type="PackedScene" path="res://assets/placeholder/valley.scn" id="5"]
+[ext_resource type="Texture2D" path="res://assets/characters/aris/aris_walk_sheet.png" id="6"]
+[ext_resource type="Texture2D" path="res://assets/placeholder/characters/professor.png" id="7"]
+[ext_resource type="Texture2D" path="res://assets/placeholder/characters/lynx.png" id="8"]
+[ext_resource type="Texture2D" path="res://assets/placeholder/characters/pangolin.png" id="9"]
+[ext_resource type="Texture2D" path="res://assets/placeholder/characters/heron.png" id="10"]
+
+[sub_resource type="CapsuleShape3D" id="capsule"]
+radius = 0.5
+height = 3.0
+
+[node name="PrototypeMain" type="Node3D"]
+script = ExtResource("1")
+
+[node name="Valley" parent="." instance=ExtResource("5")]
+
+[node name="Camera3D" type="Camera3D" parent="."]
+fov = 30.0
+far = 1500.0
+
+[node name="Lighting" type="Node3D" parent="."]
+script = ExtResource("2")
+
+[node name="Characters" type="Node3D" parent="."]
+
+[node name="Lynx" type="MeshInstance3D" parent="Characters"]
+position = Vector3(-5.6, 0, 1.2)
+script = ExtResource("4")
+texture = ExtResource("8")
+height = 3.5
+foot_padding = 0.09
+flipped = true
+
+[node name="Pangolin" type="MeshInstance3D" parent="Characters"]
+position = Vector3(0.35, 0, -0.5)
+script = ExtResource("4")
+texture = ExtResource("9")
+height = 4.0
+foot_padding = 0.085
+
+[node name="Professor" type="MeshInstance3D" parent="Characters"]
+position = Vector3(3.1, 0, 1)
+script = ExtResource("4")
+texture = ExtResource("7")
+height = 4.7
+foot_padding = 0.045
+
+[node name="Heron" type="MeshInstance3D" parent="Characters"]
+position = Vector3(6.2, 0, -0.2)
+script = ExtResource("4")
+texture = ExtResource("10")
+height = 4.3
+foot_padding = 0.055
+flipped = true
+
+[node name="Player" type="CharacterBody3D" parent="."]
+position = Vector3(-2.75, 0, 1)
+motion_mode = 1
+script = ExtResource("3")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Player"]
+position = Vector3(0, 1.6, 0)
+shape = SubResource("capsule")
+
+[node name="Sprite" type="MeshInstance3D" parent="Player"]
+script = ExtResource("4")
+texture = ExtResource("6")
+height = 5.175
+columns = 10
+rows = 4
+stretch = 1.1326
+foot_padding = 0.1108
+
+[node name="UI" type="CanvasLayer" parent="."]
+
+[node name="SafeArea" type="MarginContainer" parent="UI"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+
+[node name="Buttons" type="HBoxContainer" parent="UI/SafeArea"]
+size_flags_horizontal = 0
+size_flags_vertical = 0
+theme_override_constants/separation = 12
+
+[node name="LightingButton" type="Button" parent="UI/SafeArea/Buttons"]
+custom_minimum_size = Vector2(140, 56)
+focus_mode = 0
+
+[node name="DofButton" type="Button" parent="UI/SafeArea/Buttons"]
+custom_minimum_size = Vector2(140, 56)
+focus_mode = 0
+
+[node name="SpriteButton" type="Button" parent="UI/SafeArea/Buttons"]
+custom_minimum_size = Vector2(180, 56)
+focus_mode = 0
+
+[node name="MeasureButton" type="Button" parent="UI/SafeArea/Buttons"]
+custom_minimum_size = Vector2(140, 56)
+focus_mode = 0
+text = "Measure"
+
+[node name="EnduranceButton" type="Button" parent="UI/SafeArea/Buttons"]
+custom_minimum_size = Vector2(140, 56)
+focus_mode = 0
+text = "20 min"

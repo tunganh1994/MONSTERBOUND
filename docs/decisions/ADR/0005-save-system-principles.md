@@ -15,7 +15,7 @@ Người chơi giữ save qua nhiều bản cập nhật. Trên điện thoại,
 ## Decision
 Chọn JSON làm định dạng save chính.
 
-- **Phiên bản:** mỗi save có `save_version`. Migration đi từng bước, từ N lên N+1.
+- **Phiên bản:** mỗi save có `save_version`. Migration đi từng bước, từ N lên N+1. *Bổ sung 2026-12-29 (O7, ADR-0012): save có thêm `content_version`.*
 - **Tham chiếu:** chỉ dùng stable ID dạng chuỗi. Không lưu Node reference, array index hoặc absolute path.
 - **Nội dung:** chỉ lưu Runtime Instance. Definition nằm trong nội dung game.
 - **Validation:** kiểm tra cấu trúc, kiểu, khoảng giá trị và ID trước khi đưa dữ liệu vào Domain.

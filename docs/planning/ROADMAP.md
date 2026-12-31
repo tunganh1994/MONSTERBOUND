@@ -2,12 +2,12 @@
 
 All dates and content counts are intentionally unset until effort is measured.
 
-**Platforms:** Windows, Android and iOS are official release targets (ADR-0008). M0.2 stays Windows + Android. From M0.3 on, every phase follows the cross-platform requirements in TDD section 9. iOS build and test execution waits for macOS/Xcode. A reduced iOS build is run as soon as a macOS build environment is available, and before Phase 5 (P13).
+**Platforms:** Windows, Android and iOS are official release targets (ADR-0008). M0.2 stays Windows + Android. From M1 (Foundation, formerly called M0.3) on, every phase follows the cross-platform requirements in TDD section 9. iOS build and test execution waits for macOS/Xcode. A reduced iOS build is run as soon as a macOS build environment is available, and before Phase 5 (P13).
 
 ## Phase 0 — Pre-production / Technical validation
 - Review GDD/TDD and resolve critical unknowns.
 - Prototype on Godot 4.7.2; pin the Foundation version and renderer from prototype results.
-- Prove HD-2D scene, sprite and camera pipeline.
+- Prove the pipeline of 2D sprites and camera in a 3D scene.
 - Confirm Android export and physical-device test path.
 - Establish repository, CI baseline and coding conventions.
 
@@ -18,7 +18,7 @@ All dates and content counts are intentionally unset until effort is measured.
 - Application lifecycle handling: pause, resume, focus loss.
 - Automated file-name check for case-sensitive platforms.
 - Logging and error handling.
-- Save/load skeleton.
+- Save/load skeleton, with `content_version` and globally unique creature instance IDs (O7).
 - Test harness and content validation foundation.
 
 ## Phase 2 — Vertical slice: core gameplay
@@ -29,6 +29,7 @@ All dates and content counts are intentionally unset until effort is measured.
 - Battle engine and battle UI.
 - Capture and party management.
 - Basic wild-battle AI on the same battle engine as the player.
+- Battle engine follows the PvP-ready rules in ADR-0012, without server or network code.
 
 ## Phase 3 — Vertical slice: integration
 - One polished small region.
@@ -42,6 +43,11 @@ All dates and content counts are intentionally unset until effort is measured.
 - Inventory, shops, economy and rewards.
 - XP, leveling, abilities and evolution.
 - Trainer encounters and advanced battle AI.
+
+## Online PvP — separate project after the vertical slice (ADR-0012)
+- Start date relative to Phases 4 to 6 is not set. No server or network code before the vertical slice is accepted.
+- First opening is a private test for the Product Owner's friends (O8).
+- Needs its own plan, budget, player target, account handling and legal check before wider access.
 
 ## Phase 5 — Content production
 - Expand world regions and creature roster through repeatable pipelines.

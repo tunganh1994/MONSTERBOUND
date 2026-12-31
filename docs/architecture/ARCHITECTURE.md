@@ -27,12 +27,15 @@ Infrastructure may implement interfaces required by Application/Domain; domain c
 ## Feature boundaries
 - World: movement, map, interaction, encounter trigger.
 - Creatures: definitions, instances, growth, evolution.
-- Battle: state, actions, rules, effects, AI.
+- Battle: state, actions, rules, effects, AI. Follows the PvP-ready rules in ADR-0012.
 - Capture: capture resolution and ownership transfer.
 - Inventory: item definitions and runtime quantities.
 - Quest: objectives, conditions and rewards.
 - Dialogue: nodes, conditions, choices and localization.
 - Save: serialization, validation, migration and recovery.
+
+## Replaceable feature rules
+Battle rules (including creature types), capture, wild AI and, later, growth are classes behind fixed interfaces, chosen in one place in Application. The core does not know what a type is. Details and save rules: [ADR-0013](../decisions/ADR/0013-replaceable-feature-rules.md).
 
 ## Cross-platform boundaries
 Details and test requirements are in TDD section 9.

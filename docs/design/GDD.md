@@ -19,6 +19,7 @@ Một game nhập vai phiêu lưu thu thập sinh vật trong thế giới AETHE
 - iOS (iPhone và iPad): nền tảng phát hành chính thức, touch-first. Việc build và kiểm thử chờ môi trường macOS/Xcode. Chỉ dùng màn hình ngang (P12).
 - Single-player, offline-first.
 - Không có online PvP, trading, multiplayer, account service hoặc microtransactions trong initial scope.
+- PvP online là hướng đã duyệt cho sau Vertical Slice, mở thử cho bạn của Product Owner trước (O1, O8). Chơi cốt truyện không bao giờ cần mạng (O2).
 
 ## 4. World and narrative
 Tên thế giới AETHERIA là provisional. Tầm nhìn dài hạn gồm 4–6 vùng lớn, nhiều thị trấn, tuyến đường và khu vực khám phá. Các con số sản lượng nội dung sẽ được chốt sau khi có pipeline và ước lượng thực tế.
@@ -114,16 +115,18 @@ AI phải gọi cùng API luật chiến đấu với người chơi.
 - Không dùng index mảng làm ID nhiệm vụ hoặc hội thoại.
 
 ## 10. Visual and audio direction
-Nhân vật và sinh vật là model 3D cel shading, outline rõ, màu đậm, trong môi trường 3D có ánh sáng nổi bật và depth of field nhẹ (ADR-0009, ADR-0010). Luật hình ảnh chính thức: [Visual Style Guide](../art/MONSTERBOUND_VISUAL_STYLE_GUIDE.md). Chỉ tham khảo phong cách của game khác, không dùng lại tài sản. "HD-2D" là cách gọi nội bộ, không dùng khi quảng bá.
-- Người, NPC và sinh vật: model 3D cùng một phong cách, viền rõ, bóng đổ thành mảng.
+Đồ họa Hybrid (2D + 3D): nhân vật và sinh vật là 2D sprite (G29), cel shading, outline rõ, màu đậm, trong môi trường 3D có ánh sáng nổi bật và depth of field nhẹ (ADR-0009, ADR-0011). Luật hình ảnh chính thức: [Visual Style Guide](../art/MONSTERBOUND_VISUAL_STYLE_GUIDE.md). Chỉ tham khảo phong cách của game khác, không dùng lại tài sản. "HD-2D" là cách gọi nội bộ, không dùng khi quảng bá.
+- Người, NPC và sinh vật: cùng một phong cách, viền rõ, bóng đổ thành mảng.
 - Màu nhân vật không bị nhợt nhạt dưới ánh sáng và sương của cảnh.
 - Môi trường: 3D Stylized với cel shading, outline rõ và nhiều lớp chiều sâu.
 - Ánh sáng và bóng đổ mang phong cách hoạt hình; nhân vật và sinh vật theo hướng Cartoon Fantasy.
 - Lighting, shadow, particles, weather và depth effects có kiểm soát.
+- Nhân vật có bốn hướng vẽ; đổi hướng là chuyển hình, không xoay mượt (G29).
 - Khi đi, đầu, thân và mắt của nhân vật cùng hướng theo hướng di chuyển; khi dừng, giữ hướng cuối cùng và không tự nhìn về camera.
-- Camera của prototype: góc nhìn rộng, nhân vật khoảng 15% chiều cao màn hình.
+- Nhân vật: dáng mũm mĩm, ngộ nghĩnh, cao khoảng 2,5 đầu (G25).
+- Camera: nhìn từ trên xuống khoảng 28°, nhân vật chính khoảng 27% chiều cao màn hình (G25).
 - Battle presentation có thể dùng bố cục riêng.
-- Prototype dùng placeholder có license phù hợp; chưa sản xuất art chính thức.
+- Hình chính thức hiện có: hoạt ảnh đứng và đi của Aris, hoạt ảnh đứng và nói chuyện của giáo sư Vance (G28). Hình còn lại trong game là placeholder có license phù hợp.
 - Cần prototype độ rõ của nét và màu, camera, sprite sorting, shadows, post-processing và hiệu năng Android trước khi cam kết pipeline. Hiệu năng iOS được kiểm chứng riêng khi có bản build.
 
 Âm nhạc, hiệu ứng âm thanh và hình ảnh phải nguyên bản hoặc có license phù hợp.
@@ -135,7 +138,7 @@ Nhân vật và sinh vật là model 3D cel shading, outline rõ, màu đậm, t
 - Hỗ trợ save slots và cảnh báo khi ghi đè.
 
 ## 12. Initial non-goals
-- Online multiplayer / PvP / trading.
+- Online multiplayer / PvP / trading. (PvP làm sau Vertical Slice, ADR-0012.)
 - Cloud account and live-service backend.
 - Microtransactions.
 - Open-world streaming quy mô lớn trước khi có benchmark.
@@ -156,9 +159,11 @@ Dời ra sau Vertical Slice: Inventory, XP và Leveling, Evolution, Shop, Econom
 
 ## 14. Open design questions
 - Tên thương mại của game (nghiên cứu trước khi công bố), thế giới và sinh vật.
-- Camera cho bản chính thức (prototype đang dùng phương án B, G13).
-- Quy mô bộ sưu tập sinh vật, sau khi đo được công dựng model 3D cho mỗi con.
-- Combat rules, type chart và capture formula.
+- Camera trong nhà, trong trận và ở khu vực lớn (ngoài trời theo G25).
+- Quy mô bộ sưu tập sinh vật, sau khi đo được công làm asset cho mỗi con.
+- Combat rules, type chart và capture formula (V6). Bản demo dùng tạm bốn hệ và công thức trong [COMBAT_SPEC](COMBAT_SPEC.md), chưa được duyệt.
+- Nhân vật chính là Aris cố định, hay người chơi tự chọn tên và ngoại hình như STORY_DESIGN_GUIDE mục 3.2 (S1).
+- Ngôn ngữ phát hành đầu tiên (S2).
 - Target Android và iOS device tier.
 - Controller support.
 - Mức độ tuyến tính/tự do của thế giới.

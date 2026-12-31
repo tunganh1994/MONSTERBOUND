@@ -1,0 +1,19 @@
+{
+  "cell": [
+    400,
+    480
+  ],
+  "figure_px": 390,
+  "baseline_px": 428,
+  "rows": [
+    "down",
+    "up",
+    "left",
+    "right"
+  ],
+  "idle_columns": 4,
+  "walk_columns": 6,
+  "cycle_length_unit": "figure heights",
+  "cycle_length_side": 0.5171,
+  "cycle_length_vertical": 0.4617
+}

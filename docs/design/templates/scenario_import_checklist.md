@@ -8,7 +8,7 @@ Complete the [pre-flight checklist](../../art/MONSTERBOUND_VISUAL_STYLE_GUIDE.md
 2. Open Scenario (https://app.scenario.com/), select the MONSTERBOUND workspace and upload the file to the asset or image library.
 3. Name it `MASTER_CHARACTER_REFERENCE`.
 4. When generating:
-   - **Aris** ([prompt, section 2](../../art/PROMPT_TEMPLATES.md)): attach it as both style reference and character reference.
+   - **Aris** ([prompt, section 2](../../art/PROMPT_TEMPLATES.md)): attach it as style reference, and the approved front view as character reference.
    - **Anyone else** ([prompt, section 3](../../art/PROMPT_TEMPLATES.md)): attach it in the **style slot only**, never the character or face slot. Keep the lines that forbid copying Aris.
 5. After the upload is confirmed, update the log below.
 

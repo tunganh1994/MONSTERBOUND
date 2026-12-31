@@ -1,0 +1,5 @@
+{
+  "schema_version": 1, "id": "creature.ember_lynx", "name_key": "CREATURE_EMBER_LYNX", "types": ["flame"],
+  "base_stats": {"hp": 62, "attack": 64, "defense": 45, "speed": 65},
+  "moves": ["move.tackle", "move.ember_pounce", "move.wild_blaze"], "capture_rate": 45
+}

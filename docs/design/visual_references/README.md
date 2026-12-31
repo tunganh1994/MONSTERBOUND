@@ -4,7 +4,7 @@ This directory stores original, PO-approved visual reference assets used for art
 
 > **Authority:** Explicit PO update (2026-12-27) + [ADR-0009](../../decisions/ADR/0009-clean-line-art-direction.md) + [Visual Style Guide](../../art/MONSTERBOUND_VISUAL_STYLE_GUIDE.md).
 
-> **Use the masters:** since 2026-12-28 the official references are the PNG files in [`docs/art/references/`](../../art/references/README.md). The JPEG files here are their untouched sources, kept for traceability.
+> **Use the masters:** since 2026-12-28 the official references are the PNG files in [`docs/art/references/`](../../art/references/README.md). On 2026-12-29 they were replaced by new pictures (G25). The JPEG files here are the untouched sources of the **archived** first versions, kept only for traceability. **Do not use them for new work.**
 
 ## Registered Reference Assets
 
@@ -19,6 +19,8 @@ This directory stores original, PO-approved visual reference assets used for art
 
 ## Non-Negotiable Reference Image Rules
 
+> Rules 1 and 4 protect the files here. For new images, rules 2 and 3 apply to the current [`MASTER_CHARACTER_REFERENCE.png`](../../art/references/MASTER_CHARACTER_REFERENCE.png) instead of the JPEG. It gives Aris's style and body shape only; his identity comes from the approved sheets ([guide, section 1.4](../../art/MONSTERBOUND_VISUAL_STYLE_GUIDE.md#14-reference-b-and-the-approved-aris-sheets)).
+
 1. **Preserve the original asset:** Do not re-encode, overwrite, replace, or search for an alternative image to substitute for `characters/aris_primary_style_reference.jpg`.
 2. **Never substitute text for the image:** Generic text descriptions must not replace passing the actual uploaded image file as the visual reference.
 3. **Scope separation:**
@@ -26,6 +28,6 @@ This directory stores original, PO-approved visual reference assets used for art
    - **For all other characters (NPCs, rivals, mentors, trainers):** Use `characters/aris_primary_style_reference.jpg` as a **STYLE REFERENCE ONLY**. Never copy Aris's face, hairstyle, cyan hair streak, or outfit.
 4. **Scenario upload honesty:** Never claim `aris_primary_style_reference.jpg` has been uploaded to Scenario unless an actual upload operation has been executed and verified. Follow [`../templates/scenario_import_checklist.md`](../templates/scenario_import_checklist.md) for manual import.
 
-## Primary Reference Preview
+## Archived Reference Preview
 
 ![Aris Primary Character Style Reference](./characters/aris_primary_style_reference.jpg)
