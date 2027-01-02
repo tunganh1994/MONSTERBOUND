@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "asset_id": "FX-001",
+  "version": 2,
+  "sheet": "FX-001_FOOT_DUST_footstep_dust_sheet_v02.png",
+  "frames_files": [
+    "FX-001_FOOT_DUST_footstep_dust_frame_01_v02.png",
+    "FX-001_FOOT_DUST_footstep_dust_frame_02_v02.png",
+    "FX-001_FOOT_DUST_footstep_dust_frame_03_v02.png",
+    "FX-001_FOOT_DUST_footstep_dust_frame_04_v02.png",
+    "FX-001_FOOT_DUST_footstep_dust_frame_05_v02.png",
+    "FX-001_FOOT_DUST_footstep_dust_frame_06_v02.png"
+  ],
+  "cell": [192, 128],
+  "origin_x": 96,
+  "baseline_px": 112,
+  "animations": [
+    {
+      "name": "footstep_dust",
+      "row": 0,
+      "start": 0,
+      "frames": 6,
+      "fps": 15,
+      "loop": false
+    }
+  ]
+}

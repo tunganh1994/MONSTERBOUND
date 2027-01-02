@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "id": "FX-001",
+  "name": "FOOT_DUST",
+  "category": "effect",
+  "region": "shared",
+  "description": "Shared one-shot Cute Stylized Anime Fantasy ground dust VFX (v02 redesign: soft, irregular, flattened horizontal organic dust clouds with warm light-brown/beige cel-shading, subtle rim, translucent wisps, fading cleanly to zero residue on frame 6). Triggered when foot contacts dry ground while walking; stays at world spawn point.",
+  "reference_paths": [
+    "docs/handoffs/T-004_footstep_dust/task.md",
+    "docs/art/MONSTERBOUND_VISUAL_STYLE_GUIDE.md"
+  ],
+  "output_paths": {
+    "concept": [],
+    "review": [
+      "assets/art/effects/shared/FX-001_FOOT_DUST/review/FX-001_FOOT_DUST_footstep_dust_sheet_v01.png",
+      "assets/art/effects/shared/FX-001_FOOT_DUST/review/FX-001_FOOT_DUST_footstep_dust_sheet_v01.json",
+      "assets/art/effects/shared/FX-001_FOOT_DUST/review/FX-001_FOOT_DUST_footstep_dust_sheet_v02.png",
+      "assets/art/effects/shared/FX-001_FOOT_DUST/review/FX-001_FOOT_DUST_footstep_dust_sheet_v02.json",
+      "assets/art/effects/shared/FX-001_FOOT_DUST/review/FX-001_FOOT_DUST_footstep_dust_frame_01_v02.png",
+      "assets/art/effects/shared/FX-001_FOOT_DUST/review/FX-001_FOOT_DUST_footstep_dust_frame_02_v02.png",
+      "assets/art/effects/shared/FX-001_FOOT_DUST/review/FX-001_FOOT_DUST_footstep_dust_frame_03_v02.png",
+      "assets/art/effects/shared/FX-001_FOOT_DUST/review/FX-001_FOOT_DUST_footstep_dust_frame_04_v02.png",
+      "assets/art/effects/shared/FX-001_FOOT_DUST/review/FX-001_FOOT_DUST_footstep_dust_frame_05_v02.png",
+      "assets/art/effects/shared/FX-001_FOOT_DUST/review/FX-001_FOOT_DUST_footstep_dust_frame_06_v02.png"
+    ],
+    "approved": [],
+    "rejected": []
+  },
+  "color_palette": {
+    "highlight_warm_beige": "#F8EFDC",
+    "base_sand_beige": "#E2CDAB",
+    "shadow_light_brown": "#B69670",
+    "soft_earthy_rim": "#8C6E4E"
+  },
+  "approval_status": "in_review",
+  "history": [
+    {
+      "date": "2026-12-28",
+      "event": "created",
+      "by": "Antigravity (Python 3.12 + Pillow 13.0.0, 4x supersampled cel-shaded 2D raster)",
+      "files": [
+        "assets/art/effects/shared/FX-001_FOOT_DUST/review/FX-001_FOOT_DUST_footstep_dust_sheet_v01.png",
+        "assets/art/effects/shared/FX-001_FOOT_DUST/review/FX-001_FOOT_DUST_footstep_dust_sheet_v01.json"
+      ],
+      "note": "Created FX-001_FOOT_DUST v01 per T-004 spec. Subsequently rejected visually by PO (looked like cream stones/bubbles with heavy black outlines); kept untouched in review/ for comparison until PO decides."
+    },
+    {
+      "date": "2026-12-28",
+      "event": "revised",
+      "by": "Antigravity (Python 3.12 + Pillow 13.0.0, 4x supersampled organic ground dust VFX)",
+      "files": [
+        "assets/art/effects/shared/FX-001_FOOT_DUST/review/FX-001_FOOT_DUST_footstep_dust_sheet_v02.png",
+        "assets/art/effects/shared/FX-001_FOOT_DUST/review/FX-001_FOOT_DUST_footstep_dust_sheet_v02.json",
+        "assets/art/effects/shared/FX-001_FOOT_DUST/review/FX-001_FOOT_DUST_footstep_dust_frame_01_v02.png",
+        "assets/art/effects/shared/FX-001_FOOT_DUST/review/FX-001_FOOT_DUST_footstep_dust_frame_02_v02.png",
+        "assets/art/effects/shared/FX-001_FOOT_DUST/review/FX-001_FOOT_DUST_footstep_dust_frame_03_v02.png",
+        "assets/art/effects/shared/FX-001_FOOT_DUST/review/FX-001_FOOT_DUST_footstep_dust_frame_04_v02.png",
+        "assets/art/effects/shared/FX-001_FOOT_DUST/review/FX-001_FOOT_DUST_footstep_dust_frame_05_v02.png",
+        "assets/art/effects/shared/FX-001_FOOT_DUST/review/FX-001_FOOT_DUST_footstep_dust_frame_06_v02.png"
+      ],
+      "note": "Full ground-dust redesign v02 (NOT based on v01): asymmetric flattened horizontal organic dust clouds, wispy trails, varied scattered specks, warm beige/light-brown cel-shaded tones, very subtle soft rim (no heavy black outline), smooth semi-transparent straight alpha fading to zero residue on frame 6. Submitted for review; NOT approved."
+    }
+  ]
+}
